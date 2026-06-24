@@ -1,0 +1,15 @@
+{
+  "_comment": "Template schema for cast.json. LLM fills in the cast array with project-specific characters.",
+  "_schema": {
+    "tag": "UPPERCASE_TAG — unique identifier",
+    "name": "Full character name",
+    "description": "Role in the story — no physical appearance, no lighting, no mood",
+    "silhouette_anchor": "build + height only (e.g. 'tall, lean build, 185cm')",
+    "posture_signature": "characteristic posture or gesture",
+    "wardrobe": "complete outfit with specific colors — top, bottom, footwear, accessories",
+    "props": ["physical objects this character handles"],
+    "appears_in_acts": ["I", "II", "III", "IV", "V"],
+    "recurring": true
+  },
+  "cast": []
+}

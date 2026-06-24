@@ -1,0 +1,974 @@
+{
+  "C01": {
+    "cluster_mood": "Routine shattered — the mechanical calm of a working day interrupted by predatory precision, the audience watching a hijacking unfold with the slow inevitability of a nature documentary kill.",
+    "location_overrides": {
+      "ITALIAN_HIGHWAY_SHOULDER": {
+        "visual_state": "The refrigerated truck sits on the wide gravel shoulder, engine off, driver's door hanging open. The afternoon sun is high but hazy — Mediterranean overcast that flattens everything. Zip ties lie on the gravel near the rear wheel. Tire marks in the gravel show where the truck was pulled over. The highway stretches empty in both directions. A green highway sign is legible fifty metres ahead. The Armco barrier has a dull sheen. No emergency vehicles, no witnesses — just asphalt, truck, and absence.",
+        "camera_philosophy": "Start wide and clinical — 35mm locked-off tripod, surveillance-camera stillness. The audience is a witness who cannot intervene. As the hijacking progresses, shift to tighter focal lengths (85mm, 100mm) but NEVER go handheld. The stillness is the horror. Every shot framed with the highway vanishing point pulling the eye toward where the truck will disappear. Anamorphic 2.39:1 — the wide frame emphasizes the driver's smallness against the road.",
+        "ambient_population": {
+          "description": "Two men in dark police-style uniforms approaching the cab — these are the hijackers disguised as officers. No other figures. The highway is empty. The isolation is deliberate and total.",
+          "count_range": [
+            2,
+            2
+          ],
+          "wardrobe": "Dark navy tactical-style uniforms with visible badge shapes on chest, black boots, duty belts — convincing enough at a glance, wrong in the details if you look closely",
+          "placement": "Approaching from behind the truck on the shoulder side, one slightly ahead of the other, both in the middle distance closing toward the cab"
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Extreme wide — the refrigerated truck alone on the shoulder, Armco barrier bisecting the lower third, empty highway stretching to vanishing point in both directions, overcast Mediterranean sky pressing down. The truck is the only object breaking the horizontal lines. 35mm anamorphic, locked tripod, eye level from across the highway.",
+        "role": "establish_wide",
+        "narrative_function": "Establishes the vulnerability — one truck, one driver, no witnesses, nowhere to run. This is the image the entire documentary builds from."
+      },
+      {
+        "description": "Medium close — the truck driver's hands pressed flat against the white door panel of his cab, fingers splayed, wrists exposed. The frame is tight: door panel fills the left two-thirds, the gravel shoulder and Armco barrier soft in the right third. 85mm, slightly low angle from hip height. The driver's high-vis vest is visible at the top of frame. A zip tie enters frame from below as it cinches around his right wrist.",
+        "role": "character_medium",
+        "narrative_function": "The moment of violation — hands against the panel is the universal posture of powerlessness. The zip tie transforms routine into crime."
+      },
+      {
+        "description": "Over-the-shoulder from behind the bound driver — he watches his own truck pull away down the highway, growing smaller. His high-vis vest fills the left foreground, slightly out of focus. The truck recedes toward the vanishing point, exhaust visible. The highway is otherwise empty. 50mm, locked tripod, the driver is static while the truck moves.",
+        "role": "action_wide",
+        "narrative_function": "The theft made visceral — watching your livelihood drive away while you stand bound and helpless. The shrinking truck IS the story."
+      },
+      {
+        "description": "Wide shot, later — the driver sits slumped on the gravel shoulder, back against the Armco barrier, knees drawn up. He is small in the frame — lower right third. The empty highway fills the rest. Overcast light, no shadows, flat and pitiless. 35mm anamorphic, locked off, held for duration.",
+        "role": "character_reaction",
+        "narrative_function": "The aftermath image — the silent witness reduced to a figure on the roadside. This shot will be mirrored in C37 for the documentary's closing beat."
+      }
+    ],
+    "visual_callbacks": [
+      "C01 final shot of the driver slumped against the Armco barrier must establish the exact framing (35mm, lower right third, empty highway filling the frame) that will be repeated in the final cluster — same angle, same scale, same emptiness, but the audience will carry sixteen minutes of context the second time"
+    ]
+  },
+  "C02": {
+    "cluster_mood": "The weight of knowing — a man surrounded by evidence of a crisis no one else takes seriously, the fluorescent hum of institutional abandonment pressing down on every frame.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "The office is lived-in to the point of siege. Manila folders stacked three-deep on the steel desk, some with Post-it flags curling at the edges. Both monitors are on — one showing a European motorway map with colored pins, the other a dense spreadsheet. The corkboard behind is fully covered: incident photos overlapping, a printed map of Italian highways with red circles, push-pins in clusters along the A14 corridor. The filing cabinet's top drawer is ajar with folders visible. A cold half-cup of tea sits near the keyboard. The overhead fluorescent is the only light — no desk lamp, no window, no relief.",
+        "camera_philosophy": "Tight and claustrophobic — 50mm to 85mm, never wider than the room deserves. Dawber should fill 60-70% of the frame with the corkboard evidence wall always partially visible behind him. Shoot slightly below eye level to give him authority, but frame the ceiling tiles close above his head — the room is pressing down. The monitors provide the only color contrast against the institutional grey-blue. Every shot should feel like the room is one size too small for the man and his caseload.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Medium — Dawber seated at his steel desk, 85mm at chest height. He faces camera but looks down at an open folder. Both monitors glow behind his left shoulder. The corkboard with motorway maps and incident photos fills the wall behind him. Manila folders are stacked on every surface. His navy jacket is unbuttoned, NAVCIS lanyard hanging, pale blue shirt slightly creased. The fluorescent light is flat and unforgiving on his face.",
+        "role": "character_medium",
+        "narrative_function": "The first image of Dawber — this must establish him as a man buried in work, alone in a room that contains five thousand cases. The monitors and corkboard are his war room; the fluorescent light is his enemy."
+      },
+      {
+        "description": "Object insert — tight on the corkboard wall. Fill the frame with overlapping incident photos (slashed truck curtains, empty highway shoulders, zip ties), printed motorway maps with red-circle annotations, colored push-pins forming clusters along highway corridors. 100mm macro, shallow depth of field so the nearest photo is sharp and the deeper layers blur into a mosaic of repetition. Dawber's shoulder is just visible at the bottom edge of frame, out of focus.",
+        "role": "object_insert",
+        "narrative_function": "The scale of the problem made visual — not one case but hundreds, layered and overlapping, each pin a driver, each photo a crime scene. The corkboard IS Dawber's decade."
+      },
+      {
+        "description": "Wide — Dawber alone in the office, shot from the doorway looking in. 35mm, the door frame creates a border. He is small in the centre of the room, surrounded by stacked folders and filing cabinet. The ceiling fluorescent is the brightest thing in frame. The grey carpet, grey desk, grey cabinet — everything institutional and drained. He is reading a report, one hand on his forehead.",
+        "role": "establish_wide",
+        "narrative_function": "The isolation shot — one man in a windowless room carrying a national crisis. The doorway frame suggests surveillance, or a system looking in and choosing not to enter."
+      }
+    ],
+    "visual_callbacks": [
+      "C02 wide shot of Dawber alone in the office from the doorway must establish the master framing for all NAVCIS office clusters — same 35mm from doorway, same ceiling fluorescent, same institutional grey — so that when the office appears in later clusters the audience instantly recognizes the space and its emotional weight"
+    ]
+  },
+  "C03": {
+    "cluster_mood": "Déjà vu as damnation — the same desk, the same folders, the same man, another report that will play out exactly like the last five thousand, and Dawber already knows the punchline before he reads the first line.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "Identical to C02 but with one addition: a fresh printed report sits on top of the existing stack, slightly angled, clearly just placed there. The monitors are unchanged. The tea cup is in a different position — time has passed but nothing has improved. The corkboard has one more photo pinned to it. The filing cabinet drawer is now fully closed — Dawber filed something between scenes but the pile on the desk is no smaller.",
+        "camera_philosophy": "Even tighter than C02 — 85mm to 135mm. The room should feel like it has shrunk. Dawber's face fills more of the frame. The report is shot as an intrusion — something landing on an already overloaded surface. Hold shots longer than comfortable. The pacing should feel like Dawber's resignation: heavy, unsurprised, endured.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Object insert — tight overhead shot looking straight down at the desk surface. The fresh KitKat heist report sits on top of layered manila folders, spreadsheets, and older case files. The report's header text is partially legible. Dawber's hand enters frame from the bottom and picks up the report with no urgency — two fingers, lifting it like one more thing. 100mm, locked overhead.",
+        "role": "object_insert",
+        "narrative_function": "The report is not special — that is the point. It lands on a pile and becomes part of the pile. The overhead angle lets the audience see the archaeological layers of unsolved cases beneath it."
+      },
+      {
+        "description": "Character medium — Dawber reading the report, 85mm at eye level. His expression is flat — not shock, not curiosity, just recognition. The fluorescent light catches the slight bags under his eyes. The monitor glow is cool blue on his left cheek. He is utterly still. The NAVCIS lanyard hangs motionless.",
+        "role": "character_medium",
+        "narrative_function": "The face of a man who has read this exact report a thousand times with different nouns. His lack of reaction IS the reaction — and it tells the audience more about the scale of this crisis than any statistic."
+      }
+    ],
+    "visual_callbacks": [
+      "C03 desk surface overhead must visually rhyme with C02's corkboard insert — both are surfaces overwhelmed with accumulated cases, one vertical (corkboard, the system's memory) and one horizontal (desk, the system's inbox). Same shallow depth of field treatment, same sense of suffocating accumulation"
+    ]
+  },
+  "C04": {
+    "cluster_mood": "Engineering lesson turned threat assessment — the audience learning to see a truck the way a thief sees it, every design feature reframed as a vulnerability, clinical and cold.",
+    "location_overrides": {
+      "EUROPEAN_ROADSIDE_LAYBY": {
+        "visual_state": "Daytime, overcast. Three curtain-sided lorries parked nose-to-tail on cracked dark tarmac. The canvas sides are taut, tensioning straps visible at regular intervals along the aluminium rails. Oil stains darken the tarmac beneath the trailers. The faded blue parking sign with white P is visible at the entrance. Beyond the verge, flat agricultural fields stretch to the horizon under a low grey sky. No perimeter fence, no CCTV poles, no security booth — the absence of protection is the visual subject.",
+        "camera_philosophy": "Architectural and diagrammatic — shoot the truck like a blueprint being annotated. 35mm wide establishing shots that emphasize the horizontal length of the trailers and the exposure of the canvas sides. Then shift to 85mm detail shots of the tensioning straps, the canvas seams, the aluminium rails — each component framed as a design flaw. Camera moves laterally along the trailer length, never around it. The audience should feel like they are casing the target.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide lateral tracking — camera moves slowly along the full length of a curtain-sided lorry, 35mm at waist height, parallel to the trailer. The canvas side fills the frame, tensioning straps visible at regular intervals, aluminium rail along the bottom edge. The tarmac beneath is oil-stained. The flat agricultural fields are visible above the trailer roof. No figures. The truck is the subject — and it is completely exposed.",
+        "role": "establish_wide",
+        "narrative_function": "The curtain-sided truck presented as Dawber sees it: not a vehicle but a gift-wrapped target. The lateral movement forces the audience to register the full length of vulnerable canvas — eighty feet of theft waiting to happen."
+      },
+      {
+        "description": "Object insert — extreme tight on a tensioning strap where it hooks into the aluminium rail. The canvas is pulled taut, the webbing dark against the cream fabric. The mechanism is simple — one hand could release it. 100mm macro, shallow depth of field. The strap fills 80% of frame. Beyond it, the dark tarmac and the absence of any security infrastructure are soft but visible.",
+        "role": "object_insert",
+        "narrative_function": "The design flaw made intimate — this single strap is the only thing between a thief and twelve tonnes of cargo. The macro detail forces the audience to understand exactly how easy it is."
+      },
+      {
+        "description": "Aerial wide — overhead looking straight down at the lay-by. Three lorries lined up, their white roof panels forming a row of rectangles against the dark tarmac. The verge and flat fields surround them. No fence, no lights, no cameras visible from above. The parking sign is a tiny blue dot. The vulnerability is geometric from this angle — three containers sitting in an open field with no barrier between them and the road.",
+        "role": "aerial_wide",
+        "narrative_function": "The God's-eye view that reveals the systemic failure — these trucks are sitting in the open like cargo on a shelf. The aerial perspective transforms the lay-by from a parking space into an unguarded warehouse."
+      }
+    ],
+    "visual_callbacks": [
+      "C04 aerial wide of exposed trucks in the lay-by should establish the overhead surveillance aesthetic that will recur in C06 (same location at night) — identical camera position, identical framing, but sodium-lit darkness replacing overcast daylight. The comparison reveals how much worse exposure becomes after dark"
+    ]
+  },
+  "C05": {
+    "cluster_mood": "Forensic intimacy — Dawber reading slashed canvas the way a detective reads handwriting, each cut pattern a signature, the audience being inducted into expertise that no one in power has ever valued.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "The desk has been partially cleared to make room for printed photographs — large glossy crime-scene photos of slashed truck curtains spread across the surface like an autopsy display. Each photo shows a different cut pattern. The monitors show zoomed-in versions of the same images. The corkboard behind is unchanged. A magnifying loupe sits on the desk near the photos. Dawber's reading glasses are on the desk beside his tea. The fluorescent light gives the photos a clinical, evidence-room quality.",
+        "camera_philosophy": "Intimate and instructional — 85mm to 135mm, tight on hands and photographs. The camera should move between Dawber's face and the photos as if following his analysis. When he describes a cut pattern, the camera should be close enough to see the texture of the slashed canvas in the photo. Shallow depth of field keeps Dawber sharp and the background office soft — this is about his expertise, not his environment. The audience is learning to see through his eyes.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Object insert — tight overhead on the desk surface showing three crime-scene photographs arranged side by side. Each shows a different curtain-slash pattern: the seven-shaped incision, the horizontal letterbox slit, and a wide vertical tear. 100mm, locked overhead, shallow depth of field with the center photo sharpest. Dawber's index finger points to the seven-shaped cut, his NAVCIS lanyard just visible at the edge of frame.",
+        "role": "object_insert",
+        "narrative_function": "The taxonomy of theft made visual — three cuts, three gangs, three methods. Dawber's pointing finger transforms crime-scene photos into a lecture, and the audience realizes this man can read these cuts the way a linguist reads dialects."
+      },
+      {
+        "description": "Character medium — Dawber holding a crime-scene photo at chest height, tilting it toward the fluorescent light to study the cut pattern. 85mm at eye level. His expression is focused, analytical — the only time in the documentary his face shows engagement rather than frustration. The photo reflects the overhead light. His glasses are pushed up on his forehead. The monitor behind shows a motorway map.",
+        "role": "character_medium",
+        "narrative_function": "The moment Dawber is most alive — doing the work he was built for. His analytical focus here contrasts with his resignation in C03 and his frustration in C07. This is what the system is wasting."
+      }
+    ],
+    "visual_callbacks": [
+      "C05 overhead photo arrangement must echo C03's overhead desk shot — same camera position, same focal length, but the desk surface has transformed from bureaucratic pile to organized forensic display. The visual rhyme shows Dawber shifting from administrator to investigator"
+    ]
+  },
+  "C06": {
+    "cluster_mood": "Nocturnal predation — the trucks are sleeping and the darkness is a co-conspirator, the audience feeling the exposure in their chest as sodium light fails to reach the places that matter.",
+    "location_overrides": {
+      "EUROPEAN_ROADSIDE_LAYBY": {
+        "visual_state": "Night. The same lay-by from C04 transformed by darkness. Three curtain-sided lorries parked nose-to-tail, but now their canvas sides are dark silhouettes barely differentiated from the tarmac. A single distant sodium lamp on the highway casts a sickly amber pool that reaches only the first truck's cab. The rest is darkness. Cab windows show faint blue-white instrument glow. Pooled rainwater on the tarmac catches dim amber reflections. The faded parking sign is barely legible. The flat fields beyond are pure black — no horizon line visible. The absence of CCTV, fencing, and lighting is now viscerally threatening rather than merely notable.",
+        "camera_philosophy": "Low and predatory — camera position at knee height, moving slowly along the dark side of the trailers where the sodium light doesn't reach. 35mm wide for the establishing shot to show the pools of light and the voids between them. Then 50mm medium shots that sit in the darkness looking toward the faint sodium glow — the camera IS the thief's perspective. Never illuminate what the location doesn't illuminate. If the sodium doesn't reach it, the audience shouldn't see it clearly either. Anamorphic 2.39:1 stretches the darkness.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide — the lay-by at night, 35mm from the highway entrance. The single sodium lamp casts an amber pool on the first truck's cab and a wedge of tarmac. The second and third trucks fade into darkness — their white canvas sides read as grey, then charcoal, then silhouette. Pooled rainwater reflects the amber in broken shapes. The parking sign is a faint blue rectangle. No figures visible anywhere. 35mm anamorphic, locked tripod, held long enough to feel the silence.",
+        "role": "establish_wide",
+        "narrative_function": "The vulnerability thesis made visceral — C04 showed these trucks exposed in daylight; now darkness strips away even the illusion of safety. The sodium light's failure to reach the far trucks is the entire infrastructure argument in one frame."
+      },
+      {
+        "description": "Low angle medium — camera at knee height on the dark side of a trailer, 50mm, looking along the canvas wall toward the distant sodium glow. The tensioning straps are barely visible as dark vertical lines against the slightly lighter canvas. The tarmac is wet and black. The sodium light is a small amber smear at the far end, unreachable. The frame is 70% darkness.",
+        "role": "action_wide",
+        "narrative_function": "The thief's-eye view — this is exactly what a crew sees when they approach a truck in a lay-by. The audience is positioned as the predator, and the darkness that should terrify the driver is what protects the criminal."
+      },
+      {
+        "description": "Object insert — tight on a truck cab window from outside, 85mm. Through the glass, the faint blue-white glow of instrument panels illuminates the edge of a sleeping driver's cab curtain drawn across the interior. Condensation beads on the outside of the glass. The sodium light reflects as a dim amber stripe across the window surface. The driver is implied but invisible — present only as a drawn curtain.",
+        "role": "object_insert",
+        "narrative_function": "The human cost of infrastructure failure — behind this glass, someone is sleeping in a lay-by because there is nowhere else to go. The drawn curtain is the driver's only barrier, and the condensation tells us he's been here for hours."
+      }
+    ],
+    "visual_callbacks": [
+      "C06 wide shot must match C04 aerial framing translated to ground level at night — same three trucks, same lay-by, but the overhead daylight clarity of C04 replaced by sodium-amber darkness. The audience should recognize the location and feel the transformation. C06 low-angle thief's-eye view will be echoed in the French highway heist cluster if applicable — same predatory camera height, same darkness-as-ally framing"
+    ]
+  },
+  "C07": {
+    "cluster_mood": "Bureaucratic absurdity reaching a breaking point — the moment the audience understands that the system isn't failing Dawber by accident but by design, frustration crystallizing into quiet outrage.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "The desk now has two documents placed side by side in deliberate comparison: one is the KitKat heist case file (thick, detailed, multiple pages), the other is a single-page charge sheet. The monitors show a spreadsheet with climbing numbers — years running down the left column, losses escalating right. The corkboard is unchanged but the camera will finally show it fully, edge to edge, saturated with cases. The filing cabinet is closed. A presentation slide deck is fanned out on the corner of the desk — Dawber's annual briefing materials, used and ignored.",
+        "camera_philosophy": "Confrontational framing — 50mm shooting Dawber nearly straight-on, slightly below eye level. He should feel like he is presenting to the audience directly, making his case the way he has made it to committees. When cutting to the documents, use slow deliberate push-ins on 85mm — the camera closing distance on evidence the way Dawber wishes someone would. The fluorescent light should feel more oppressive than C02 or C03 — tighter framing makes the ceiling lower, the room smaller, the walls closer.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Object insert — tight overhead, two documents side by side on the steel desk. Left: the KitKat heist case file, multiple pages, incident photos clipped to the corner, substantial. Right: a single-page charge sheet with visible header text reading classification language. The visual contrast in physical weight — thick file vs. single page — tells the entire classification story. 100mm, locked overhead, both documents sharp.",
+        "role": "object_insert",
+        "narrative_function": "The classification problem made physical — twelve tonnes of stolen cargo produces a thick investigation file but is legally equivalent to a single-page petty theft charge. The side-by-side comparison is the visual thesis of the entire documentary."
+      },
+      {
+        "description": "Character medium — Dawber at his desk, 50mm straight-on at chin level. His hands are flat on the desk surface on either side of the two documents. His expression is controlled frustration — jaw set, eyes level, the face of a man who has made this argument before and been thanked and ignored. The monitors behind him show the climbing spreadsheet numbers. The NAVCIS lanyard hangs still. The fluorescent light is merciless on his face.",
+        "role": "character_medium",
+        "narrative_function": "Dawber as advocate — this is the image of a man addressing a committee that will thank him and change nothing. His stillness is not calm but exhaustion compressed into professional composure."
+      },
+      {
+        "description": "Slow push-in — starting wide from the doorway (matching C02 establish shot exactly), then slowly pushing in on 50mm toward Dawber at his desk until the frame matches the character medium. The push-in takes the audience from the institutional overview to the personal cost. The corkboard scrolls past, the filing cabinet, the stacked folders — the room's contents catalogued as the camera closes in on the man at its center.",
+        "role": "establish_wide",
+        "narrative_function": "The room collapsing — starting from C02's wide establisher and pushing in creates the visual argument that Dawber's world is shrinking. Each cluster in this office has framed tighter; this shot makes the compression explicit and deliberate."
+      }
+    ],
+    "visual_callbacks": [
+      "C07 push-in must BEGIN on exactly the C02 doorway wide shot — same 35mm framing, same angle, same institutional overview — then push in to the tighter framing that C07 lives in. The audience should feel the room getting smaller across clusters. C07 side-by-side documents shot establishes a visual motif of comparison that should recur whenever the documentary contrasts scale of crime vs. scale of response"
+    ]
+  },
+  "C08": {
+    "cluster_mood": "A man shouting into a void — Dawber presenting damning evidence to a room full of people who have already decided not to act, the quiet violence of institutional indifference dressed in formal courtesy",
+    "location_overrides": {
+      "GOVERNMENT_BRIEFING_ROOM": {
+        "visual_state": "Dawber stands at the lectern with a laptop open, projection screen behind him showing a bar chart with cargo theft figures climbing steeply year over year. Printed spreadsheets fanned across the lectern surface. Water carafes untouched. Name placards at every seat. The room is full but the energy is dead — polite attention without urgency. A wall clock reads 3:47 PM, suggesting this is late in the agenda.",
+        "camera_philosophy": "Shoot from Dawber's isolation. 85mm from the committee's perspective looking at him — he fills barely a third of frame, the projection screen towering behind him. Reverse angles on the committee are wide and flat, 35mm, showing the full row of faces — none leaning forward. The distance between Dawber and the table is the visual thesis. Never go handheld. Locked tripod, formal, the rigidity of procedure.",
+        "ambient_population": {
+          "description": "Committee members seated around the table — seven figures in padded chairs, some with reading glasses on, one making notes on a pad, two looking at papers in front of them rather than at the speaker. One aide sits behind the main row in a secondary chair against the wall, holding a tablet.",
+          "count_range": [
+            7,
+            9
+          ],
+          "wardrobe": "Dark suits, white or pale blue shirts, muted ties. The aide in a charcoal blazer. Conservative government dress code — nobody stands out, nobody is meant to.",
+          "placement": "Distributed around the far side and ends of the conference table facing Dawber. The aide against the back wall, slightly out of focus."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Medium-wide from the far end of the table looking past eight committee members toward Dawber at the lectern. He is small in the frame — a lone figure against the projection screen showing a rising red line graph. Committee members in foreground are sharp, their shoulders and backs forming a wall of navy fabric between the camera and Dawber. One member's hand rests flat on a closed folder. The distance is the point.",
+        "role": "establish_wide",
+        "narrative_function": "Visualizes the power asymmetry — one man against the institution, physically diminished by the room's formal architecture and the committee's mass"
+      },
+      {
+        "description": "Tight 100mm on Dawber's hands on the lectern edge, knuckles slightly white, spreadsheet printouts visible beneath his fingers with highlighted rows of numbers. The laptop screen glows at the edge of frame. His NAVCIS lanyard hangs into the shot from above.",
+        "role": "object_insert",
+        "narrative_function": "The physical evidence of his preparation — years of data distilled to paper that will be politely acknowledged and filed away"
+      },
+      {
+        "description": "Wide reverse from behind Dawber's shoulder, 35mm, showing the full committee table. Seven faces, evenly lit by the coffered ceiling panels, none animated. Two members look at papers. One checks a watch — not ostentatiously, just a glance. Water carafes untouched. The projection screen reflected faintly in the polished table surface.",
+        "role": "action_wide",
+        "narrative_function": "The audience sees what Dawber sees — a wall of procedural courtesy with zero urgency, the exact same room that will thank him and change nothing"
+      }
+    ],
+    "visual_callbacks": [
+      "C10 CARGO_AT_REST must use the identical camera position as this cluster's establish_wide — same table, same angle from the far end, same committee mass in foreground — but Dawber's posture has collapsed from upright presenter to heavy-shouldered, arms braced rather than hands on lectern. The degradation between C08 and C10 tells the whole story of institutional futility."
+    ]
+  },
+  "C09": {
+    "cluster_mood": "The threat has gone corporate — phantom carriers and drone reconnaissance described not with action-movie energy but with the clinical calm of a system being exploited by professionals who file paperwork before they steal",
+    "location_overrides": {
+      "EUROPEAN_ROADSIDE_LAYBY": {
+        "visual_state": "Three curtain-sided lorries parked nose-to-tail on cracked tarmac, tensioning straps hanging slack. Oil stains pooled around the wheels. No security infrastructure visible — no cameras, no fencing, no lighting. One truck cab has a faint glow from the instrument panel where a driver is sleeping. The faded blue parking sign with its white P is the only marker that this is a sanctioned stop. Beyond the grass verge, flat black agricultural fields disappear into nothing.",
+        "camera_philosophy": "Surveillance aesthetic — elevated angles, 24mm wide, static locked frames as if mounted on a pole the trucks don't know about. Anamorphic 2.39:1 stretches the horizontal emptiness. Every shot emphasizes how exposed the trucks are — how much unguarded space surrounds them. One slow push on a 50mm toward a truck's canvas side, the letterbox cut visible as a dark horizontal slit. No human POV — the camera is the predator's eye.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Ultra-wide 24mm anamorphic from elevated position — three lorries in a row on dark tarmac, sodium-amber light from a distant road casting long weak shadows. The lay-by is a thin strip of civilization between black road and black fields. No fences, no cameras, no humans visible. The faded parking sign at frame left is the only vertical element besides the trucks. The emptiness is suffocating.",
+        "role": "establish_wide",
+        "narrative_function": "The visual argument for everything Dawber has been saying — trucks parked in darkness with zero protection, the infrastructure gap made literal"
+      },
+      {
+        "description": "Slow 50mm push toward the canvas side of a curtain-sided lorry. A clean horizontal slit — the letterbox cut — is visible at chest height, the canvas edges slightly curled back. Through the slit, the faintest suggestion of shrink-wrapped cargo inside. Tensioning straps hang loose on either side of the cut. The truck's aluminium rail catches a sliver of reflected light above.",
+        "role": "object_insert",
+        "narrative_function": "The letterbox cut is Dawber's forensic signature made visual — a specific criminal technique that the audience now recognizes as professional, not opportunistic"
+      },
+      {
+        "description": "Low angle 35mm from ground level behind the rear axle of a parked lorry, looking out at the empty lay-by entrance. The cracked tarmac fills the bottom third, the truck's undercarriage creates a dark ceiling, and in the distance a single pair of headlights turns off the highway toward the lay-by. The headlights are small, far away, and the audience cannot tell if they belong to another truck or something else entirely.",
+        "role": "action_wide",
+        "narrative_function": "Transforms the lay-by into a trap — the arriving headlights could be anything, and the sleeping drivers would never know until it was too late"
+      }
+    ],
+    "visual_callbacks": [
+      "The letterbox cut object_insert must visually rhyme with C11 DUGNY_HEIST's closed bay doors — both are entries into cargo spaces, one improvised and criminal, one industrial and legitimate, both exploited identically. Same focal length (50mm), same chest-height camera position, both showing a horizontal opening into darkness."
+    ]
+  },
+  "C10": {
+    "cluster_mood": "The breaking point that never breaks — Dawber delivering the same briefing for the third year running, the frustration now calcified into something heavier than anger, the system's refusal to change made physical in his posture",
+    "location_overrides": {
+      "GOVERNMENT_BRIEFING_ROOM": {
+        "visual_state": "The same room as C08 but the details have shifted — Dawber is no longer at the lectern. He stands to the side of the projection screen, arms crossed, shoulders heavy. The screen shows a slide reading 'CARGO AT REST IS CARGO AT RISK' in plain black text on white. His spreadsheets are still on the lectern but he's moved away from them, as if the data no longer matters. The committee chairs are occupied but the water carafes have been used — glasses half-empty, condensation rings on the dark table. A folder at one seat is closed. The wall clock reads a different time.",
+        "camera_philosophy": "Mirror C08's camera positions exactly but let Dawber's body tell the difference. Same 85mm from the committee's perspective, same 35mm reverse, but Dawber is no longer behind the lectern — he's exposed, standing in open space beside the screen. The framing that made him look professional in C08 now makes him look stranded. Hold shots longer than comfortable. The committee is the same wall of navy fabric. Nothing in the room has changed except the man.",
+        "ambient_population": {
+          "description": "Committee members seated as before — seven figures, but their body language has shifted subtly. One leans back with arms crossed. Two are in quiet sidebar conversation. One writes on a notepad without looking up. The aide behind the main row scrolls on a tablet.",
+          "count_range": [
+            7,
+            9
+          ],
+          "wardrobe": "Dark suits, white or pale blue shirts, muted ties — identical to C08. The sameness is deliberate.",
+          "placement": "Same positions as C08 — around the far side and ends of the table. The aide against the back wall."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Same camera position as C08's establish_wide — medium-wide from the far end of the table past committee members toward the projection screen. But Dawber has moved from behind the lectern to stand beside the screen, arms crossed, weight on one leg. The projection reads 'CARGO AT REST IS CARGO AT RISK' in plain text. The lectern is empty. The committee members in foreground haven't changed position. Dawber's posture has collapsed — shoulders rounded, the upright presenter from C08 replaced by a man bracing against something invisible.",
+        "role": "establish_wide",
+        "narrative_function": "The visual callback to C08 is the entire point — same room, same committee, same angle, degraded man. The audience measures his deterioration frame by frame."
+      },
+      {
+        "description": "Tight character medium on Dawber, 85mm, standing beside the projection screen. His arms are crossed, NAVCIS lanyard twisted slightly. His jaw is set but his eyes are directed at the middle distance of the table, not at any specific committee member — he's stopped trying to make eye contact. The projection screen edge is visible behind his shoulder, the text partially readable.",
+        "role": "character_medium",
+        "narrative_function": "The internal surrender made visible — Dawber is physically present but has emotionally disconnected from a process he knows will produce nothing"
+      },
+      {
+        "description": "Object insert: the projection screen filling the frame, 'CARGO AT REST IS CARGO AT RISK' in plain black text on white. Clean, institutional, the kind of slide that gets nodded at and forgotten. The bottom edge of the screen shows the faintest reflection of Dawber's figure standing beside it — small, distorted in the matte surface.",
+        "role": "object_insert",
+        "narrative_function": "The mantra that defines the entire documentary reduced to a PowerPoint slide — the bureaucratic container that strips urgency from truth"
+      }
+    ],
+    "visual_callbacks": [
+      "C08 SAME_COMMITTEES establish_wide must match this cluster's establish_wide exactly in camera position and lens — the degradation between the two shots IS the narrative. Same table, same committee backs, same angle, different Dawber.",
+      "C14 MEDIA_CIRCUS should echo this cluster's character_medium framing of Dawber — same 85mm, same isolation in frame — but under monitor glow instead of briefing room fluorescent, showing the same man watching the world turn his crisis into a joke."
+    ]
+  },
+  "C11": {
+    "cluster_mood": "The perfect crime as absence — not the violence of theft but the silence afterward, a warehouse that was full and is now empty, the horror of discovering something is gone without knowing when or how it left",
+    "location_overrides": {
+      "DUGNY_LOGISTICS_WAREHOUSE": {
+        "visual_state": "Night. The warehouse interior is dim — only emergency security lighting casting weak pools on the concrete floor. Steel pallet racking stretches six levels high in parallel rows, but entire sections are empty — bare shelves where thirty pallets of electronics should be. Yellow forklift lane markings on the floor are visible but no forklift is present. The bay doors are all closed, their ribbed galvanised surfaces unbroken. The glass-fronted security booth has a single desk lamp glowing inside but no one is at the plywood counter. The floor is clean — no debris, no drag marks, no evidence. The absence of disorder is more disturbing than disorder would be.",
+        "camera_philosophy": "Static, wide, architectural. 24mm locked on tripod at human eye level, centered in the forklift lanes between racking rows — the perspective lines converge to a vanishing point deep in the warehouse. The emptiness of the shelves must be compositionally dominant. One slow 50mm track along the racking at shelf level, showing full pallet after full pallet and then — nothing. Gap. Empty steel. The camera does not search for the criminals. The camera discovers the aftermath. Every frame should feel like crime scene photography — clinical, evidentiary, cold.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide 24mm from the center of a forklift lane, symmetrically framed between two rows of steel pallet racking stretching deep into the warehouse. The left row is loaded — shrink-wrapped pallets of electronics stacked six high. The right row is empty — bare steel shelves, no pallets, no boxes, just cold grey metal. The concrete floor's yellow markings lead the eye to the vanishing point. Only security lighting — weak pools on the floor, deep shadows between racks. The bay doors at the far end are closed. The asymmetry between loaded and empty is the entire composition.",
+        "role": "establish_wide",
+        "narrative_function": "The theft visualized as negative space — what's missing is more powerful than what's there, and the pristine floor tells the audience this was professional"
+      },
+      {
+        "description": "Medium 50mm tracking shot at shelf level along the racking. Three loaded pallets pass in sequence — shrink-wrapped cardboard boxes, shipping labels visible — and then the fourth shelf is empty. Bare steel brackets. A thin layer of dust where a pallet sat. The camera holds on the empty shelf, the loaded pallets behind it soft in the shallow depth of field.",
+        "role": "object_insert",
+        "narrative_function": "The moment of discovery — the audience experiences the morning crew's realization in real time, shelf by shelf, the absence arriving suddenly after normality"
+      },
+      {
+        "description": "Low angle 35mm looking up at the closed bay doors from the loading dock. Four ribbed galvanised steel doors, all shut, rubber bumper pads visible at knee height. No damage. No forced entry marks. The security light on its timer casts a hard pool on the concrete dock surface. Beyond the doors, the suggestion of the exterior asphalt apron — empty, dark, no vehicles.",
+        "role": "action_wide",
+        "narrative_function": "The locked-room mystery made literal — the doors are closed, the locks are intact, and fifty thousand devices are gone. The audience confronts the same impossibility the investigators did."
+      }
+    ],
+    "visual_callbacks": [
+      "C09 PHANTOM_CARRIERS letterbox cut and this cluster's bay doors must share visual DNA — both are sealed entries into cargo spaces, both 50mm at chest height, both showing a horizontal threshold between the audience and stolen goods. C09 shows entry; C11 shows the aftermath of entry."
+    ]
+  },
+  "C12": {
+    "cluster_mood": "Controlled violence on an industrial scale — not chaos but choreography, a heist crew executing a supply chain operation with military timing while two truck drivers calculate their odds and surrender in five seconds flat",
+    "location_overrides": {
+      "FRENCH_HIGHWAY_AMBUSH": {
+        "visual_state": "Night. A straight two-lane road through flat winter farmland. Two cargo trucks in convoy have stopped — headlights still on, engines running, illuminating the road ahead where masked figures and a blocking vehicle fill the lane. Behind the convoy, a second blockade. The trucks are pinned. Headlights carve harsh white cones into the darkness, catching the reflective chevron sign and white lane markings. Beyond the headlight reach — absolute black. Winter-bare hedgerow is barely visible as dark skeletal shapes along the road edges. The earth ditches and agricultural fencing are swallowed by darkness.",
+        "camera_philosophy": "Anamorphic 2.39:1 — the widescreen ratio stretches the road into an endless trap. Elevated wide shots first, Sicario-style surveillance aesthetic — the audience sees the whole operation from above like a tactical diagram. Then ground-level 85mm compressed telephoto for the figures, stacking the masked men and the truck drivers into the same flattened plane. Headlights are the only light source — everything outside the beams is void. The fifteen-kilometre transfer gets one wide shot showing vehicles disappearing into darkness. Never romanticize the violence — keep it clinical, operational, Deakins-cold.",
+        "ambient_population": {
+          "description": "Masked figures forming the ambush crew — some at the forward blockade around a vehicle angled across the road, others visible at the rear blockade. They move with purpose, not aggression. Two figures approach the truck cabs. Others wait at the blocking vehicles. The drivers are out of their cabs, hands raised, lit harshly by their own headlights.",
+          "count_range": [
+            8,
+            12
+          ],
+          "wardrobe": "Dark clothing — black or dark navy jackets, dark trousers, dark balaclavas or ski masks. No identifying marks, no logos. Work boots. Some carry axes — held at their sides, not raised.",
+          "placement": "Distributed across the two blockade points — four to five at the forward block visible in the headlights, three to four at the rear block as dark silhouettes. Two approaching the cabs in the middle ground."
+        }
+      }
+    },
+    "figure_coverage": {
+      "total_group": 10,
+      "establish_shot": "Elevated wide showing the full road — two trucks pinned between forward and rear blockades, headlights illuminating masked figures at both ends, the flat farmland darkness pressing in from all sides. All figures visible as elements of a tactical diagram.",
+      "action_shots": "2-3 figures per shot maximum — the two figures approaching the cab, or the drivers with hands up against the truck, or three figures transferring cargo at the forward blockade.",
+      "group_presence": "Remaining figures implied by additional headlights from blocking vehicles at both ends of the road, dark shapes moving at the periphery of the truck headlight beams, and the visual logic of a road blocked at two points requiring personnel at each."
+    },
+    "key_shots": [
+      {
+        "description": "Elevated 24mm anamorphic — looking straight down a two-lane road from roughly fifteen metres up. Two trucks stopped in the center, headlights blazing forward. A vehicle angled across the road ahead with four dark figures around it. Behind the trucks, a second vehicle and more figures. The road is a bright strip between absolute black fields. The geometry is military — a kill box with no exit. The chevron sign reflects the headlights at the far curve.",
+        "role": "aerial_wide",
+        "narrative_function": "The Sicario DNA — the audience sees the ambush as a tactical operation from above, understanding instantly that this is not opportunism but a planned supply chain extraction with professional blocking positions"
+      },
+      {
+        "description": "Ground-level 85mm telephoto — two truck drivers standing in their own headlights, hands raised, faces bleached white by the harsh frontal light. Behind them, compressed by the telephoto, three masked figures approach in dark silhouette, axes visible at their sides. The drivers' faces show the calculation the script describes — four seconds, five seconds, surrender. The depth compression stacks predator and prey into the same flat plane.",
+        "role": "character_medium",
+        "narrative_function": "The human moment inside the operation — the drivers' surrender captured in the specific instant where calculation becomes compliance, the telephoto compression making the threat feel inescapably close"
+      },
+      {
+        "description": "Wide 35mm anamorphic from road level — the rear of both trucks open, cargo visible inside, as dark figures move boxes toward a waiting vehicle. The operation is mid-transfer. Headlights from the secondary vehicles illuminate the work. The road stretches behind into darkness — the fifteen-kilometre route to the transhipment point suggested by the depth of the black road disappearing into nothing.",
+        "role": "action_wide",
+        "narrative_function": "The supply chain in action — not theft but logistics, cargo being transferred with the efficiency of a legitimate loading dock, the pre-staged secondary vehicles proving this was planned weeks in advance"
+      }
+    ],
+    "visual_callbacks": [
+      "The elevated aerial_wide must echo the surveillance aesthetic established in C09 PHANTOM_CARRIERS — same clinical detachment, same sense of watching something the subjects don't know is being watched. Both clusters show the criminal infrastructure from above.",
+      "The ground-level drivers-hands-up shot must rhyme with C01's opening — the Italian truck driver with zip ties, same surrender posture, same headlight-bleached faces, proving the script's point that this happens over and over to different drivers on different roads."
+    ]
+  },
+  "C13": {
+    "cluster_mood": "Apocalyptic escalation — the cargo crime thesis pushed to its most violent extreme, burning vehicles and spike strips on a motorway at night, the amber firelight turning institutional asphalt into a war zone",
+    "location_overrides": {
+      "A14_MOTORWAY_BLOCKADE": {
+        "visual_state": "Night. Two burning vehicles — a saloon car and a small van — sit diagonally across both lanes of a four-lane divided motorway, flames still active, paint blistered and blackened. Spike strips stretch across the remaining lane gap, barely visible against the dark asphalt. An armored cash transport van is stopped thirty metres back, caught behind the blockade. Shattered glass and melted rubber debris scatter the road surface. The Jersey barrier divides the frame — fire-lit on the near side, pure black on the far side. An overhead green motorway sign on a steel gantry is partially illuminated by the fire below, route numbers in white. Smoke columns rise and flatten against the dark sky.",
+        "camera_philosophy": "Anamorphic 2.39:1 — fire is the only light source and it must dominate every frame. Shoot wide and let the flames do the work — 24mm establishing shots where the burning vehicles are compositional anchors and everything beyond the fire radius falls to black. The armored van sits in the middle distance, caught in amber light, a sitting target. One tight 100mm on the spike strips — tiny, industrial, almost invisible against the debris. The camera stays low, road-level, Deakins fire-light aesthetic from Sicario's tunnel sequence. No figures visible — the gang is already gone. The fire burns alone.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Ultra-wide 24mm anamorphic at road level — two burning vehicles filling the left two-thirds of frame, flames active, orange-amber light spilling across wet asphalt. Spike strips catch firelight in a thin reflective line across the remaining lane. The armored cash transport van sits in the right third, stopped, its heavy grey body lit amber on the near side and black on the far side. The Jersey barrier runs through the center of frame. Overhead, the green motorway sign glows faintly in the fire-light. Smoke rises into black sky. No figures. The gang is gone.",
+        "role": "establish_wide",
+        "narrative_function": "The most visually extreme frame in the documentary — fire, spike strips, an armored van trapped on a motorway at night. This is the image that makes viewers pause and rewind, the escalation from chocolate bars to burning blockades made visceral."
+      },
+      {
+        "description": "Tight 100mm on the spike strips laid across the asphalt — dark steel teeth barely visible against debris-strewn road surface. Shattered glass fragments catch orange firelight around the strips. The burning van is a soft amber blur in the background. The spike strips are small, precise, industrial — the tool of a professional operation rendered almost invisible among the chaos.",
+        "role": "object_insert",
+        "narrative_function": "The detail that separates this from random violence — spike strips are purchased, transported, deployed with precision. This single object proves planning, and its near-invisibility among the debris mirrors how cargo crime hides inside noise."
+      },
+      {
+        "description": "Medium-wide 35mm from behind the armored cash transport van, looking past its heavy rear doors toward the burning blockade ahead. The van's dark grey bulk fills the bottom third of frame. The fire reflects in the van's rear window and metal surfaces. The road between the van and the flames is empty — scattered glass, melted rubber, the spike strips barely visible. The gap between the van and the fire is a no-man's-land. Four hundred thousand euros already removed.",
+        "role": "action_wide",
+        "narrative_function": "The armored van as victim — a vehicle designed to resist theft rendered helpless by infrastructure, trapped between fire and spikes on a public motorway. The empty road between van and flames tells the audience the extraction already happened."
+      }
+    ],
+    "visual_callbacks": [
+      "The fire-lit establish_wide must be the visual opposite of C11 DUGNY_HEIST's cold, dark, silent warehouse — same criminal result (cargo gone), opposite visual register (apocalyptic amber vs. security-light blue-black). The contrast between C11's surgical silence and C13's burning violence shows the range of the threat.",
+      "The armored van framed through fire must callback to the Italian highway shoulder from the opening — both are vehicles stopped on roads, both are aftermath shots, but C01 is cold daylight and a man with zip ties while C13 is burning amber and an empty road. The escalation arc of the documentary lives in that comparison."
+    ]
+  },
+  "C14": {
+    "cluster_mood": "The world turns a crisis into content — Dawber watching the meme machine consume his life's work in real time, the blue glow of monitors showing him exactly how little anyone takes this seriously, the loneliest kind of vindication",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "The office at its most suffocating. Dawber's dual monitors are the dominant light source — one showing a news article with the Nestlé press release headline, the other showing a social media feed scrolling with KitKat memes and brand responses. The overhead fluorescent is off or dimmed. Manila folders are pushed to the edges of the desk, displaced by the monitors' importance. The corkboard behind him is dense with pinned incident photos and motorway maps — the accumulated evidence of years. A printout of the press release sits on the desk, partially visible. The filing cabinet drawer is closed. The room is small, cramped, and the monitor light makes it feel like a surveillance station.",
+        "camera_philosophy": "Monitor glow is the only light — everything outside the screens' reach falls to deep shadow. Shoot Dawber at 85mm in profile or three-quarter, his face lit by the blue-white wash of the screens, the corkboard behind him a dark mass of pinned evidence. The monitors' content should be readable in insert shots — the jokes, the brand posts, the headlines. The contrast between what's ON the screens (comedy) and what's AROUND the screens (a decade of unsolved cases) is the visual argument. Tight, claustrophobic, the room closing in.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Character medium 85mm — Dawber in three-quarter profile, lit entirely by the dual monitors in front of him. His face reads cool blue-white, every line and crease visible. His expression is flat — not angry, not amused, just the practiced stillness of a man watching something he predicted happen exactly as he predicted. The NAVCIS lanyard catches a thin line of monitor light. Behind him, the corkboard is a dark rectangle of pinned papers, unreadable but dense. The filing cabinet is a shadow. The room barely exists beyond the light cone.",
+        "role": "character_medium",
+        "narrative_function": "The definitive Dawber image — a man whose decade of warnings are being validated and mocked simultaneously, his face the only human element in a frame dominated by screens showing jokes about his crisis"
+      },
+      {
+        "description": "Object insert — tight on one monitor screen showing a social media feed. Ryanair's plane-eating-KitKat post visible, a KFC response below it, engagement numbers climbing. The screen's blue-white glow spills onto the desk surface where a printed spreadsheet of cargo theft statistics is partially visible beneath the monitor's base. The juxtaposition is surgical — meme engagement metrics sitting on top of seven hundred million pounds in annual losses.",
+        "role": "object_insert",
+        "narrative_function": "The collision of two realities in a single frame — viral comedy metrics literally resting on the data Dawber has presented to committees for three years, the system's priorities made physical"
+      },
+      {
+        "description": "Wide 24mm from the office doorway looking in — the entire room visible, small and cramped. Dawber is a silhouette against the dual monitor glow, the only light source. The corkboard, the filing cabinet, the stacked folders on the desk edges — all visible as dark shapes. The ceiling tiles are barely lit. The doorframe creates a natural vignette. One man in a box, watching the world laugh.",
+        "role": "establish_wide",
+        "narrative_function": "The isolation shot — Dawber's windowless office revealed as a cell, the monitor glow the only connection to the outside world, and that connection is delivering mockery of everything he's fought for"
+      },
+      {
+        "description": "Tight 100mm insert on Dawber's hands — still, resting on the desk surface on either side of the keyboard. Not typing. Not reaching for the phone. Not flipping through files. Just still. The monitor light catches the edge of his scuffed watch. The spreadsheet printout is visible beneath his right hand. The stillness of the hands tells the audience he has nothing left to do — the machine is running without him.",
+        "role": "object_insert",
+        "narrative_function": "Dawber's helplessness made physical — hands that have written five thousand case files now have nothing to do but watch the spectacle unfold, the stillness more devastating than any outburst"
+      }
+    ],
+    "visual_callbacks": [
+      "Dawber's character_medium under monitor glow must directly echo C10 CARGO_AT_REST's character_medium under briefing room fluorescent — same 85mm, same isolation in frame, same man, different light. The fluorescent-to-monitor-glow shift marks his transition from actively fighting to passively witnessing.",
+      "The wide doorway establish_wide of Dawber silhouetted against monitors must contrast with C08 SAME_COMMITTEES' establish_wide — in C08 he's a small figure in a large formal room full of people who won't listen; in C14 he's a small figure in a tiny room alone, and the world is talking but saying the wrong thing. Both frames make him small. The architecture of indifference changed, the result identical."
+    ]
+  },
+  "C15": {
+    "cluster_mood": "Absurdity weaponized — the most powerful legislative body in the world using stolen chocolate as a rhetorical prop, the gap between institutional gravitas and the triviality of what got their attention is the entire point.",
+    "location_overrides": {
+      "US_SENATE_CHAMBER": {
+        "visual_state": "The chamber in mid-session — not packed, not empty, the listless attendance of a routine afternoon. A senator at a mahogany desk with a printed document in hand, microphone live, water glass half-empty. The printed bill document visible on the desk surface, a highlighted passage catching overhead light. The vast semicircular architecture dwarfs the handful of occupied desks — the scale of the room versus the mundanity of the moment.",
+        "camera_philosophy": "Shoot wide and symmetric from the gallery level — the audience looks DOWN on the chamber the way C-SPAN does, formal and detached. Never handheld, never intimate. The architecture should dominate every frame. When cutting to the desk with the bill, use a long 135mm compression shot from across the chamber — the senator is small in the frame, the columns enormous behind them. The visual grammar says: this institution is vast, and what it's discussing is tiny.",
+        "ambient_population": {
+          "description": "Senators seated at scattered mahogany desks, some leaning back, some reading papers, one aide leaning down to whisper to a seated senator. A page in dark suit crossing the floor with documents. Gallery above has sparse visitors seated behind brass railings.",
+          "count_range": [
+            12,
+            16
+          ],
+          "wardrobe": "Dark charcoal and navy suits, white or pale blue dress shirts, conservative ties. Page in matching dark suit. Gallery visitors in business casual — muted colors, no bright clothing.",
+          "placement": "Senators distributed across the horseshoe — clusters of 2-3 occupied desks with empty desks between them. Page mid-stride crossing the floor at right third of frame. Gallery visitors seated in the upper background, visible but not prominent."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide symmetric shot from the visitors' gallery looking down at the full semicircular chamber — mahogany desks arranged in their horseshoe, Corinthian columns framing the marble dais, scattered senators at their desks. The vastness of the architecture against the sparse attendance. Warm gold from gilded sconces catches the marble and brass. The printed bill document is a white rectangle on one desk in the mid-ground, too small to read but visible.",
+        "role": "establish_wide",
+        "narrative_function": "Establishes the absurd scale mismatch — the full weight of the US Senate chamber mobilized over chocolate bars. The architecture says power; the empty desks say nobody cares enough to show up."
+      },
+      {
+        "description": "Tight 100mm shot from across the chamber — a senator's desk surface fills the lower third of frame, microphone stem rising from the left edge, the printed bill document visible with highlighted text, a water glass beside it. Behind and above, out of focus, the massive Corinthian columns and marble walls dissolve into warm golden bokeh. The document is sharp; the institution is a blur.",
+        "role": "object_insert",
+        "narrative_function": "The bill that mentions 400,000 KitKats by name — a legislative document reduced to a marketing footnote. The shallow depth of field isolates the absurdity of the text against the blurred grandeur of the chamber."
+      },
+      {
+        "description": "Medium shot from low angle — a senator at their mahogany desk, microphone close, one hand resting on the printed document, the other gesturing mid-speech. Warm overhead light catches the gilded sconce on the marble wall behind them. The senator's expression is earnest, performative. The nameplate in its acrylic holder is visible at the desk edge.",
+        "role": "character_medium",
+        "narrative_function": "The moment the Senate uses stolen chocolate as a talking point — the earnest delivery against the ridiculous subject creates the dissonance the narrator is describing. This is political theatre, and it needs to look like it."
+      }
+    ],
+    "visual_callbacks": [
+      "C15's wide gallery shot of the Senate chamber — scattered attendance, institutional grandeur deployed for trivial subject matter — visually rhymes with C21's briefing room where Dawber presents to a committee. Same architectural formality, same sparse engagement, same man-versus-institution framing. The comparison: America's Senate and Dawber's committee room produce identical results — nothing."
+    ]
+  },
+  "C16": {
+    "cluster_mood": "The hangover after the party — the world has moved on to the next joke, and Dawber is still here, in the same chair, under the same fluorescent light, knowing exactly what comes next because it's the same thing that always comes next: nothing.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "The office at its most claustrophobic. Dawber's desk is buried under manila folders — more than previous clusters, visibly worse. The dual monitors show spreadsheets with climbing numbers. The corkboard behind him is dense with incident photos and motorway maps, push-pins clustered so tightly they overlap. A printed news article about the KitKat heist is pinned at the edge of the corkboard, slightly askew — the only new addition. The filing cabinet's top drawer is fully open now, folders crammed in. An empty coffee mug sits on a stack of printouts. The overhead fluorescent panel buzzes with flat cool-white light that makes everything look exhausted.",
+        "camera_philosophy": "Locked off, no movement. Shoot on a 50mm from the doorway — Dawber framed dead centre, the walls closing in from both sides. The room should feel like it's shrinking around him. Never go wide enough to give him breathing room. Never go tight enough to make it intimate. Hold him at the distance of institutional surveillance — observed but not helped. The fluorescent light should flatten everything. No shadows, no depth, no escape.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Medium shot from the doorway, 50mm — Dawber seated at his grey steel desk, facing camera, both monitors flanking him like blinders. Manila folders stacked high on both sides of the desk. His navy suit jacket hangs open, pale blue shirt slightly creased. NAVCIS lanyard visible against his chest. His hands are still on the desk surface, palms down on a printed spreadsheet. His expression is flat — not angry, not sad, just the absence of surprise. The corkboard behind him is a dense collage of incident photos and maps. Fluorescent light presses down on everything equally.",
+        "role": "character_medium",
+        "narrative_function": "This is Dawber's reaction to the entire media circus — he's not reacting. The stillness IS the reaction. While the world laughed, he sat here. While brands posted, he sat here. The shot must communicate that this man has watched this exact cycle before and knows exactly how it ends."
+      },
+      {
+        "description": "Tight insert — Dawber's hands resting flat on a printed spreadsheet, the numbers visible beneath his fingers. The spreadsheet shows rising figures in columns. His scuffed black shoes are just visible under the desk in the lower frame. The NAVCIS ID badge on his lanyard hangs forward, resting on the paper. The desk surface around the spreadsheet is cluttered with folder edges and a cold coffee mug. Overhead fluorescent reflected in the desk's grey steel surface.",
+        "role": "object_insert",
+        "narrative_function": "The data that nobody reads — Dawber's entire argument reduced to numbers on a page that his hands are pressing flat, as if holding the evidence down will make someone look at it. The insert grounds the audience in the physical weight of his futility."
+      },
+      {
+        "description": "Wide shot from the corner of the room — the full office visible. Dawber small in his chair, dwarfed by the filing cabinet to his left and the corkboard wall behind him. The door frame visible at the right edge, the corridor beyond it dark. The room is a box. He is inside it. The fluorescent light makes the off-white walls glow flat. Every surface is covered in paper.",
+        "role": "establish_wide",
+        "narrative_function": "The box shot — Dawber contained by his own office, surrounded by five thousand cases, the physical space a metaphor for the institutional trap. The dark corridor beyond the door suggests a world that has already moved on."
+      }
+    ],
+    "visual_callbacks": [
+      "C16's locked-off doorway shot of Dawber at his desk must visually match earlier NAVCIS office clusters — same angle, same flat fluorescent light, same desk — but the desk is MORE buried, the corkboard MORE dense, the man MORE still. The repetition is the point: nothing changes except the volume of paper.",
+      "C16's dark corridor beyond the door frame rhymes with C21's briefing room — both show Dawber trapped inside institutions that acknowledge him without acting."
+    ]
+  },
+  "C17": {
+    "cluster_mood": "A twist of clever hope — the joke object becomes a weapon. The supermarket aisle transforms from mundane retail space into an evidence grid, every chocolate bar on the shelf suddenly a potential tripwire. The audience should feel the thrill of an investigation finally getting creative.",
+    "location_overrides": {
+      "TESCO_SUPERMARKET_INTERIOR": {
+        "visual_state": "A confectionery aisle — steel shelving units stacked with chocolate bars in bright packaging on both sides. KitKat boxes prominent at eye level on the right shelf, the familiar red-and-white branding unmistakable. A shopper's hand holds a chocolate bar package, turning it to reveal the back where an eight-digit batch code is printed in small text. A smartphone screen nearby shows a batch code entry interface. The linoleum floor is bright under the relentless strip lighting. A shopping trolley sits mid-aisle. End-cap display with Tesco blue-and-red signage overhead.",
+        "camera_philosophy": "Two modes. Wide establishing shot: shoot straight down the aisle at eye level, symmetrical vanishing point, the endless retail perspective — Kubrickian in its flatness. The fluorescent strip lighting should make the aisle feel infinite and surveilled. Then SNAP to extreme macro for the batch code — 100mm tight, shallow depth of field, the eight digits sharp while the retail world dissolves behind them. The transition from wide retail mundanity to forensic close-up IS the narrative — the moment the ordinary becomes evidence.",
+        "ambient_population": {
+          "description": "Shoppers browsing in the aisle — a figure with a trolley examining products on a shelf, another figure walking past the far end of the aisle with a basket. A Tesco employee in branded polo shirt restocking shelves at the far end.",
+          "count_range": [
+            3,
+            5
+          ],
+          "wardrobe": "Shoppers in casual everyday clothes — jackets, jumpers, jeans, muted practical colors. Tesco employee in navy polo shirt with red-and-blue Tesco logo, dark trousers.",
+          "placement": "One shopper mid-aisle on the left side examining a shelf, back to camera. Second shopper walking through the far background. Tesco employee at the far end of the aisle, partially obscured by the end-cap display, crouching to stock a low shelf."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide symmetric shot straight down the confectionery aisle — steel shelving on both sides converging to a vanishing point, fluorescent strip lighting running in parallel lines on the ceiling above. KitKat packaging visible in red-and-white at eye level on the right shelf. A shopping trolley sits mid-aisle. The linoleum floor is polished and bright. A shopper in the mid-ground reaches for a product. Tesco blue-and-red signage hangs overhead. The aisle is aggressively normal.",
+        "role": "establish_wide",
+        "narrative_function": "The retail environment as surveillance grid — every one of these bars is now a potential tracking device. The wide symmetry and flat lighting make the aisle feel like a diagram, a system to be searched. The mundane supermarket just became an evidence room."
+      },
+      {
+        "description": "Extreme macro insert — a chocolate bar package held between thumb and forefinger, rotated to show the back. The eight-digit batch code is tack-sharp in the centre of frame, printed in small dark text on the wrapper. The retail aisle dissolves into a bright blur of color and fluorescent glow behind. Shallow depth of field at 100mm. The code is the only thing in focus in the entire frame.",
+        "role": "object_insert",
+        "narrative_function": "The transformation moment — a marketing novelty becomes forensic evidence. This eight-digit code is the link between a stolen truck on an Italian highway and a chocolate bar on a British shelf. The macro isolation forces the audience to see what investigators see: data, not candy."
+      },
+      {
+        "description": "Medium shot — a smartphone screen filling the right third of frame showing a batch code entry interface, digits being typed. Behind the phone, out of focus, the KitKat shelf display stretches away in warm red-and-white bokeh. A figure's hand holds the phone steady, the chocolate bar package visible in their other hand at the bottom edge of frame. The fluorescent strip light creates a white line of reflection across the phone screen.",
+        "role": "character_medium",
+        "narrative_function": "The public becomes the investigator — every consumer with a phone and a chocolate bar is now part of the operation. The split focus between phone screen and shelf display shows the two worlds colliding: retail and criminal investigation."
+      }
+    ],
+    "visual_callbacks": [
+      "C17's macro batch code insert visually rhymes forward to C20's BARBECUE_LOOP — both show consumer products on Tesco shelves that are secretly stolen goods. C17's code is hope (tracking); C20's barcode is despair (the system buying back its own stolen property). Same store, same flat lighting, opposite meaning."
+    ]
+  },
+  "C18": {
+    "cluster_mood": "The door rolls up and the audience sees a decade of failure stacked on pallets — the visual proof that stolen cargo doesn't vanish, it just waits. Dawber stepping into this warehouse is a man walking through the physical archive of everything he's been trying to tell people.",
+    "location_overrides": {
+      "BRADFORD_WAREHOUSE": {
+        "visual_state": "The green roller door is fully open, morning daylight flooding the front half of the warehouse. Dust particles hang in the light shafts. Wooden pallets are stacked in rough rows — the front rows are shrink-wrapped and relatively organized, boxes of golf equipment visible through clear wrap. Deeper in, the organization breaks down: torn cardboard boxes revealing Asics shoe boxes stacked haphazardly, lawnmower cartons leaning against each other. At the very back, partially hidden by taller stacks, a single pallet with a label reading 'Eyelash technology' is wedged between boxes. The concrete floor is cracked and dusty with oil stains near the entrance. Cobwebs drape from the steel I-beam running the length of the ceiling. The rear half of the warehouse is dark — the daylight falls off sharply past the halfway point, making the deeper stacks into silhouettes.",
+        "camera_philosophy": "The warehouse is two zones: daylight and dark. Shoot the establishing shot from outside looking in — Dawber silhouetted against the bright interior, the golden morning light behind him. Then reverse: shoot FROM inside the dark rear of the warehouse looking TOWARD the open door and the light. Dawber walks deeper, moving from lit to unlit, the camera retreating before him into the shadows. Use a wide 24mm to show the scale of the stolen goods. The pallets should tower. The depth should seem infinite. When isolating specific stolen items, use a 85mm to compress the stacks — golf clubs, shoe boxes, lawnmowers all layered on top of each other, the absurdity of the inventory visible in a single compressed frame.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide shot from outside the warehouse — the dark green roller door fully open, morning daylight flooding inside. Dawber stands at the threshold, his stocky silhouette framed by the bright rectangular opening, navy suit jacket catching the light on one shoulder. Inside, rows of wooden pallets stretch into the darkness. Dust motes swirl in the light shaft between him and the first row of shrink-wrapped goods. The aged red-brown brick walls frame the scene on both sides. The scale is immediately clear — this is not a closet, this is years of cargo.",
+        "role": "establish_wide",
+        "narrative_function": "The reveal — the door opens and the audience sees what Dawber has been trying to tell everyone. The silhouette-to-lit-interior contrast creates the visual shock. Dawber is small against the volume of stolen goods, and that proportion IS the story."
+      },
+      {
+        "description": "Tracking wide from inside the dark rear of the warehouse — camera slowly retreating as Dawber walks deeper in, moving from the bright daylight zone into the shadow zone. Pallets of golf equipment pass on his left, Asics shoe boxes stacked head-high on his right. The daylight behind him becomes a bright rectangle shrinking in the background. His face transitions from lit to half-shadow. His NAVCIS lanyard catches the last of the light.",
+        "role": "action_wide",
+        "narrative_function": "Dawber walking into the darkness is Dawber walking through the evidence of systemic failure. Each pallet he passes is another case, another year, another theft that was classified as trivial. The retreating camera pulls the audience deeper into the warehouse and deeper into the problem."
+      },
+      {
+        "description": "Tight 85mm compressed insert — layers of stolen goods stacked in a single frame. In the foreground, golf club heads protruding from a torn cardboard box. Behind them, the Asics logo on stacked shoe boxes. Behind those, the edge of a lawnmower carton. And just visible at the top of frame, the corner of a pallet label reading 'Eyelash technology.' Morning daylight from the open door catches the foreground items; the rear items fall into shadow. The compression makes them look like geological strata — layers of theft deposited over years.",
+        "role": "object_insert",
+        "narrative_function": "The absurdist inventory in a single frame — golf clubs, trainers, lawnmowers, and eyelash technology, all stolen, all warehoused, all patiently waiting for grey-market distribution. The telephoto compression turns years of cargo crime into a cross-section, a core sample of the problem."
+      }
+    ],
+    "visual_callbacks": [
+      "C18's establishing wide — Dawber silhouetted in the warehouse doorway, light behind him, stolen goods ahead — must be the visual inverse of C16's office shot. In C16, Dawber is trapped inside a box of paper (reports about theft). In C18, he's standing at the mouth of a box of stolen goods (the theft itself). Same man, same posture, opposite containers.",
+      "C18's deep-warehouse darkness rhymes with the Dugny warehouse in earlier Act III clusters — both are storage spaces where stolen goods wait in darkness. But Dugny was the criminals' precision; Bradford is the aftermath Dawber finds years later. Same visual vocabulary, different owner."
+    ]
+  },
+  "C19": {
+    "cluster_mood": "Gallows humor curdling into exhaustion — the stolen goods list is so absurd it should be comedy, but Dawber's face turns each punchline into a verdict. Guinness kegs, premium cheddar, baby formula — the catalog gets funnier and the man presenting it gets deader.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "Dawber's desk is a disaster of case files — more folders than C16, some open, revealing photographs of stolen goods. One folder shows a photo of stacked Guinness kegs. Another has a printout about baby formula pricing. The dual monitors display different case databases. The corkboard is completely saturated — no bare cork visible, every inch covered in photos, maps, and notes layered on top of each other. The filing cabinet drawer is now fully open, folders jammed at angles. A second coffee mug has appeared, both empty. The overhead fluorescent is the same merciless flat white. The room feels like it's being consumed by paper.",
+        "camera_philosophy": "Tighter than C16 — push the 50mm to a 65mm, crop the walls out, make the frame about Dawber and the paper closing in. Shoot slightly below eye level so the stacked folders on his desk create a wall between him and the camera. The audience should feel like they're peering over a barricade of cases to see him. When cutting to case file inserts, use a direct overhead — the files laid flat, photographed like evidence, clinical and absurd simultaneously. The fluorescent light should be even more oppressive than C16 — no variation, no mercy.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Medium shot at 65mm, slightly below eye level — Dawber behind his desk, but the desk is a barricade of open manila folders and printouts stacked so high they partially obscure his torso. His navy jacket is off now, draped over the back of his swivel chair, pale blue shirt with sleeves pushed to the forearms. His face is visible above the paper wall, expression flat — the look of a man reciting a list he's memorized against his will. The NAVCIS lanyard hangs forward. Behind him, the corkboard is so dense with pinned material it reads as a solid wall of evidence. Fluorescent light presses everything flat.",
+        "role": "character_medium",
+        "narrative_function": "Dawber buried in the absurdist catalog — the paper wall between him and the camera is the wall between him and the institutions that should be helping. The jacket off, sleeves up, says this isn't a presentation anymore. This is a man drowning in his own caseload."
+      },
+      {
+        "description": "Direct overhead insert — the desk surface as seen from above. An open case folder shows a photograph of stacked Guinness kegs in a warehouse. Next to it, another folder with a printout showing baby formula pricing charts. A third folder edge shows the words 'premium cheddar' in a police report header. Dawber's hands are visible at the bottom of frame, one holding a folder open, the other resting flat. The desk surface is barely visible between the layers of paper. The overhead fluorescent creates no shadows — everything is equally lit, equally damning.",
+        "role": "object_insert",
+        "narrative_function": "The absurdist catalog rendered as evidence photography — Guinness, cheese, baby formula, all laid out with forensic detachment. The overhead angle turns Dawber's desk into a crime scene, which is exactly what it is. The audience reads the absurd inventory and realizes these are all real cases on one man's desk."
+      },
+      {
+        "description": "Tight character shot — Dawber's face in profile, 85mm, the saturated corkboard behind him filling the entire background. Incident photos, motorway maps, and colored push-pins create a mosaic of overlapping evidence. His expression is weary, jaw set, eyes directed at something off-frame — another file, another case. The fluorescent light catches the sheen on his forehead. The NAVCIS ID badge is visible at his collar. The corkboard behind him reads like a conspiracy wall, except every connection on it is real.",
+        "role": "character_reaction",
+        "narrative_function": "The human cost — Dawber's face against the wall of everything he carries. The profile angle shows the weight literally behind him. This is the shot that makes the audience feel the exhaustion, not just understand it."
+      }
+    ],
+    "visual_callbacks": [
+      "C19's desk-as-barricade shot must be a direct escalation from C16's desk shot — same office, same angle, but MORE paper, jacket OFF, the physical environment measurably worse. The audience should feel the accumulation between clusters like sediment layers.",
+      "C19's overhead desk insert — case files as evidence photography — rhymes with C18's compressed telephoto of stacked stolen goods. Both shots say 'look at how much has been stolen.' C18 shows the goods; C19 shows the paperwork. Same problem, different form."
+    ]
+  },
+  "C20": {
+    "cluster_mood": "The ouroboros — a system so broken it eats its own tail. The audience should feel a slow dawning horror as they realize the barbecues completed a perfect loop: stolen from Tesco, fenced through intermediaries, sold back to Tesco. The punchline that isn't funny.",
+    "location_overrides": {
+      "TESCO_SUPERMARKET_INTERIOR": {
+        "visual_state": "A home and garden aisle — steel shelving units on both sides, but now the shelves hold boxed barbecue grills in branded cardboard packaging. The boxes are stacked neatly, price labels visible on the shelf edge — red Tesco price cards with white text. A barcode on the nearest box is prominent. A shopping trolley sits nearby with a boxed barbecue already placed inside it. The fluorescent strip lighting is identical to C17 — same flat, shadowless, relentless retail illumination. The linoleum floor is the same bright polished surface. The aisle feels like the exact same store, because it is. Tesco blue-and-red signage overhead.",
+        "camera_philosophy": "Mirror C17's camera language exactly — same symmetric aisle vanishing point for the wide, same eye-level approach. The audience should feel déjà vu before they understand why. But where C17 went to macro on the batch code with hope, C20 stays at medium distance. The barbecue boxes are just... on the shelf. No forensic close-up, no investigative energy. The camera doesn't investigate because the system didn't investigate. Shoot flat, shoot neutral, let the fluorescent lighting do the deadening work. The horror is in the normalcy.",
+        "ambient_population": {
+          "description": "A shopper casually placing a boxed barbecue grill into a trolley. Another shopper examining a price label further down the aisle. A Tesco employee walking past the far end with a handheld scanner.",
+          "count_range": [
+            3,
+            4
+          ],
+          "wardrobe": "Shoppers in casual everyday clothes — light jackets, jeans, trainers, muted practical colors. Tesco employee in navy polo shirt with Tesco branding, dark trousers, lanyard with staff badge.",
+          "placement": "Primary shopper with trolley in the mid-ground right side, loading a barbecue box. Second shopper further down the aisle on the left, back to camera. Tesco employee passing through the far background, small in frame."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide symmetric shot straight down the home and garden aisle — identical framing to C17's confectionery aisle. Steel shelving converging to vanishing point, fluorescent strips overhead, polished linoleum floor. But the shelves hold boxed barbecue grills instead of chocolate. A shopper mid-aisle loads a boxed barbecue into a trolley. Everything is normal. Everything is stolen. The Tesco signage hangs overhead. The lighting is flat and indifferent.",
+        "role": "establish_wide",
+        "narrative_function": "The visual mirror of C17 — same store, same camera, same flat lighting, different product, completely different meaning. In C17, the supermarket was an evidence grid full of hope. Here, it's the endpoint of a loop the system couldn't break. The audience recognizes the framing and feels the sickening repetition."
+      },
+      {
+        "description": "Medium shot — a boxed barbecue grill on the steel shelf, price label visible on the shelf edge in red and white. The barcode on the box faces camera. The box sits among identical boxes, neatly stacked, indistinguishable from any legitimate product. A shopper's hand enters frame reaching for the box — casual, unhurried, a normal purchase. The fluorescent light makes the cardboard read flat brown, the price card crisp white-and-red. No drama. No clue that this product was stolen, fenced, and resold back to the store that originally ordered it.",
+        "role": "object_insert",
+        "narrative_function": "The barbecue that completed the loop — stolen from Tesco's supply chain, bounced through grey-market intermediaries, and placed back on Tesco's shelf for Tesco to repurchase. The normalcy of the shot IS the horror. There is no visual evidence that anything is wrong, and that's the point."
+      }
+    ],
+    "visual_callbacks": [
+      "C20's wide aisle shot MUST match C17's wide aisle shot exactly — same symmetric framing, same vanishing point, same eye-level camera height, same flat fluorescent strip lighting. The only differences are the product on the shelves (barbecues vs. chocolate) and the emotional register (despair vs. hope). The visual echo forces the audience to feel the system's circular failure.",
+      "C20's barbecue price label on the Tesco shelf rhymes backward with C17's batch code insert — both are close-ups of retail products with identifying information. C17's code could catch criminals; C20's barcode couldn't even catch the loop. Same visual grammar, opposite outcomes."
+    ]
+  },
+  "C21": {
+    "cluster_mood": "The final institutional betrayal — Dawber standing at a lectern delivering the same numbers to the same polite, attentive, utterly inert committee for the third consecutive year. The audience should feel the specific suffocation of being heard and ignored simultaneously.",
+    "location_overrides": {
+      "GOVERNMENT_BRIEFING_ROOM": {
+        "visual_state": "The briefing room in afternoon session — Dawber standing at the wooden lectern to the left of the projection screen, which displays a bar chart showing cargo theft numbers climbing year over year. The long conference table is occupied but not full — perhaps eight of twelve seats taken, navy-blue chairs pushed in. Name placards in acrylic holders at each seat. Water carafes are half-empty — the meeting has been going on for a while. Printed briefing documents sit at each place, some unopened. The wall clock above the door reads mid-afternoon. The oak-veneer panels glow warm under the formal lighting. Everything is proper, ordered, and completely futile.",
+        "camera_philosophy": "Shoot formal and static — this is an institutional room and the camera should behave institutionally. The establishing shot is from the foot of the table looking toward Dawber at the lectern, the full length of the table and its occupants between camera and speaker. This distance is the point — Dawber is far away, separated from the camera by a barrier of committee members who will thank him and do nothing. For Dawber at the lectern, use a 85mm from the side — compress him against the projection screen so the climbing bar chart looms behind his shoulder. For the committee, shoot from Dawber's POV looking down the table — attentive faces, polite postures, closed briefing documents. The formality of the room should feel like a cage.",
+        "ambient_population": {
+          "description": "Committee members seated at the conference table — some making notes, one leaning back with arms crossed, one with reading glasses pushed up on their forehead. A civil servant aide sits against the wall behind the committee, notepad in lap. Another aide stands near the door.",
+          "count_range": [
+            8,
+            10
+          ],
+          "wardrobe": "Committee members in dark charcoal or navy suits, white or pale shirts, conservative ties. One woman in a dark grey blazer and white blouse. Aides in slightly less formal attire — dark jumpers, open collars, lanyards with civil service IDs.",
+          "placement": "Eight figures seated around the conference table — five on the far side facing camera, three on the near side with backs or profiles to camera. One aide seated against the left wall in a straight-backed chair. One aide standing near the door at the right edge of frame."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide shot from the foot of the conference table — the full length of the dark polished table stretches away from camera toward Dawber at the lectern. Committee members in navy and charcoal suits line both sides. Water carafes and name placards punctuate the table surface. At the far end, Dawber stands at the wooden lectern, small in the frame, the projection screen behind him showing a bar chart with numbers climbing. The oak-veneer walls and coffered ceiling press in from above and both sides. The wall clock is visible above the door. The room is formal, warm, suffocating.",
+        "role": "establish_wide",
+        "narrative_function": "The distance shot — Dawber separated from the audience by twelve feet of conference table and eight committee members who will listen politely and change nothing. The formal architecture dwarfs him. The climbing bar chart behind him tells the story the committee won't act on. This is the third year he's stood here."
+      },
+      {
+        "description": "Side-angle 85mm — Dawber at the lectern, compressed against the projection screen. The bar chart is visible over his left shoulder, the bars climbing year after year. His navy suit jacket is buttoned, pale blue shirt formal, NAVCIS lanyard at his chest — he dressed for this, he prepared for this. His hands grip the lectern edges. His jaw is set. His eyes look down the table at the committee. The warm overhead light from the coffered ceiling catches the oak panels and makes the room glow with false warmth. Dawber's face reads cool under the same light — the institutional warmth doesn't reach him.",
+        "role": "character_medium",
+        "narrative_function": "Dawber delivering the same data for the third year — the chart climbing behind him is the visual proof that his warnings have been correct and ignored. His grip on the lectern edges says he's holding himself together. The formal posture is armor. The warm room reads cold because of what's happening inside it."
+      },
+      {
+        "description": "Reverse shot from Dawber's position — looking down the length of the conference table at the committee members. Attentive faces, polite postures, water glasses untouched, briefing documents in front of some members still closed. One member leans back with arms crossed. Another has reading glasses pushed up on their forehead. The name placards are visible. The navy-blue chairs are evenly spaced. The dark blue carpet stretches to the door, where the wall clock reads the same mid-afternoon. Everything is orderly. Everything is the same as last year.",
+        "role": "character_reaction",
+        "narrative_function": "The committee's polite inaction from Dawber's POV — this is what he sees every year. Attentive faces that will produce no action. The closed briefing documents are the tell: some of them aren't even reading along. The audience sees through Dawber's eyes and understands the specific frustration of being technically heard and functionally invisible."
+      },
+      {
+        "description": "Tight insert — a briefing document on the table surface, the cover page visible with printed text and the cargo theft statistics. The document is closed — whoever it was placed in front of hasn't opened it. A water glass sits beside it, full. The acrylic name placard is just visible at the edge of frame. The overhead light catches the polished dark wood surface of the table around the document. The document is pristine, untouched, useless.",
+        "role": "object_insert",
+        "narrative_function": "The unopened briefing document — Dawber's entire case, printed, bound, distributed, and ignored. The full water glass and closed cover page say everything about how this committee engages with cargo crime data. This is the paper version of the system's indifference."
+      }
+    ],
+    "visual_callbacks": [
+      "C21's wide shot from the foot of the table — Dawber small at the far lectern, committee between camera and speaker — must visually rhyme with C15's Senate gallery shot. Both are institutions viewed from a distance, both show a lone figure making a case to a room that won't act. The US Senate discusses chocolate for political theatre; the UK committee hears real data and produces the same result. The framing links them as twins of institutional failure.",
+      "C21's closed briefing document insert directly rhymes with C19's overhead desk insert of open case files — Dawber's desk is drowning in OPEN cases because the committee's copies stay CLOSED. The open-versus-closed paper contrast is the entire relationship between the man doing the work and the institution ignoring it.",
+      "C21's Dawber at the lectern — formal, buttoned, gripping the edges — contrasts with C19's Dawber at his desk — jacket off, sleeves up, buried in paper. The wardrobe shift shows the performance required: he puts the armor back on to face the committee, knowing it won't matter."
+    ]
+  },
+  "C22": {
+    "cluster_mood": "The only warm light in the entire film — a man who lost everything to a job nobody respects, finding something human in the wreckage. Tender but earned, not sentimental. The audience should feel the relief of finally seeing Dawber in a space that isn't trying to crush him.",
+    "location_overrides": {
+      "DAWBER_HOME_KITCHEN": {
+        "visual_state": "Evening light, warm and amber. The toaster sits on the laminate counter still with its price sticker half-peeled. The microwave is plugged in beside a kettle, the slow cooker next to the fridge — all three clustered together like a display in a charity shop. Two mismatched mugs sit drying on a tea towel beside the sink. A woman's cardigan is draped over the back of a chair just visible at frame edge. The kitchen is small but lived-in — not decorated, just occupied. This is the kitchen of someone who started over with three appliances and found it was enough.",
+        "camera_philosophy": "Warm, static, medium focal lengths — 50mm to 65mm. No surveillance aesthetic, no institutional framing. Shoot from chest height, not overhead. Let the camera sit where a person would sit. The stillness here is comfort, not oppression. Shallow depth of field — the background softens into warm amber pools. This is the only cluster in the entire project where the camera is allowed to be gentle.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Medium shot, 50mm. Dawber standing at the laminate counter, one hand resting on the chrome toaster, the other holding a mug. His navy jacket is off — pale blue shirt with sleeves rolled to the forearm. The warm amber ceiling light catches the chrome toaster and the stainless sink behind him. His posture is different here: shoulders dropped but not burdened, weight settled rather than braced. The NAVCIS lanyard is gone. Behind him on the open shelf, mismatched crockery — two sets of everything, clearly merged from different households.",
+        "role": "character_medium",
+        "narrative_function": "The only shot in the film where Dawber looks like a human being instead of a bureaucratic casualty. The rolled sleeves, the absent lanyard, the warm light — every detail signals that this is the one space the job hasn't colonized."
+      },
+      {
+        "description": "Object insert, tight 85mm. The toaster, the microwave, and the slow cooker lined up on the laminate counter — three appliances in a row, each one slightly different in age and brand. The warm under-cabinet light strip catches the chrome surfaces. A price sticker is half-peeled on the toaster. Behind them, slightly out of focus, two mugs sit together on a tea towel. The framing is deliberate: these three objects are the entire domestic inventory of a man who started over.",
+        "role": "object_insert",
+        "narrative_function": "The three appliances ARE the punchline and the pathos simultaneously. The audience has just heard that Dawber bought a toaster, a microwave, and a slow cooker from a woman he'd eventually move in with. These objects are the only good thing cargo crime ever produced — showing them with warmth and specificity earns the emotional beat."
+      },
+      {
+        "description": "Wide shot from the kitchen doorway, 35mm. The full galley kitchen visible — narrow, compact, warm amber light filling the space. Dawber at the counter with his back half-turned, reaching for something on the open shelf. The slow cooker is on, lid fogged with condensation. The window above the sink is dark — evening outside. The entire frame is small, domestic, enclosed — the opposite of every highway and warehouse in the film. The warmth of the light is almost startling after sixteen minutes of steel-blue and sodium.",
+        "role": "establish_wide",
+        "narrative_function": "Establishes the kitchen as a visual counterpoint to every other location in the film. The smallness is the point — after warehouses, highways, and committee rooms, this tiny warm kitchen is where the story finds its only moment of grace."
+      }
+    ],
+    "visual_callbacks": [
+      "The warm amber light in this kitchen must read as a direct inversion of the NAVCIS office fluorescent in C04/C23/C28 — same man, opposite light, opposite posture. The contrast should be unmistakable if frames are placed side by side."
+    ]
+  },
+  "C23": {
+    "cluster_mood": "The sickening return to zero. The audience just saw Dawber in warm kitchen light — now they're back under the fluorescents, and the case board hasn't changed. The feeling is institutional rigor mortis: nothing solved, nothing moved, nothing coming.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "The office looks exactly as it did in Act I and Act II — that is the point. Same manila folders, same dual monitors, same corkboard. But now the stacks are higher. Three additional folders sit on the edge of the desk, closed. The corkboard has the same motorway maps but new incident photos pinned over old ones — layered, not replaced. A printed spreadsheet on the desk shows a column of figures with several rows highlighted in yellow marker. The filing cabinet's top drawer is still slightly ajar. Nothing has been resolved. Nothing has been removed. The room has only accumulated.",
+        "camera_philosophy": "Return to the exact surveillance grammar of the earliest NAVCIS shots — locked-off, symmetric, 35mm wide from the doorway. No handheld, no movement. The camera doesn't push in because there's nowhere to go. Flat institutional light, no shadows, no drama. The absence of visual energy IS the statement.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide shot, 35mm, locked-off from the office doorway — the identical framing used in the first NAVCIS office establishing shot. Dawber seated at the grey steel desk, monitors glowing blue-white, manila folders stacked to his left. The corkboard behind him is dense with pinned photos and maps. His posture is heavy — shoulders rounded, one hand resting flat on a closed folder. The swivel chair is pushed back slightly as if he's been sitting too long. The fluorescent light is flat and merciless. Nothing in the room has changed except the volume of paper.",
+        "role": "establish_wide",
+        "narrative_function": "Visual proof that the investigation produced nothing. The identical framing to the Act I/II office shots forces the audience to compare — same room, same man, same light, more paper, zero progress. The composition tells the story before the narration does."
+      },
+      {
+        "description": "Object insert, 85mm. The corkboard, tight. New incident photos pinned over old ones — the layers visible at the edges where older photos peek out beneath newer ones. A section of the motorway map has three colored pins clustered on the A14 corridor. A printed photo of a curtain-sided truck with a slashed panel is pinned at the center. The pins are the same colors as earlier clusters but denser — the map is becoming a pointillist painting of failure.",
+        "role": "object_insert",
+        "narrative_function": "The layered corkboard is the physical manifestation of Dawber's decade — cases stacked on cases, none resolved, none removed. The A14 pins connect this moment directly to the KitKat heist corridor without the narration needing to spell it out."
+      }
+    ],
+    "visual_callbacks": [
+      "C23 wide office shot MUST match the first NAVCIS office establishing shot exactly — same 35mm, same doorway angle, same symmetric framing. The audience must recognize the composition instantly and feel the weight of nothing having changed.",
+      "The corkboard insert must visually rhyme with any earlier corkboard shots — same wall, same angle, but denser with material. The accumulation is the callback."
+    ]
+  },
+  "C24": {
+    "cluster_mood": "The ghost theory — the camera returns to the crime scene but this time it's reading the highway like a forensic document, looking for the organizational signature beneath the heist. Clinical, analytical, cold. The audience should feel like they're watching an intelligence briefing, not a recreation.",
+    "location_overrides": {
+      "ITALIAN_HIGHWAY_SHOULDER": {
+        "visual_state": "The highway in daylight, overcast — no warm Mediterranean sun. The refrigerated truck is gone. The shoulder is empty except for the gravel, the Armco barrier, and the faded tire tracks compressed into the dirt where the truck sat. The highway sign is still visible ahead. The road surface is wet from recent rain, reflecting flat grey sky. This is the crime scene weeks later — no police tape, no markers, no evidence of anything having happened. The absence is total. The highway has already forgotten.",
+        "camera_philosophy": "Wide anamorphic 2.39:1, locked-off, surveillance-grade stillness. Shoot from across the highway — the shoulder is distant, clinical, observed from a remove. No close-ups of the road surface. The camera treats this location the way an intelligence analyst treats a satellite photograph: overhead logic, pattern recognition, emotional distance. 40mm anamorphic, everything in focus, nothing privileged.",
+        "ambient_population": {
+          "description": "Highway traffic passing in both directions — European trucks and cars moving at speed, slightly motion-blurred. No pedestrians. No stopped vehicles on the shoulder. The traffic is indifferent.",
+          "count_range": [
+            4,
+            6
+          ],
+          "wardrobe": "n/a — vehicles only, no visible figures",
+          "placement": "Background, moving through frame on the highway lanes. The shoulder itself is empty."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide anamorphic, 40mm. The empty highway shoulder from across the road — the Armco barrier running left to right, gravel shoulder behind it, the spot where the truck sat now showing only compressed tire tracks in pale dirt. Overcast sky, wet asphalt reflecting flat grey. Traffic passes in the foreground, slightly blurred. The green highway sign is visible ahead. The frame is wide, still, forensic. No figures. The highway has already moved on.",
+        "role": "reality_wide",
+        "narrative_function": "The crime scene that isn't a crime scene anymore. The highway has erased the heist through simple indifference — traffic keeps moving, rain washes the gravel, and the only evidence is tire tracks that will fade. This shot visualizes the Camorra's operational advantage: the infrastructure itself is complicit in forgetting."
+      },
+      {
+        "description": "Object insert, 100mm anamorphic. Tight on the gravel shoulder — compressed tire tracks in pale tan-brown dirt, two parallel grooves where the truck's rear wheels sat. A shallow puddle of rainwater has collected in one groove, reflecting the flat grey sky. The Armco barrier is a silver horizontal line in the background, out of focus. No figures, no props — just the impression left by a truck that was stolen and never recovered.",
+        "role": "object_insert",
+        "narrative_function": "The tire tracks are the only physical evidence the heist ever happened. This insert makes the audience look at dirt and see organized crime — the gap between what the location shows and what the narration describes is the entire point of the cluster."
+      }
+    ],
+    "visual_callbacks": [
+      "The empty shoulder in C24 must be recognizable as the SAME location from C01's opening hijack — same Armco barrier, same gravel, same highway sign in the distance. But the truck is gone, the figures are gone, the blue lights are gone. The comparison between C01's violation and C24's emptiness is the visual thesis of Act V.",
+      "The overcast flat light in C24 must contrast sharply with C01's warm afternoon Mediterranean light — same place, different weather, different truth."
+    ]
+  },
+  "C25": {
+    "cluster_mood": "Institutional paranoia — the audience is being asked to hold two contradictory ideas simultaneously: this might be the Mafia, or this might be marketing. Dawber sits in the middle, processing both possibilities with the flat expression of a man who has seen too many cases to be surprised by either answer. The mood is unsettled, slightly queasy — the ground shifting under the audience's certainty.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "Dawber's desk with a browser window open on one monitor showing a news article, the other monitor displaying the Nestlé press release text. A printed copy of the press release sits on the desk, sections highlighted in yellow marker. The manila folders are pushed to one side — this is a different kind of work, media analysis rather than case investigation. The corkboard behind him includes a newly pinned printout of a social media post. The fluorescent light is unchanged — the room doesn't care what kind of case this is.",
+        "camera_philosophy": "Tighter than C23 — move in from the doorway. 65mm medium shots and 85mm close work. The camera is closer because the question is more intimate: is this real? Shallow depth of field isolates Dawber from the corkboard, the monitors — he's in focus, the evidence behind him is soft. The audience should feel the uncertainty in the focal plane itself: what's sharp and what's blurry is a choice about what to trust.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Character medium, 65mm. Dawber seated at the desk, angled slightly — not facing camera directly. One hand rests on the printed press release, the other on the mouse. His expression is flat, calculating — not angry, not amused, processing. The monitor behind him shows the Nestlé press release text, slightly out of focus but legible enough to read the headline. The fluorescent light catches the yellow highlighting on the printed page. His posture is leaned slightly forward — engaged but wary.",
+        "role": "character_medium",
+        "narrative_function": "This is the audience's surrogate moment — Dawber reading the skeptic's case the way the viewer is hearing it. His flat expression refuses to resolve the ambiguity. The yellow-highlighted press release in his hand makes the corporate document look like evidence, which is exactly the point."
+      },
+      {
+        "description": "Object insert, 100mm. The printed press release on the desk surface, tight. Yellow marker highlights visible on key phrases. Beside it, the edge of a manila case folder — the standard cargo theft file. The two documents sit side by side: corporate communications and criminal intelligence, and the framing refuses to tell the audience which one is real. The fluorescent light is flat on both.",
+        "role": "object_insert",
+        "narrative_function": "The press release next to the case file is the visual embodiment of the cluster's central question — is this a heist or a campaign? Placing them on the same desk under the same institutional light forces the audience to confront the ambiguity without the narration resolving it."
+      }
+    ],
+    "visual_callbacks": [
+      "The desk surface composition — documents side by side — should echo earlier object inserts of Dawber's case files, but now the documents are corporate press releases instead of police reports. Same desk, same light, different kind of evidence."
+    ]
+  },
+  "C26": {
+    "cluster_mood": "The abyss widens. The camera pulls back from one heist to reveal that this is happening everywhere, all the time, at a scale that dwarfs the chocolate. The mood is vertiginous — the audience thought they understood the scope and they were wrong by orders of magnitude.",
+    "location_overrides": {
+      "EUROPEAN_ROADSIDE_LAYBY": {
+        "visual_state": "Night. The lay-by is full — four curtain-sided lorries parked nose-to-tail, canvas panels taut, tensioning straps hanging. Oil-stained tarmac glistens with pooled rainwater. No lighting except the faint glow from one truck cab's instrument panel. The parking sign at the entrance is barely visible — faded blue, white P. Beyond the verge, flat black agricultural fields dissolve into nothing. This is not one specific lay-by — it is EVERY lay-by, the universal image of unprotected freight sitting in darkness.",
+        "camera_philosophy": "Wide anamorphic 2.39:1. Slow, deliberate framing from the entrance looking down the row of trucks. The camera sits low — bumper height — making the trucks loom overhead like sleeping animals. No movement, no handheld. The stillness is predatory. 32mm anamorphic, deep focus — everything sharp from the nearest truck to the vanishing fields. The darkness at the edges of frame should feel like it's encroaching.",
+        "ambient_population": {
+          "description": "No visible human figures. The trucks themselves are the population — dark shapes lined up in the lay-by, their canvas sides catching faint reflections. One cab has a dim instrument panel glow suggesting a driver sleeping inside. The emptiness of the human environment against the fullness of vulnerable cargo is the visual thesis.",
+          "count_range": [
+            0,
+            0
+          ],
+          "wardrobe": "n/a",
+          "placement": "n/a — trucks only, no visible figures"
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide anamorphic, 32mm, low angle from bumper height at the lay-by entrance. Four curtain-sided lorries recede into darkness, nose-to-tail, their canvas sides catching faint reflected light. Pooled rainwater on the tarmac reflects the barely-visible parking sign. One truck cab glows faintly amber from its instrument panel. The agricultural fields beyond the verge are pure black void. No figures. No lights. No security. The trucks sit in darkness like offerings.",
+        "role": "establish_wide",
+        "narrative_function": "This is the universal image of cargo vulnerability — not one heist, not one country, but the systemic condition that makes all of it possible. The low angle and deep darkness communicate scale and exposure simultaneously. This is what six point six billion dollars a year looks like before it happens."
+      },
+      {
+        "description": "Action wide, 40mm anamorphic. Tight along the flank of a curtain-sided lorry — the canvas panel fills the left third of frame, tensioning straps hanging vertically like ribs. The tarmac stretches away to the right, wet and black. In the far background, the faded blue parking sign and the entrance to the lay-by. No figures. The canvas is pristine — no cuts, no slashes. Yet. The shot holds on the unviolated surface, making the audience imagine the seven-shaped incision, the letterbox cut, the hands that will come.",
+        "role": "action_wide",
+        "narrative_function": "The uncut canvas is more menacing than any slash because the audience already knows the vocabulary of incisions from Act II. Showing the pristine curtain-side forces the viewer to project the crime forward — they become complicit in the anticipation."
+      },
+      {
+        "description": "Object insert, 85mm anamorphic. The faded blue parking sign at the lay-by entrance — white P barely legible, metal surface oxidized and spotted with rust. Behind it, the dark row of trucks. The sign is the only infrastructure the state has provided: one faded marker saying 'you can park here.' No fence, no camera, no light. The sign is both permission and abandonment.",
+        "role": "object_insert",
+        "narrative_function": "The parking sign crystallizes the systemic failure into one object — the state's entire contribution to truck security is a rusting sign. Every policy failure Dawber has presented to committees is encoded in this single piece of neglected infrastructure."
+      }
+    ],
+    "visual_callbacks": [
+      "The lay-by wide shot must visually rhyme with earlier European lay-by shots but feel larger, more exposed, more universal — same truck types, same darkness, but the framing is wider and the void beyond the verge is deeper. The scale has expanded.",
+      "The curtain-side canvas insert must callback to Act II's description of slash patterns (seven-cut, letterbox cut) — showing the pristine canvas here creates tension because the audience already knows what comes next."
+    ]
+  },
+  "C27": {
+    "cluster_mood": "Institutional theater — the marble and mahogany of the Senate chamber promising action that may never arrive. The audience should feel the gap between the grandeur of the setting and the futility of the gesture. Hope wrapped in skepticism, ceremony without follow-through.",
+    "location_overrides": {
+      "US_SENATE_CHAMBER": {
+        "visual_state": "The chamber in session but sparsely attended — most desks empty, a few senators seated, one standing at a desk with a microphone. A printed bill document lies on the mahogany desk surface. A water glass catches the warm overhead light. The visitors' gallery above has scattered observers but is mostly empty. The gilded sconces glow warm. The marble walls are imposing. The gap between the grandeur of the architecture and the sparse attendance IS the visual story.",
+        "camera_philosophy": "Wide and formal — 28mm establishing the full semicircle, then 50mm mediums of the desk with the microphone. Shoot from the gallery level looking down — the audience literally looks down on the proceedings. The warm light and rich materials should feel impressive and hollow simultaneously. Static camera, no handheld — the formality of the institution is the point, and so is its emptiness.",
+        "ambient_population": {
+          "description": "Sparse Senate attendance — most mahogany desks empty. Three to four senators seated at scattered desks, one standing at a microphone. A clerk at the dais. Two pages near the side aisles. The visitors' gallery has six to eight scattered observers. The emptiness is deliberate — this is how legislation about cargo theft gets debated: in a nearly empty chamber.",
+          "count_range": [
+            12,
+            16
+          ],
+          "wardrobe": "Dark suits, white shirts, ties for senators. Pages in navy blazers. Gallery observers in business casual — muted, unremarkable.",
+          "placement": "Senators scattered across the horseshoe — clusters of two or three with empty desks between them. Standing senator at center-left desk. Clerk at dais, elevated. Pages at chamber edges. Gallery observers in scattered seats above."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide establishing, 28mm from the visitors' gallery looking down. The full semicircular chamber — mahogany desks arranged in the horseshoe, marble columns framing the dais, gilded sconces glowing warm. Most desks are empty. Three senators seated in scattered positions, one standing at a desk with a microphone and a printed document. The visitors' gallery in the foreground has a brass railing and scattered observers. The chamber is grand and underpopulated — the architecture built for a hundred legislators, occupied by a handful.",
+        "role": "establish_wide",
+        "narrative_function": "The wide shot of the nearly empty Senate chamber is the visual punchline to the entire legislative subplot — it took a chocolate heist to get the Senate's attention, and even then, the chamber is mostly empty. The grandeur-to-attendance ratio tells the audience everything about institutional priorities."
+      },
+      {
+        "description": "Object insert, 85mm. The printed bill document on a mahogany desk surface, tight. The text is partially visible — enough to read 'Combating Organized Retail Crime Act' in the header. A water glass sits beside it, catching warm golden light from the sconces. The mahogany reads rich dark brown. The paper reads official, formal, governmental. One document on one desk in one mostly empty chamber — the legislative response to eight billion euros in annual losses.",
+        "role": "object_insert",
+        "narrative_function": "The bill document is the paper equivalent of the parking sign in C26 — the system's formal response to a crisis, reduced to a single object that communicates both effort and inadequacy. The warm golden light on the mahogany makes it look important; the empty desks around it make it look futile."
+      }
+    ],
+    "visual_callbacks": [
+      "The Senate chamber's warm formal light must contrast sharply with the NAVCIS office fluorescent — the architecture of power versus the architecture of actual work. Dawber's grey steel desk and manila folders versus mahogany and gilded sconces. The visual gap between where the problem is discussed and where the problem is fought.",
+      "The printed bill on mahogany must visually rhyme with C25's press release on grey steel — both are documents that might or might not lead to action, both shot as object inserts on their respective desk surfaces."
+    ]
+  },
+  "C28": {
+    "cluster_mood": "The final weight. The fluorescents are the same. The desk is the same. Dawber is the same. The system is the same. The audience should feel the full accumulated mass of sixteen minutes of evidence pressing down on one man in one windowless room — not tragedy performed, but tragedy endured. The feeling is suffocation that has become routine.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "Monday morning. The office is identical to every previous appearance — and that is the devastation. Same grey steel desk, same dual monitors, same corkboard, same filing cabinet with the top drawer ajar. But the folder stack is taller. A new case report sits on top, unopened. The monitors display a spreadsheet with a long column of case numbers. Dawber's jacket is back on. The lanyard is back around his neck. The swivel chair is pulled in tight to the desk. Everything about the room says: the weekend is over, the work continues, nothing was fixed. A single coffee mug — one of the mismatched mugs from C22's kitchen — sits on the desk, the only object connecting this room to the warm life outside it.",
+        "camera_philosophy": "Begin with the exact C23 doorway wide — 35mm, locked-off, symmetric. Then slowly, over the cluster's shots, push closer: 50mm medium, then 85mm tight on Dawber's hands, his face, the spreadsheet. The camera compresses the room around him. By the final shot, the walls should feel like they're inches away. The fluorescent light never changes — it is as indifferent at the end of the film as it was at the beginning.",
+        "ambient_population": null
+      }
+    },
+    "figure_coverage": {
+      "total_group": 1,
+      "establish_shot": "Single figure at desk — Dawber alone in the windowless office, the isolation is structural not dramatic",
+      "action_shots": "1 figure maximum — this is a one-man operation and the framing must enforce that",
+      "group_presence": "n/a — the absence of other figures IS the story. Five thousand cases, one detective."
+    },
+    "key_shots": [
+      {
+        "description": "Wide shot, 35mm, locked-off from the office doorway — identical framing to C23 and the original NAVCIS establishing shot. Dawber seated at the grey steel desk, navy jacket on, lanyard visible, monitors glowing. The folder stack is visibly taller than in any previous cluster. A new unopened case report sits on top. The fluorescent light is flat, cool, unchanging. The room is exactly the same. The man is exactly the same. The caseload is larger. This is the image the audience takes home.",
+        "role": "establish_wide",
+        "narrative_function": "The final use of the recurring office wide shot. By now the audience has seen this exact composition three or four times — same room, same angle, same light. The repetition IS the meaning: this is what systemic failure looks like from the inside. Not a dramatic collapse, but an unchanging room where one man opens the same folders every Monday."
+      },
+      {
+        "description": "Character medium, 85mm, shallow depth of field. Dawber's face in profile, lit by the flat fluorescent overhead and the blue-white monitor glow from below. His expression is not anguished — it is practiced, settled, the face of a man who stopped expecting rescue years ago. The corkboard behind him is a warm brown blur of pinned material. His posture is heavy — shoulders rounded, the weight-bearing stance described in his character profile's final stage. The lanyard hangs against his pale blue shirt.",
+        "role": "character_medium",
+        "narrative_function": "The definitive portrait of Dawber — not at his worst moment but at his most typical one. This is Monday morning. This is every Monday morning. The shallow focus isolates him from his own evidence wall, suggesting that even the information he's gathered can't help him. This is the face of institutional abandonment."
+      },
+      {
+        "description": "Object insert, 100mm. The mismatched mug from C22's kitchen sitting on the grey steel desk surface beside a manila folder and a spreadsheet printout. The mug is the only warm-colored object in the frame — its ceramic glaze reads slightly amber under the fluorescent light, a refugee from the kitchen scene. Everything else is institutional grey, golden-tan manila, blue-white monitor glow. One domestic object in an institutional wasteland.",
+        "role": "object_insert",
+        "narrative_function": "The mug is the visual bridge between C22's kitchen warmth and C28's office cold — the one object that traveled between Dawber's two worlds. Its warm color under fluorescent light is slightly wrong, slightly out of place, which makes it more poignant. The audience recognizes it from the kitchen and understands what it costs him to be here instead of there."
+      },
+      {
+        "description": "Wide shot, 35mm, locked-off — the office doorway framing one final time. But now the chair is empty. Dawber has stepped out — to the corridor, to the bathroom, to get coffee. The desk remains: folders, monitors glowing, spreadsheet on screen, the mug. The fluorescent light illuminates an empty chair. The room will be here when he comes back. The room will be here next Monday. The room will be here next year.",
+        "role": "establish_wide",
+        "narrative_function": "The empty office is the film's closing image — the same room, the same framing, but the human being has temporarily stepped out, and the system continues without him. The glowing monitors and stacked folders don't need Dawber to exist; they'll generate more cases whether he's there or not. This is the visual expression of 'nobody is coming to help' — the room doesn't even notice he's gone."
+      }
+    ],
+    "visual_callbacks": [
+      "C28's opening wide MUST be pixel-identical in framing to C23's wide and the original NAVCIS establishing shot — the repetition across the film is the visual argument. Same 35mm, same doorway, same symmetry. Only the folder stack height changes.",
+      "The empty-chair final shot must callback to C01's empty highway shoulder in C24 — two locations emptied of their human subjects, the system continuing without them. The highway forgot the driver; the office will forget Dawber.",
+      "The mismatched mug on the steel desk is a direct visual callback to C22's kitchen — the audience must recognize it as the same object in a hostile environment. Warm ceramic under cold fluorescent is the color callback.",
+      "Dawber's final posture — shoulders rounded, weight-bearing — must visibly contrast with his earliest appearances where he stood upright and methodical. The postural degradation across the film resolves here."
+    ]
+  },
+  "C29": {
+    "cluster_mood": "The final image the audience carries home — a man who was never named, never compensated, never followed up on, standing alone on the shoulder of a highway that has already forgotten him. Not tragedy performed, but tragedy absorbed into the landscape like rainwater.",
+    "location_overrides": {
+      "ITALIAN_HIGHWAY_SHOULDER": {
+        "visual_state": "The truck is gone. The shoulder is empty gravel stretching in both directions. A single set of tire ruts where the stolen truck pulled away, already softening in the wind. One discarded zip tie on the ground near the Armco barrier, white plastic against pale gravel. No emergency vehicles, no police tape, no indication anyone is coming. The highway sign fifty metres ahead is slightly overexposed in the flat afternoon light. Traffic passes in the far lane without slowing — blurred streaks of color that emphasize how still the shoulder is.",
+        "camera_philosophy": "Maximum negative space. Shoot at 135mm from far down the shoulder so the driver is compressed into the landscape, the highway stretching behind him flattened and infinite. Never move the camera — locked tripod, no pan, no tilt. The stillness is the statement. If there is a second angle, it is a single low wide at 24mm from ground level looking up at the driver against empty sky, the Armco barrier cutting a hard horizontal across the lower third. The audience should feel the surveillance footage has been turned off — no one is watching this man anymore.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Ultra-wide 24mm, camera at asphalt level. The driver stands alone on the gravel shoulder, seen from behind at roughly forty metres distance. He occupies less than fifteen percent of the frame — high-visibility yellow vest a small bright patch against the grey-tan expanse of empty shoulder and dark asphalt. The Armco barrier runs a hard silver horizontal line at knee height across the full width of frame. Beyond him, the highway vanishes to a point. Overcast Mediterranean afternoon light flattens everything — no dramatic shadows, no romance. A single white zip tie lies on the gravel in the near foreground, sharp in focus while the driver is soft. Traffic ghosts past in the far lane, motion-blurred to near abstraction.",
+        "role": "establish_wide",
+        "narrative_function": "The final image of the documentary — the driver who was never named, rendered as a small figure the world has already driven past. The zip tie in the foreground is the only evidence anything happened here. The emptiness of the shoulder IS the story: no police, no support, no follow-up. This shot must visually rhyme with C01's opening but inverted — same location, same man, but now utterly alone."
+      },
+      {
+        "description": "Tight 135mm, locked tripod. The driver from the waist up, facing away from camera, looking down the empty highway where his truck disappeared. High-visibility vest faded and creased, dark navy fleece visible at the collar. His hands hang at his sides — wrists showing red irritation marks where the zip ties were. He does not move. The background is compressed to a wash of grey asphalt and muted green scrub, completely defocused. Overcast daylight renders his vest a flat institutional yellow, not the bright safety color it was designed to be. No wind in his hair. Perfect stillness.",
+        "role": "character_medium",
+        "narrative_function": "The only close framing of the driver in the entire cluster — and we never see his face. He is turned away, anonymous, exactly as the script insists. The red marks on his wrists are the documentary's last piece of physical evidence. The compression of the 135mm makes the empty highway behind him feel like it is pressing against his back."
+      },
+      {
+        "description": "Extreme wide 16mm, high angle from slightly above the Armco barrier looking down at the full length of empty shoulder. The driver is a tiny figure at the far end, barely distinguishable from the barrier posts. The gravel shoulder reads as a pale strip between dark asphalt and the drainage ditch. Tire ruts from the stolen truck are visible as two parallel lines in the gravel, leading away from where the driver stands and merging with the highway. Sparse olive trees on the embankment are grey-green and motionless. The green highway sign is visible but its text is unreadable at this distance. Flat overcast light. No vehicles on the road in this frame — a rare moment of total emptiness on a highway that is normally busy.",
+        "role": "reality_wide",
+        "narrative_function": "Scale shot that reduces the driver to a punctuation mark at the end of a sentence the highway has already finished speaking. The tire ruts leading away from him are the visual equivalent of the script's final line — the cargo is already gone, the system has already moved on, and this man is standing in the negative space left behind."
+      }
+    ],
+    "visual_callbacks": [
+      "C29's establish_wide must be the precise inverse of C01's opening highway shot — same Italian A14 shoulder, same Armco barrier, same afternoon light, same camera height — but the truck is gone, the fake officers are gone, and the driver is alone and small where C01 showed the full scene in motion. The audience must recognize the location instantly and feel the absence of everything that was there before. Same frame, emptied out."
+    ]
+  }
+}

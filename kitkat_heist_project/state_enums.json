@@ -1,0 +1,168 @@
+{
+  "shot_type": [
+    "narrative",
+    "expository",
+    "atmospheric",
+    "transitional"
+  ],
+  "shot_role": {
+    "values": [
+      "establish_wide",
+      "action_wide",
+      "reality_wide",
+      "character_medium",
+      "character_reaction",
+      "object_insert",
+      "aerial_wide"
+    ]
+  },
+  "shot_priority": {
+    "values": [
+      "anchor",
+      "supporting",
+      "accent"
+    ]
+  },
+  "cluster_type": {
+    "values": [
+      "establishment",
+      "reveal",
+      "process",
+      "collapse",
+      "decision",
+      "threat"
+    ]
+  },
+  "lens_type": [
+    "anamorphic",
+    "spherical",
+    "macro"
+  ],
+  "focal_length_mm": [
+    24,
+    35,
+    50,
+    85,
+    null
+  ],
+  "camera_move": [
+    "static",
+    "slow_push",
+    "slow_pull",
+    "slow_pan",
+    "slow_tilt",
+    "tracking",
+    "crane_down",
+    "crane_up",
+    "handheld_drift",
+    "dolly_in",
+    "dolly_out",
+    "orbit"
+  ],
+  "motion_intensity": {
+    "values": [
+      "still",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "camera_relationship": {
+    "values": [
+      "objective",
+      "subjective",
+      "surveillance",
+      "documentary",
+      "intimate"
+    ]
+  },
+  "video_mode": [
+    "image_to_video",
+    "prompt_to_video"
+  ],
+  "beat_type": [
+    "scene",
+    "exposition",
+    "transition",
+    "montage",
+    "beat",
+    "climax",
+    "denouement"
+  ],
+  "lighting_mood": {
+    "values": [
+      "highway_sodium",
+      "office_fluorescent",
+      "warehouse_industrial",
+      "courtroom_formal",
+      "night_ambient",
+      "daylight_overcast",
+      "neon_saturated",
+      "monitor_glow",
+      "fire_amber",
+      "suburban_incandescent",
+      "civic_bright",
+      "interrogation_flat"
+    ],
+    "notes": {
+      "highway_sodium": "Harsh orange pools from sodium streetlights on asphalt, deep black beyond",
+      "office_fluorescent": "Flat cool-white from recessed panels, institutional, no warmth",
+      "warehouse_industrial": "Mixed industrial \u2014 overhead fluorescent strips, bare concrete, cold gray",
+      "courtroom_formal": "Warm formal overhead from brass fixtures on dark wood",
+      "night_ambient": "Weak ambient light, mostly dark, security lighting only",
+      "daylight_overcast": "Flat diffused natural light, overcast sky, no harsh shadows",
+      "neon_saturated": "Multicolored glow from screens, signage, mixed artificial sources",
+      "monitor_glow": "Cool blue phosphor glow from screens against dark walls",
+      "fire_amber": "Warm amber from burning vehicles or open flame against darkness",
+      "suburban_incandescent": "Warm domestic light from table lamps and ceiling fixtures",
+      "civic_bright": "Bright flat institutional white \u2014 public, official",
+      "interrogation_flat": "Harsh flat overhead white, no fill, hard downward shadows"
+    }
+  },
+  "investigation_state": {
+    "values": [
+      "unreported",
+      "reported",
+      "viral",
+      "investigated",
+      "stalled",
+      "unresolved"
+    ],
+    "notes": {
+      "unreported": "Crime has occurred but not yet public",
+      "reported": "Nestle has confirmed, media picking up",
+      "viral": "Global media circus, brands posting, memes cycling",
+      "investigated": "Law enforcement actively working the case",
+      "stalled": "Investigation has no leads, no suspects",
+      "unresolved": "Case cold, no arrests, cargo never recovered"
+    }
+  },
+  "system_state": {
+    "values": [
+      "functional",
+      "vulnerable",
+      "exploited",
+      "exposed",
+      "unchanged"
+    ],
+    "notes": {
+      "functional": "System operating as designed \u2014 which is the problem",
+      "vulnerable": "Conditions enabling theft are visible but unaddressed",
+      "exploited": "Criminal operations actively using system weaknesses",
+      "exposed": "Media or investigation revealing the scale of failure",
+      "unchanged": "After everything, nothing has been fixed"
+    }
+  },
+  "character_state": {
+    "values": [
+      "alert",
+      "frustrated",
+      "resigned",
+      "determined",
+      "defeated",
+      "formal",
+      "calculating",
+      "urgent"
+    ]
+  }
+}

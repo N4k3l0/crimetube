@@ -1,0 +1,2274 @@
+{
+  "C01": [
+    {
+      "sentence": "A nursing assistant in a clean uniform pulls a chair to a hospital bed in French Guiana.",
+      "shot_count": 1,
+      "shots": [
+        "Wide symmetric shot from the ward entrance looking down the central aisle between two rows of iron beds. Ceiling fans turning overhead, horizontal shutter-shadow stripes across every surface. Charrière in clean white uniform walks toward camera pulling a wooden chair by its back, the chair legs scraping the concrete floor. The ward stretches behind him — four occupied beds visible, medicine cart gleaming at the far wall. 35mm lens, deep focus, everything sharp from foreground chair legs to background shutters. (DIRECTOR KEY SHOT — establish_wide)"
+      ]
+    },
+    {
+      "sentence": "The man in the bed can barely turn his head — dragged back from the jungle after a failed escape, feet shattered, skin burning with fever.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle medium shot from beside the bed looking up at the patient's face and torso. Sweat-sheened skin, eyes half-closed, head barely turned toward camera. Bandaged feet elevated on a rolled blanket at frame edge. Shutter-slat light falling in stripes across the thin mattress and the patient's chest. The iron bed frame fills the left edge, ward ceiling fans turning in soft focus above."
+      ]
+    },
+    {
+      "sentence": "The assistant leans in.",
+      "shot_count": 1,
+      "shots": [
+        "Tight 85mm from the foot of the bed, shooting past the patient's bandaged elevated feet in soft foreground blur. Charrière seated in the wooden chair, leaning forward with forearms on his knees, face lit by shutter-slat light — horizontal bright bar across his eyes, the rest of his face in shadow. His expression is attentive, mouth slightly open. The patient's shoulder and turned head visible at frame bottom. Ward depth falls to soft blur behind Charrière. (DIRECTOR KEY SHOT — character_medium)"
+      ]
+    },
+    {
+      "sentence": "Not to check vitals.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle medium shot at bed height — Charrière's hands resting empty on his knees, no stethoscope, no chart, no instruments anywhere in frame. The medicine cart sits distant and untouched in the background blur. His posture is relaxed, not clinical — a visitor, not a caretaker. Clean white cuffs contrast the bare wooden chair arm."
+      ]
+    },
+    {
+      "sentence": "To listen.",
+      "shot_count": 1,
+      "shots": [
+        "Insert shot: Charrière's hands resting on his knees, fingers slightly curled, still and patient. Clean white uniform cuffs visible. The wooden chair armrest enters frame left. No medical instruments — these are not healing hands. Shallow depth of field, 100mm macro lens, the hands fill 70% of frame. Warm ivory skin against white cotton. (DIRECTOR KEY SHOT — object_insert)"
+      ]
+    },
+    {
+      "sentence": "The patient talks.",
+      "shot_count": 1,
+      "shots": [
+        "Over-Charrière's-shoulder medium shot looking down at the patient's face. The patient's cracked lips are parted, eyes distant, recounting something. Charrière's white-uniformed shoulder and the back of his head fill the left third of frame. The patient's hands grip the thin sheet. Shutter light stripes the pillow beside his head."
+      ]
+    },
+    {
+      "sentence": "The open boat along the coast.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot of a small open wooden boat on grey-green coastal water, two or three gaunt figures hunched inside, the dark jungle coastline running the length of the background. Low camera angle near water level, the boat filling the lower third, sky heavy and overcast above. The figures row with improvised oars, exhaustion visible in their posture."
+      ]
+    },
+    {
+      "sentence": "The leper colony that gave them food.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide shot of a ramshackle settlement clearing — a handful of weathered wooden structures, two leper colony residents extending bowls of food toward two emaciated escapees at a rough outdoor table. Tropical vegetation pressing in from every edge. Warm diffused light through canopy. The exchange is careful, hands outstretched, a moment of unlikely charity."
+      ]
+    },
+    {
+      "sentence": "The coconut raft through shark-filled water.",
+      "shot_count": 1,
+      "shots": [
+        "Low wide shot at water level — a crude raft lashed from coconuts and branches, two figures clinging to it, legs half-submerged. Dark shapes of fins visible cutting the surface twenty yards out. The raft sits low, barely buoyant, open ocean stretching to the horizon behind. Sun harsh overhead, the water glinting."
+      ]
+    },
+    {
+      "sentence": "The companion who stepped off into what looked like shallows three hundred yards from shore.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot from the raft's perspective — a figure waist-deep in murky tidal water, stepping forward confidently toward a visible shoreline three hundred yards ahead. Mangrove-edged coast in the background. The figure's body language is relieved, almost casual. The water around his legs is opaque and still. Second figure watches from the raft at frame edge."
+      ]
+    },
+    {
+      "sentence": "Quicksand.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot — the same figure now chest-deep, arms flailing above the surface, head thrown back. The water and mud have him. The shoreline is still visible behind, maddeningly close. The surface around him is smooth and undisturbed — no waves, no current, just the ground swallowing him. Desperate hands clawing at nothing."
+      ]
+    },
+    {
+      "sentence": "Gone.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot of flat, still tidal water — the surface unbroken where the figure stood moments before. The shoreline sits peacefully in the background. Nothing marks the spot. The remaining figure on the raft is a small shape at frame edge, motionless, watching empty water. Silence in the composition."
+      ]
+    },
+    {
+      "sentence": "The assistant remembers every word.",
+      "shot_count": 1,
+      "shots": [
+        "High-angle shot looking down at Charrière in the wooden chair beside the bed. His face is tilted slightly upward, eyes steady, absorbing. The patient's arm and bedsheet fill the bottom of frame. Shutter-slat light cuts across Charrière diagonally from this new angle. His stillness is absolute — a man recording everything behind his eyes."
+      ]
+    },
+    {
+      "sentence": "Next week, another broken man.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot from the side of a different bed — a new patient, different build, different injuries, fresh bandages on his arms, being lowered onto the mattress by two orderlies. Charrière visible in the background already pulling the same wooden chair into position, the same calm expression. The repetition of the gesture tells the story."
+      ]
+    },
+    {
+      "sentence": "Another story.",
+      "shot_count": 1,
+      "shots": [
+        "Reverse medium shot from behind Charrière's shoulder — he is already seated, leaned in, same posture as before but now facing this new patient. The new patient's face is different but the composition mirrors the earlier listening shot. Different man, identical framing — the pattern is the point. Ward depth visible behind with another occupied bed."
+      ]
+    },
+    {
+      "sentence": "For years, every recaptured escapee in the colony recovers in front of this same man — the one doing the lightest job in the most brutal prison on earth.",
+      "shot_count": 2,
+      "shots": [
+        "Wide tracking shot down the ward aisle — multiple beds now occupied with different patients in various states of recovery, bandaged, gaunt, sleeping or staring. Charrière moves between them with the wooden chair, a calm white-uniformed figure repeating the same ritual bed after bed. The scale of the ward emphasizes the volume — years of broken men flowing through this room, one listener constant among them.",
+        "Wide shot from outside the ward looking in through the open louvred shutters. The slats frame the interior like a cage — Charrière visible through the horizontal bars of the shutter, seated beside a bed, leaning in to listen. Tropical vegetation soft and bright in the immediate foreground. The ward interior reads darker through the shutters, Charrière's white uniform the brightest element inside. 50mm lens, the shutter slats sharp, interior figures slightly soft. (DIRECTOR KEY SHOT — action_wide)"
+      ]
+    }
+  ],
+  "C02": [
+    {
+      "sentence": "Twenty-three years later, he picks up a spiral notebook in a Caracas restaurant and writes thirteen chapters in two months.",
+      "shot_count": 3,
+      "shots": [
+        "Wide shot from the bar looking across the restaurant toward Charrière's corner table. The zinc bar top crosses the bottom of frame with its cool blue-grey metallic surface — bottles arranged on shelves behind. Charrière is a small warm figure in the far corner, bent over his notebooks, candlelit. Other diners fill the mid-ground. The beaded curtain to the kitchen catches amber points of light. The entire restaurant is visible — the scene of the crime is an ordinary evening in Caracas. 35mm lens, deep focus.",
+        "Medium shot, 85mm, Charrière hunched over the open spiral notebook, pen moving fast across lined paper. Candlelight from the wine-bottle holder throws warm amber across his face from below — one bright bar of light across his eyes, the rest of his face in warm shadow. Three filled notebooks stacked beside his elbow. His free hand pins the page flat. The white tablecloth glows golden. Restaurant life blurs warm behind him. He is sixty-two — lined face, grey at the temples, reading glasses pushed up on his forehead. The pen never stops.",
+        "Insert shot: the open spiral notebook filling the frame. Dense handwriting in blue ink, slightly uneven — the hand of a man who has never written before. The pen tip rests mid-word. Candle wax has dripped onto the page edge. The previous page, half-visible where the notebook bends, shows crossed-out lines and margin notes. 100mm macro, shallow focus, the ink and paper texture sharp, the candle flame a soft golden blur at frame top."
+      ]
+    },
+    {
+      "sentence": "All of it. As autobiography.",
+      "shot_count": 1,
+      "shots": [
+        "Tight close-up, 100mm, Charrière's face from a low three-quarter angle — his eyes narrowed in concentration, candlelight catching the deep lines around his mouth as his lips move silently, composing. Reading glasses reflect the notebook page. The warm amber glow isolates his face against the dark restaurant behind him. This is a man convincing himself of his own story."
+      ]
+    },
+    {
+      "sentence": "Five million copies. Sixteen languages. Steve McQueen on the poster. The most famous escape memoir ever published.",
+      "shot_count": 3,
+      "shots": [
+        "Wide shot of a Parisian bookstore window display — towering stacks of Papillon editions in French, English, Spanish, German, Japanese covers fanning across the display. The book is everywhere, dozens of copies in distinct cover designs and languages filling the frame. Pedestrians reflected in the glass. 35mm, deep focus.",
+        "Medium shot of the Papillon movie poster — Steve McQueen's face dominates the frame, sun-bleached and iconic, mounted on a cinema façade. The title in bold type below. Warm afternoon light rakes across the poster surface. 50mm, eye level.",
+        "High-angle shot looking down at a newsstand or bookstall table covered with Papillon — newspapers with reviews, foreign editions stacked in rows, a hand-lettered 'BESTSELLER' sign. The book has conquered the world. The sheer volume of copies in frame sells the scale. 28mm, overhead."
+      ]
+    },
+    {
+      "sentence": "Almost none of it happened to him.",
+      "shot_count": 1,
+      "shots": [
+        "Reverse medium shot from across the table, 50mm, looking at Charrière from the empty chair opposite. He sits alone writing, pen in hand, candlelight warming only his side of the frame. The empty chair in the foreground is soft-focused — there is no one to contradict him. The restaurant hums around a man quietly building a lie. Different axis from the earlier medium — we now face him head-on, the intimacy turned into accusation."
+      ]
+    }
+  ],
+  "C03": [
+    {
+      "sentence": "One of the men in those hospital beds dove into shark-infested water to save a guard's young daughter.",
+      "shot_count": 2,
+      "shots": [
+        "Wide shot matching C01's opening angle — same ward entrance perspective, same converging bed rows, same ceiling fans. But the light is flat overcast instead of warm slat-shadow. Charrière is at a bedside chair in the same position as C01, but the patient is different — Steffen's broad torso visible, the sheet flat below the waist. The ward reads the same but the meaning has inverted. 35mm lens, deep focus, locked tripod.",
+        "Medium-wide shot of Steffen mid-dive, muscular frame cutting into churning dark water, a small figure — the guard's daughter — visible clinging to debris ahead of him, waves breaking white around them both, overcast sky pressing down, shot from water-level looking across the surface to capture the scale of the open sea against the two figures"
+      ]
+    },
+    {
+      "sentence": "He lost both legs.",
+      "shot_count": 1,
+      "shots": [
+        "Insert shot: the hospital bed at waist level. The thin white sheet lies flat past the hip — no shape beneath it where legs should be. Stained bandages visible at the sheet's edge, brown-red on white cotton. Steffen's hand rests on the mattress beside his hip, large and still. 100mm macro, shallow depth of field, the absence filling the frame more than any presence could."
+      ]
+    },
+    {
+      "sentence": "He died from his injuries.",
+      "shot_count": 1,
+      "shots": [
+        "High-angle shot looking down at Steffen's face and broad shoulders against the hospital pillow, eyes closed, jaw slack, the overhead ceiling fan casting slow-moving shadow across his still features, 50mm lens, the bed frame and crumpled sheet edges forming a border around him"
+      ]
+    },
+    {
+      "sentence": "His name was Alfred Steffen.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle shot from bed level, 85mm, looking up past Steffen's massive bandaged torso to Charrière seated in the wooden chair. Charrière leans forward in the same posture as C01 — forearms on knees, attentive face — but now the audience knows what that posture means. Steffen's broad shoulder and the edge of his head fill the left foreground, soft focus. Charrière is sharp in the mid-ground, the flat overcast light making his expression readable: interested, patient, collecting. The ceiling fan rotates slowly above them both."
+      ]
+    },
+    {
+      "sentence": "In the bestseller, the rescue belongs to someone else.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle medium shot of Charrière in the wooden chair, body angled toward Steffen's bed but eyes distant, calculating — mouth set in a faint line, fingers laced loosely between his knees, the row of occupied beds stretching into soft focus behind him, flat overcast light from the ward windows falling evenly across his face, 65mm lens"
+      ]
+    }
+  ],
+  "C04": [
+    {
+      "sentence": "The someone else — Henri Charrière — arrived at this colony because of a courtroom in Paris.",
+      "shot_count": 1,
+      "shots": [
+        "Wide exterior establishing shot of the Palais de Justice de la Seine façade at dusk, gaslit lampposts flanking the grand stone entrance, a Black Maria police wagon parked at the steps — the building looms against a grey Paris sky, 35mm lens, eye-level from across the boulevard"
+      ]
+    },
+    {
+      "sentence": "October 26th, 1931.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle shot from the base of the Palais steps looking up at the massive entrance doors as gendarmes and suited figures stream through them, period automobiles visible at the curb behind, autumn light catching the stonework, 28mm lens"
+      ]
+    },
+    {
+      "sentence": "The Palais de Justice de la Seine.",
+      "shot_count": 1,
+      "shots": [
+        "Tracking shot through the interior corridor toward the courtroom doors — marble floors, vaulted ceilings, dark-suited lawyers and gendarmes moving in both directions, heavy wooden doors at the far end standing open, warm gaslight from wall sconces, 35mm lens at waist height"
+      ]
+    },
+    {
+      "sentence": "Everything in the courtroom is blood red — rugs, draperies, the judges' robes.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — High-angle wide shot from the upper gallery looking down into the full courtroom. Charrière stands small in the wooden dock, his pale-blue bow tie a single cold note in the warm crimson expanse. Blood-red rugs, red draperies, red robes — the entire frame reads as a blood-drenched institutional chamber with one man trapped at its center. The three judges are elevated dark shapes at the far end. Gendarmes flank the dock like bookends. The gallery spectators' shoulders and hats are visible at frame bottom as foreground framing elements. Chandeliers throw warm pools across everything. 28mm wide lens, deep focus. (shot_role: establish_wide)"
+      ]
+    },
+    {
+      "sentence": "Charrière stands in a tailored suit, white shirt, pale-blue bow tie.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot at eye level from the side of the dock — Charrière standing upright, chin level, tailored suit jacket sharp across his shoulders, white shirt bright against the crimson drapery behind him, pale-blue bow tie centered and precise. A gendarme's dark uniform visible at frame edge. Chandelier light from above picks out the fabric textures. 85mm lens, shallow depth of field softening the red background"
+      ]
+    },
+    {
+      "sentence": "His lawyer, Raymond Hubert, has told him: \"They have no real proof. I'm confident we'll be acquitted.\"",
+      "shot_count": 1,
+      "shots": [
+        "Over-shoulder from behind Charrière looking toward his lawyer Raymond Hubert leaning across the dock partition, one hand braced on the wood, mouth close to Charrière's ear in urgent confidence. Hubert's dark robes contrast with Charrière's lighter suit. The red courtroom blurs warm behind them. 50mm lens, the two figures sharp, the judges' bench soft in the deep background"
+      ]
+    },
+    {
+      "sentence": "A pimp named Roland Le Petit had been shot dead in Montmartre the year before.",
+      "shot_count": 1,
+      "shots": [
+        "Night exterior — a rain-slicked Montmartre cobblestone street, a man's body (Roland Le Petit) crumpled face-down at the base of a lamppost, the warm glow of a cabaret entrance spilling across the wet stones behind him. Two figures in overcoats stand at the far end of the alley watching. 35mm lens, low angle from near ground level, the lamplight casting long shadows across the cobbles"
+      ]
+    },
+    {
+      "sentence": "A professional informant named Polein — a man later convicted of cocaine trafficking — testified that Charrière pulled the trigger.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle medium shot inside the courtroom — Polein standing at the witness box, one hand raised, ratlike face half-lit by chandelier light as he points toward Charrière visible in the dock behind him. A judge's crimson-robed elbow enters frame left. The spatial relationship between accuser and accused is clear in the frame. 50mm lens, both figures in acceptable focus"
+      ]
+    },
+    {
+      "sentence": "Half the Paris underworld knows he didn't.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot of a dim Montmartre bar interior — seven or eight rough-dressed men crowded around small tables, cigarette smoke layering the air, several looking toward each other with knowing expressions, one shaking his head slowly. A zinc counter gleams in the background. Charrière is absent — this is his world discussing him. 35mm lens, deep focus, warm amber practicals from bare bulbs"
+      ]
+    },
+    {
+      "sentence": "The verdict comes at eleven that night.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot from the side of the courtroom at night — the three judges in crimson robes elevated at the bench, the center judge leaning forward to speak, gas sconces and chandeliers the only light source now, the courtroom darker and more oppressive than before. Charrière is a solitary figure standing in the dock at frame right. The gallery behind him is packed with shadowed faces. 35mm lens, the warm light pools isolated against deep shadow"
+      ]
+    },
+    {
+      "sentence": "Guilty.",
+      "shot_count": 1,
+      "shots": [
+        "Tight close-up on the center judge's face as his mouth forms the word — deep creases around his mouth, crimson collar of his robe filling the lower frame, the dark judicial cap above. His expression is bureaucratic, indifferent. 135mm lens, extremely shallow depth of field, the background a pure crimson wash"
+      ]
+    },
+    {
+      "sentence": "Life.",
+      "shot_count": 1,
+      "shots": [
+        "Cut to tight close-up on Charrière's face receiving the word — eyes fixed forward, jaw tightening, the blood draining from his expression. The pale-blue bow tie visible at the bottom of frame. Warm chandelier light catches the sheen of shock on his skin. 135mm lens, matched framing to the previous judge close-up"
+      ]
+    },
+    {
+      "sentence": "Ten years of hard labor.",
+      "shot_count": 1,
+      "shots": [
+        "Reverse wide from behind Charrière in the dock looking toward the judges' bench — his shoulders and the back of his head in dark silhouette at frame bottom, the three crimson-robed judges arrayed above him at the elevated bench, gendarmes standing at attention on either side. The full weight of the institution bearing down on one silhouetted figure. 28mm lens, deep focus, low camera position"
+      ]
+    },
+    {
+      "sentence": "Charrière grips the railing.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — Tight 85mm on Charrière's hands gripping the dock railing — knuckles white, tendons visible, the dark wood of the turned balusters between his fingers. His tailored suit cuffs visible at wrist. The pale-blue bow tie just enters frame at the very top. The blood-red rug is visible below the railing in the bottom third of frame. His grip is the grip of a man hearing the word 'guilty.' (shot_role: object_insert)"
+      ]
+    },
+    {
+      "sentence": "\"I am truly innocent. I'm a victim of a police frame-up.\"",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle medium close-up looking up at Charrière from below the dock railing — his face contorted with desperate conviction, mouth open mid-declaration, one hand still gripping the railing at frame bottom. The courtroom chandeliers and vaulted ceiling loom above him. His white shirt and pale-blue bow tie are bright against the dark wood and red drapery. 50mm lens, the upward angle giving him momentary power in a space designed to diminish him"
+      ]
+    },
+    {
+      "sentence": "He turns to the gallery — the women who came to trials the way they came to theatre.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — Medium shot, 85mm, Charrière turning from the judges toward the gallery, face contorted with defiance, one hand still on the dock railing, the other raised toward the spectators. His pale-blue bow tie is slightly askew. The nearest gendarme's dark-uniformed shoulder enters frame right, beginning to move toward him. Behind Charrière, the three judges are dark blurred shapes in crimson. His mouth is open: addressing the women in pearls. The warm chandelier light catches his white shirt, making him the brightest human element in the frame. (shot_role: character_medium)"
+      ]
+    },
+    {
+      "sentence": "\"Silence, you women in pearls who come here to indulge your sick emotions.\"",
+      "shot_count": 1,
+      "shots": [
+        "Reverse medium shot from the dock toward the gallery — three or four women in the front row of the gallery, pearl necklaces catching chandelier light, opera gloves, feathered hats, their expressions frozen between shock and theatrical thrill. One woman's gloved hand is raised to her mouth. The iron gallery railing crosses the frame horizontally. Charrière's raised hand is visible at frame bottom as a blurred foreground element pointing toward them. 85mm lens, the women sharp, Charrière's hand soft"
+      ]
+    },
+    {
+      "sentence": "His girlfriend Nénette screams from the balcony: \"Don't worry, baby, I'll follow you there.\"",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — Low-angle medium shot from below the gallery balustrade looking up. A woman's figure presses against the wrought-iron bars, mouth open in a scream — Nénette. The iron balustrade bars cross her face and torso like prison bars. Gallery spectators on either side recoil from her outburst. The courtroom's vaulted ceiling and chandelier visible above her. 50mm lens, the iron bars sharp, her face sharp, the background spectators slightly soft. (shot_role: character_reaction)"
+      ]
+    },
+    {
+      "sentence": "He has a daughter.",
+      "shot_count": 1,
+      "shots": [
+        "Warm-lit interior of a modest Parisian apartment — a small girl sitting on a worn rug playing with a cloth doll, a window casting soft daylight across her. A framed photograph of Charrière in a suit is visible on the mantelpiece behind her. The domestic warmth of the space contrasts sharply with the crimson courtroom. 50mm lens, eye-level from across the small room"
+      ]
+    },
+    {
+      "sentence": "His wife is pregnant.",
+      "shot_count": 1,
+      "shots": [
+        "Same apartment, different angle — a young woman standing at the window in profile, visibly pregnant, one hand resting on her belly, looking out through lace curtains at the street below. The small daughter is visible in soft focus in the background at the rug. Late afternoon light wraps around her silhouette. 85mm lens, side-angle, shallow depth of field"
+      ]
+    },
+    {
+      "sentence": "He will never see either of them again.",
+      "shot_count": 1,
+      "shots": [
+        "Back in the courtroom — wide shot from the gallery as two gendarmes flank Charrière and escort him toward a heavy wooden side door. He looks back over his shoulder one last time toward the gallery, his pale-blue bow tie the last point of color visible as the dark doorframe begins to swallow him. The blood-red courtroom stretches behind him, emptying. 35mm lens, deep focus, the vast crimson space dwarfing the three receding figures"
+      ]
+    }
+  ],
+  "C05": [
+    {
+      "sentence": "Two years later.",
+      "shot_count": 1,
+      "shots": [
+        "Wide ocean exterior — the Martinière a dark iron silhouette on grey swells, smoke trailing from its stack, distant and ominous against overcast sky. 35mm, low horizon line, the ship small against the vast empty Atlantic."
+      ]
+    },
+    {
+      "sentence": "The prison ship *Martinière*.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle exterior from waterline — the rusted hull fills the frame, riveted plates streaked with corrosion, the ship's name barely legible on the bow. 50mm, camera at wave height looking up at the towering dark iron wall of the vessel. Deck railings and guard silhouettes visible above."
+      ]
+    },
+    {
+      "sentence": "Below-deck cages — shoulder to shoulder, the smell of sulfur and sweat, men fighting in the dark.",
+      "shot_count": 3,
+      "shots": [
+        "DIRECTOR SHOT (establish_wide): Wide shot through the steel cage bars — 28mm, camera pressed close to the bars so they fill the foreground as thick dark vertical lines. Through the bars: men packed shoulder to shoulder in harsh bare-bulb light, condensation haze visible in the air, faces caught in various states of exhaustion and fear. The riveted hull wall behind them sweats moisture. Rust streaks frame the composition. The low ceiling of pipe runs and I-beams compresses the space from above. Charrière is indistinguishable among them — one more body in the crush.",
+        "DIRECTOR SHOT (action_wide): Tight shot from inside the cage looking up: the bare bulb in its wire housing dominates the upper frame, throwing harsh light straight down. The steel I-beam ceiling crosses above it. Condensation drops catch the light as they fall. The faces of three men are lit from above — harsh shadows in eye sockets, under cheekbones, beneath chins. The nearest man's hand grips a steel bar at frame edge. The bulb is the only point of orientation in the darkness. 50mm lens, the bulb sharp, the faces sharp, the hold falling to black behind them.",
+        "Medium shot inside the cage — two men grappling, one shoving the other against the cage bars, bodies around them pressing away to make space that doesn't exist. Harsh bare-bulb top-light catches the motion blur of a swung arm. Faces contorted with rage and desperation. 40mm, handheld energy, the darkness of the hold swallowing everything beyond the immediate struggle."
+      ]
+    },
+    {
+      "sentence": "Fifteen days at sea.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT (object_insert): Insert shot — the steel deck plates at foot level, slick with moisture, reflecting the bare bulb's light as a distorted bright smear. Bare feet and rough canvas shoes crowd the frame — twelve to fifteen pairs visible, pressed together, no space between them. One pair of feet is ankle-deep in pooled condensation. The riveted edge of a floor plate catches a highlight. 100mm macro, low angle from the deck, shallow depth of field — the nearest feet sharp, the mass of feet falling soft into the dark hold behind."
+      ]
+    },
+    {
+      "sentence": "Guards steam the hold when someone disobeys.",
+      "shot_count": 1,
+      "shots": [
+        "High-angle shot looking down through the open hatch — two guards in uniform crouch at the hatch edge, one operating a steam valve, a thick white jet of steam blasting downward into the hold below. The men in the cage recoil, arms raised against the scalding cloud. The guards' faces are lit from below by the bare bulb in the hold. 28mm wide, the hatch frame creating a harsh geometric border around the chaos beneath."
+      ]
+    },
+    {
+      "sentence": "Some prisoners don't survive the crossing.",
+      "shot_count": 1,
+      "shots": [
+        "Low angle from the deck floor inside the cage — a motionless figure slumped against the hull wall, head dropped forward, while the men pressed around him stare downward or look away. The bare bulb casts hard shadows across the still body. Condensation drips from an I-beam above. 50mm, shallow depth — the motionless man sharp in the foreground, the living prisoners soft and crowded behind him, no one able to move away in the confined space."
+      ]
+    }
+  ],
+  "C06": [
+    {
+      "sentence": "October 14th, 1933.",
+      "shot_count": 1,
+      "shots": [
+        "Wide aerial shot — directly overhead or high crane angle looking down at the dock, the laterite clearing, and the line of men moving from dock toward archway. The composition reads as a diagram: timber dock as a narrow brown line extending into the brown river, the bright red laterite clearing as a geometric shape, the white buildings as pale rectangles, the green canopy as a dense border on all sides. The men are small dark figures in a line crossing from one material surface to another — wood to red earth. The archway is a small dark opening in the white building line. (shot_role: aerial_wide)"
+      ]
+    },
+    {
+      "sentence": "Saint-Laurent-du-Maroni.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle wide shot from dock-plank level looking along the timber dock toward the stone archway. The dock planks fill the bottom third of frame in sharp detail — bleached grey-brown wood grain visible, gaps between planks showing brown water below. Men in rough cotton walk toward camera in a line, their upper bodies dark against the blown-out white sky. The stone archway and iron gates are visible in the deep background, framed between the converging lines of the dock edges. Red laterite earth glows between dock end and archway. Guards in khaki and pith helmets flank the line as darker upright figures. 28mm wide lens, deep focus, highlights pushed to clip. (shot_role: establish_wide)"
+      ]
+    },
+    {
+      "sentence": "The men step off the ship blinking into equatorial sun, stepping into a system that will consume most of them.",
+      "shot_count": 2,
+      "shots": [
+        "Medium shot, 50mm: Charrière mid-line among arriving prisoners, stepping from dock plank to laterite earth. His face squints against the sun — not the calculating listener of C01 or the defiant speaker of C04, but a man reduced to biological response: eyes narrowed, shoulders hunched against brightness. His rough cotton ship clothing is sweat-darkened. A guard's khaki-sleeved arm is visible at frame edge directing movement. The red laterite ground fills the bottom of frame, vivid against Charrière's grey-brown clothing. The stone archway looms in the background over his shoulder. (shot_role: character_medium)",
+        "Side-angle medium-wide shot from the laterite clearing looking back toward the dock as the line of men funnels through the stone archway's iron gates. Guards close the heavy gate behind the last men — the gate's shadow falls across the red earth in hard geometric lines. The prisoners' backs move away from camera into the compound interior, swallowed by the archway's dark mouth. The jungle canopy presses in above the compound walls on both sides. The composition traps the figures between stone, iron, and green — no horizon visible, no exit."
+      ]
+    }
+  ],
+  "C07": [
+    {
+      "sentence": "Seventy thousand prisoners will pass through this colony over its century of operation.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot, 50mm, locked tripod, eye-level: the stone quay stretching left to right across the frame. The wooden wheelbarrow sits near center, one handle up against the low stone wall. The iron bell on its post stands at the quay edge to the right. The murky green-brown channel fills the entire background — flat, opaque, dead. The far island is a low green line at the horizon. Moss on the stone wall. Rust on the mooring rings. Overcast sky reads flat grey-white. No figures. No boats. No drama. Just the infrastructure of disposal."
+      ]
+    },
+    {
+      "sentence": "Fewer than five thousand will survive to see release.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle detail shot, 35mm, from water level looking up at the stone quay wall — the mooring rings crusted with salt and rust, moss filling the mortar joints, the flat grey sky above the wall edge. The stone reads as a barrier between the living and the dead. No figures."
+      ]
+    },
+    {
+      "sentence": "The dead are loaded into wheelbarrows and dumped at sea.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot: the wooden wheelbarrow in three-quarter view, its iron-rimmed wheel on the stone quay, its wooden bed empty but worn smooth from use. The low stone wall behind it, mooring ring visible. The channel water beyond the wall, flat and opaque. The wheelbarrow is shot at the same scale and distance as a human figure would be — it occupies the frame the way a person would in a character_medium shot. 50mm, eye-level, locked tripod."
+      ]
+    },
+    {
+      "sentence": "A bell rings.",
+      "shot_count": 1,
+      "shots": [
+        "Insert shot: the iron bell in close-up, 85mm. Oxidized grey-green patina on the bell surface, the wooden post weathered grey-tan, a frayed rope pull hanging from the bell's clapper. The murky channel water fills the background in soft focus — flat olive-green-brown, opaque. The bell fills 40% of frame, the dead water fills the rest. No sky. No quay. Just the bell and what it summoned."
+      ]
+    },
+    {
+      "sentence": "The sharks circle.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot, 50mm, high angle looking down from the quay edge at the channel surface — the flat opaque green-brown water filling the entire frame, a slow disturbance breaking the surface, concentric ripples widening outward. The stone quay edge intrudes at the bottom of frame. No fins, no teeth — just the water moving where nothing should move it."
+      ]
+    }
+  ],
+  "C08": [
+    {
+      "sentence": "Cells one-point-eight meters by two.",
+      "shot_count": 1,
+      "shots": [
+        "Static wide from outside the cell door looking in — the heavy wooden door swung open against the stone wall, the cell interior visible as a dark rectangle. The shackle rod catches the single column of daylight from the barred opening. Five ankle rings visible in a line. The sleeping plank is a dark strip against the left wall. The cell measures barely the width of the door frame. Shot on 35mm, locked tripod, the door frame fills the left and right edges of the 2.39:1 frame like a coffin lid viewed from above."
+      ]
+    },
+    {
+      "sentence": "Chains during the day.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle medium shot inside the cell — a prisoner stands near the barred opening, wrists bound by short iron chains anchored to a wall ring, daylight from the high window cutting across his forearms and the taut chain links. His posture is stooped, constrained by the chain length. Stone walls close on both sides. Shot on 50mm, camera at waist height looking upward, the chains bisecting the frame diagonally."
+      ]
+    },
+    {
+      "sentence": "Legs shackled to an iron rod at night.",
+      "shot_count": 1,
+      "shots": [
+        "Extreme close-up insert of the iron shackle rod at floor level — 100mm macro, the camera at ground height looking along the rod's length. Five ankle rings recede into soft focus. Rust-brown patches on dark iron. Packed earth visible around the bolt holes. The single shaft of daylight from the high window rakes across the iron at a low angle, catching every pit and oxidation mark. No figures. Just the mechanism."
+      ]
+    },
+    {
+      "sentence": "Guards have a policy about murder between prisoners: why punish them?",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle medium shot from inside the cell looking out through the open doorway — a guard leans against the corridor wall opposite, arms folded, face half-lit by a wall-mounted lamp, expression blank and indifferent. The cell door frame creates a vertical border. Another guard is visible further down the stone corridor, back turned, walking away. Shot on 40mm, the depth of the corridor stretching behind the foreground guard."
+      ]
+    },
+    {
+      "sentence": "Punishment requires paperwork.",
+      "shot_count": 1,
+      "shots": [
+        "Tight insert of scratched tally marks on the granite wall near the sleeping plank — 85mm, shallow depth of field. Multiple sets of five-bar-gate tallies carved at different heights and with different tool widths, some deep and deliberate, some barely visible scratches. The stone around them is darker, damp. The marks overlap where multiple prisoners used the same wall space. Cool grey stone, lighter grey scratch lines where fresh mineral is exposed."
+      ]
+    }
+  ],
+  "C09": [
+    {
+      "sentence": "And into this system walks Charrière — safecracker, thief, butterfly tattooed on his chest — who is assigned not to a logging camp, not to brutal agricultural labor, but to the André-Bouron Colonial Hospital.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide 40mm tracking shot — Charrière walks through the hospital entrance corridor toward camera, clean white uniform bright against the dim hallway, his gait unhurried and purposeful. Other patients and orderlies visible in the ward beyond the doorway behind him. Tropical light spills through a side window catching the fabric of his uniform. He is arriving, taking in the space — a man who has landed softly."
+      ]
+    },
+    {
+      "sentence": "Clean uniform.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 50mm — Charrière standing in the ward, framed waist-up, the crisp white uniform stark against the warm off-white walls. His posture is upright, relaxed. The fabric is pressed, no stains — a sharp contrast to the battered patients visible in soft focus in the beds behind him."
+      ]
+    },
+    {
+      "sentence": "Light duties.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide 40mm from ward side — Charrière unhurriedly arranges a tray on a metal supply cart, his movements easy and unrushed. Other beds with resting patients line the background. The work is minimal — he is caretaker, not laborer. A ceiling fan turns slowly above."
+      ]
+    },
+    {
+      "sentence": "A chair by the bed.",
+      "shot_count": 1,
+      "shots": [
+        "Insert 100mm — the iron bed frame at floor level. Dark charcoal iron with rust-brown spots at the joints. The frame supports a mattress, a sheet, a living body. The packed concrete floor is visible, green-grey with waxy sheen. A canvas shoe — Charrière's — is visible at the base of the wooden chair leg next to the bed frame. The institutional iron connects the hospital to the cell block — same material, same colony, different function. (DIRECTOR KEY SHOT — object_insert)"
+      ]
+    },
+    {
+      "sentence": "The hospital.",
+      "shot_count": 1,
+      "shots": [
+        "Wide exterior 28mm — the André-Bouron Colonial Hospital building from across the yard, whitewashed walls under heavy tropical sky, horizontal window shutters open along the facade, a few figures in white moving near the entrance. Jungle canopy presses in from behind the roofline."
+      ]
+    },
+    {
+      "sentence": "White walls.",
+      "shot_count": 1,
+      "shots": [
+        "Interior detail 65mm — a long wall of the ward in shallow focus, whitewashed plaster running the length of the room, iron bed frames lined against it. The surface is chalky, slightly uneven, absorbing the diffuse light from the shuttered windows. A patient's arm hangs off the nearest bed."
+      ]
+    },
+    {
+      "sentence": "Ceiling fans that barely stir the equatorial air.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle 35mm looking straight up — two wooden ceiling fans turning with agonizing slowness against the white plaster ceiling. The blades cast faint rotating shadows. The tops of the shuttered windows are visible at frame edge. The air looks thick, heavy, tropical."
+      ]
+    },
+    {
+      "sentence": "The smell of antiseptic and jungle rot through the open windows.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 50mm — an open window with horizontal wooden shutters angled outward, dense jungle greenery pressing against the exterior. Inside the sill, a glass bottle of antiseptic and folded gauze sit on a metal tray. A patient in the nearest bed faces the window, the two worlds — clinical interior and wild exterior — separated by nothing."
+      ]
+    },
+    {
+      "sentence": "This is where the broken ones come.",
+      "shot_count": 1,
+      "shots": [
+        "Slow dolly 40mm down the center aisle of the ward — beds on both sides occupied by damaged men, bandaged limbs, hollow faces turned toward the camera or away. Charrière stands at the far end near the supply cart, a white-uniformed figure watching the ward. The depth of the shot compresses the rows of beds into a gauntlet of suffering."
+      ]
+    },
+    {
+      "sentence": "Every man who tries to run and fails — dragged back from Colombia, washed up on the Venezuelan coast, pulled half-dead from the mangrove — recovers in this building.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 35mm from the ward entrance — two orderlies carry a limp, sunburned convict through the doorway toward an empty bed, his body slack between them, skin blistered and clothes shredded. Other patients in occupied beds watch the arrival from their pillows. Charrière stands beside a bed mid-ward, pausing his duties to observe. The scene is routine — another broken runner returning."
+      ]
+    },
+    {
+      "sentence": "And Charrière is the one pulling the chair to the mattress.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 35mm from the ward entrance — Charrière in clean white uniform seated in a wooden straight-back chair pulled close to the nearest bed on the right, leaning forward with forearms on his thighs, head tilted toward the patient. The patient is Steffen — massive upper body visible above the sheet, broad shoulders, torso wrapped in stained bandages, the sheet flat where legs should be. Five other occupied beds recede down the ward. Horizontal shutter-slat shadows cross the floor in parallel lines. Ceiling fans turn overhead. A white-uniformed figure at the far cart. The composition places the listener and the storyteller in the foreground right third, the institutional machine stretching behind them. (DIRECTOR KEY SHOT — establish_wide)"
+      ]
+    },
+    {
+      "sentence": "He listens.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 65mm — Charrière in three-quarter profile from the left, his face sharp, warm ivory skin catching the diffuse tropical light. His expression is attentive, still, absorbing. The patient is soft-focus in the background right, a horizontal form under white linen. Charrière's clean white uniform reads bright against the warm off-white wall behind him. His posture is coiled forward — alert, disciplined, a listener gathering material. The wooden chair back is visible behind his shoulders. No notebook, no pen — he is memorizing. (DIRECTOR KEY SHOT — character_medium)"
+      ]
+    },
+    {
+      "sentence": "Open-boat escapes — salt spray and sun blisters and eighteen hundred kilometers of coastline with no map.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 28mm — a small open wooden boat on vast grey-green ocean, three convicts in ragged clothes hunched against the spray, the nearest man shielding his blistered face with a cracked hand. No land visible in any direction. The scale of the ocean dwarfs the boat — the hopelessness of navigation without instruments is the composition itself."
+      ]
+    },
+    {
+      "sentence": "The leper colony where men with nothing left to fear handed the escapees food and a seaworthy boat.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide 40mm — on a rough shoreline clearing, two leper colony residents with bandaged hands pass a bundle of food to two gaunt convict escapees beside a beached wooden boat. The lepers' posture is calm, unhesitating — men past fear helping men still in it. Simple structures visible behind them."
+      ]
+    },
+    {
+      "sentence": "The indigenous tribe on the La Guajira Peninsula.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 35mm — a coastal peninsula clearing, an indigenous community visible with simple shelters, two or three tribal figures standing near a seated, exhausted convict who has washed ashore. The ocean stretches behind them. The convict is being assessed — taken in or turned away, the moment is uncertain."
+      ]
+    },
+    {
+      "sentence": "Solitary confinement on Île Saint-Joseph — *la mangeuse d'hommes*, the man-eater — no speaking, no sitting from six to six, darkness designed to produce madness.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle 28mm from the floor of a stone solitary cell — a convict stands rigid against the far wall, forced upright, his face gaunt and eyes unfocused in near-total darkness. A razor-thin line of light from a high slot cuts diagonally across the stone wall behind him. The cell is barely wider than his shoulders. The darkness is architectural — designed, intentional, a machine for destroying minds."
+      ]
+    },
+    {
+      "sentence": "Every story passes through his ward.",
+      "shot_count": 1,
+      "shots": [
+        "Over-Charrière's-shoulder 85mm — we see past his ear and jaw, the edge of his clean white collar, to the patient in the bed. The patient's face is in soft focus, mouth open mid-word, telling his story. The iron bed frame is visible. The thin cotton mattress. The bandaged limbs. Charrière's shoulder and ear fill the left third of frame — he is the filter through which we receive the story, literally blocking part of our view of the man who lived it. (DIRECTOR KEY SHOT — character_reaction)"
+      ]
+    },
+    {
+      "sentence": "Every escape, every capture, every drowning and every miracle.",
+      "shot_count": 1,
+      "shots": [
+        "High-angle wide 28mm looking down the full length of the ward from above — all the beds visible, patients in various states of recovery, Charrière's white-uniformed figure moving between two beds mid-ward. The overhead perspective makes the ward a map of accumulated suffering — each bed a different story, each body a different failed attempt. The geometry of the room is a collector's archive."
+      ]
+    },
+    {
+      "sentence": "He doesn't write anything down.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 50mm — Charrière seated in the chair beside a patient's bed, shot from the right side. His hands rest open and empty on his thighs — no pen, no paper, no notebook anywhere in frame. His gaze is fixed on the patient. The bedside table is bare. Everything is being stored in his head."
+      ]
+    },
+    {
+      "sentence": "Not yet.",
+      "shot_count": 1,
+      "shots": [
+        "Tight medium 85mm — Charrière's face from a low angle looking up, his eyes steady and calculating, the faintest tension at the corners of his mouth. The ceiling fan blades rotate in soft focus above and behind him. The expression is not scheming — it is patient. He knows these stories will have a second life."
+      ]
+    },
+    {
+      "sentence": "He just listens, and he remembers.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 65mm from the opposite side (right three-quarter profile) — Charrière leaning forward in the wooden chair, his body angled toward the patient whose bandaged arm is visible at frame edge. His posture mirrors the earlier listening shot but from the reverse angle. His focus is absolute. The ward stretches out of focus behind him, the other beds soft shapes in the background."
+      ]
+    },
+    {
+      "sentence": "Men like Steffen pass through those beds.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide 50mm from the foot of Steffen's bed — Steffen's massive upper body propped against the iron headboard, broad shoulders above the sheet, torso wrapped in stained bandages, the sheet flat below the waist. Charrière's wooden chair is visible at bedside left, pulled close. Steffen's face carries exhaustion and the residue of whatever broke him. He is mid-sentence, telling his story to the man in the chair."
+      ]
+    },
+    {
+      "sentence": "Men whose bodies are the price of courage.",
+      "shot_count": 1,
+      "shots": [
+        "Side angle 65mm — Steffen in the bed, shot from his left at mattress level. The bandaged torso dominates the foreground, the flat sheet where legs should be stretching toward camera. His face is turned toward Charrière, who is partially visible at the right edge of frame in the chair. The composition makes the cost of escape physical and undeniable — the body itself is the evidence."
+      ]
+    },
+    {
+      "sentence": "Charrière hears their stories, holds them, carries them forward in his memory — while the men who lived them are carried backward into punishment, into solitary, into the wheelbarrows.",
+      "shot_count": 2,
+      "shots": [
+        "Medium 50mm — Charrière rising from the bedside chair, turning away from the patient, walking toward the ward entrance. His face is composed, carrying what he has heard. The patient remains in the bed behind him, still, diminished — the storyteller left behind as the collector moves on. Charrière is walking forward, the patient is receding.",
+        "Wide 35mm from the far end of the ward — two orderlies wheel a patient in a crude wheelbarrow-style cart down the center aisle toward the exit, away from camera, heading back to punishment. Other occupied beds line both sides. Charrière stands at the near end of the ward watching them go, his white uniform bright, his posture still. The men who lived the stories move backward through the system; the man who took the stories stays."
+      ]
+    }
+  ],
+  "C10": [
+    {
+      "sentence": "He makes one escape of his own.",
+      "shot_count": 1,
+      "shots": [
+        "Medium wide 40mm — Charrière mid-stride climbing over a low stone perimeter wall at dusk, one leg already over the top, his body silhouetted against a pale tropical sky. Behind him the dark outline of a penal colony building. His expression is focused, jaw set. The posture is coiled urgency — a man committed to the act."
+      ]
+    },
+    {
+      "sentence": "September 5th, 1934.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle 35mm — Charrière crouched at the edge of a muddy river bank in dense Colombian jungle, scanning the water. Early morning grey light filters through heavy canopy. His prison-issue clothing is soaked and clinging. Condensation hangs in the air. The frame reads as a man swallowed by foreign terrain."
+      ]
+    },
+    {
+      "sentence": "Fails in Colombia.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 28mm — Charrière face-down on a dirt track, two uniformed Colombian guards pulling his arms behind his back, a third standing over him with a rifle across his chest. Bright equatorial midday sun, hard shadows on packed earth. His cheek presses into the ground, eyes open, staring sideways at nothing. The posture is total defeat — a body that has stopped resisting."
+      ]
+    },
+    {
+      "sentence": "Two years of solitary on Île Saint-Joseph.",
+      "shot_count": 1,
+      "shots": [
+        "Medium wide 35mm from inside the cell looking at the iron door — near-total darkness. The door reads as a slightly different shade of black from the basalt walls. The only light is a hairline horizontal crack at the food slot seam — warm amber, razor-thin, stretching the width of the door. Charrière is not visible. The audience stares into functional blackness with a single line of amber light. Hold for five full seconds before any movement. The 2.39:1 frame is a horizontal void with one horizontal line of light — the geometry of sensory deprivation."
+      ]
+    },
+    {
+      "sentence": "He survives it.",
+      "shot_count": 2,
+      "shots": [
+        "The food slot opens — a horizontal beam of warm amber lantern light cuts across the lower cell at shin height. In the beam: Charrière's bare feet on damp flagstone, his ankles, the hem of rough cotton trousers. Above the beam: darkness. Below: darkness. His toes are curled against the cold stone. The flagstone joints are visible as dark lines in the amber strip. The iron floor grate catches a glint at the edge of the beam. Everything above the knees is invisible. The man reduced to the body parts the light permits us to see.",
+        "Tight insert 85mm — Charrière's hand pressing flat against the basalt wall, fingers spread, caught in the edge of the food-slot beam. The basalt is dark charcoal with a damp sheen. His fingers are warm ivory against the dark stone. Near the hand, barely visible in the dying edge of the light: scratched tally marks in the stone — lighter grey lines against dark basalt. His hand is next to marks left by men before him. The gesture is ambiguous — bracing himself, feeling the wall, counting his own days. Shallow depth of field: hand and stone sharp, the rest of the cell pure black."
+      ]
+    },
+    {
+      "sentence": "Returns to medical duty — this time as chief nurse at the Cascades forest camp, an outpost on the mainland.",
+      "shot_count": 1,
+      "shots": [
+        "Wide establishing 28mm — Charrière walking through the gate of a timber-frame forest camp, tall tropical trees rising behind low wooden barracks. He wears a cleaner set of prison clothing with a cloth armband or satchel suggesting medical role. A guard at the gate nods him through. Dappled green light through the canopy. The frame breathes after the solitary darkness — open air, visible sky, depth of field stretching into jungle."
+      ]
+    },
+    {
+      "sentence": "Another comfortable posting.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 50mm — Charrière seated on the edge of a wooden cot inside a barracks room, leaning back on one hand, posture relaxed for the first time in the cluster. A kerosene lamp on a side table casts warm light across his face. A window behind him shows green foliage. His expression is calm, evaluating — a man who knows how to land on his feet."
+      ]
+    },
+    {
+      "sentence": "More stories.",
+      "shot_count": 1,
+      "shots": [
+        "Over-shoulder 50mm from behind Charrière — he sits at a rough wooden table across from another convict who leans forward mid-conversation, gesturing with one hand. A tin cup and a rolled cigarette sit between them. Warm lamplight from the side. The other man's face is animated, mouth open, telling something. Charrière's head is slightly tilted — listening, absorbing."
+      ]
+    },
+    {
+      "sentence": "More men passing through.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 35mm — the forest camp yard at golden hour, several convicts moving in different directions across the frame: two carrying timber, one sitting against a post, another walking toward the barracks. Charrière stands near the medical hut doorway observing the flow. The composition places him at the edge of the frame watching a world of transient figures. The camp is a crossroads — men arrive, men leave, and he remains."
+      ]
+    }
+  ],
+  "C11": [
+    {
+      "sentence": "In 1944, he escapes for the last time.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — Wide 24mm — the entire camp from slightly elevated position. The clearing is a small amber circle in a sea of dark jungle. Fire pit embers glow orange-red at center. Three thatch barracks are dark angular shapes on stilts. The guard station has its single yellow lamp rectangle. Red mud reads dark orange-brown. The jungle wall surrounds everything — an unbroken mass of black-green. The dirt trail is a dark notch in the tree line at the far side of the clearing. The sky above is dark blue-grey, barely lighter than the canopy. The composition reads as a human settlement about to be reclaimed by the forest. One figure — Charrière — is visible as a dark silhouette moving along a plank walkway, small against the camp, tiny against the jungle. (establish_wide)"
+      ]
+    },
+    {
+      "sentence": "From Cascades.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — Medium 50mm handheld — Charrière moving along the wet plank walkway toward the jungle edge, shot from behind at waist height. His linen-shirted back fills the left third of frame. The dirt trail ahead is a dark gap in the wall of vines and buttress roots. The nearest jungle leaves catch faint amber from the dying fire behind him. His footsteps on the mossy plank — the surface gleams wet under his canvas shoes. The jungle ahead reads as a solid dark mass he is about to enter. The firelight behind him casts a faint warm edge along his right shoulder — the last light of captivity. (character_medium)"
+      ]
+    },
+    {
+      "sentence": "Not Devil's Island.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle 35mm — Charrière's figure pushing through the first curtain of jungle vines at the trailhead, branches parting around his shoulders, the faint amber glow of the camp behind him shrinking to a sliver between the trees — the jungle swallowing him whole as he leaves Cascades, not the mythic island"
+      ]
+    },
+    {
+      "sentence": "Five men, the mainland, a boat.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 35mm from shore level — five figures crouched in a rough wooden boat on dark coastal water, the dense green mainland coast visible as a low dark line ahead, pre-dawn grey sky above, the men paddling or gripping the gunwales, the boat low and heavy in the water"
+      ]
+    },
+    {
+      "sentence": "Venezuela.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 28mm — the five figures stepping out of the beached boat onto a muddy Venezuelan shore, tropical vegetation thick behind the beach, morning light breaking warm across the water, Charrière at the front of the group wading through shallow surf toward land"
+      ]
+    },
+    {
+      "sentence": "After a year in another prison, he is released.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide 40mm — Charrière walking out through an open iron gate of a Venezuelan prison courtyard into bright tropical daylight, a guard holding the gate behind him, the prison's whitewashed concrete wall filling the background, his posture straightening as he steps into the sunlit street"
+      ]
+    },
+    {
+      "sentence": "Marries a woman named Rita.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 50mm — Charrière and Rita standing together at a small civil ceremony table in a modest Venezuelan municipal office, a clerk across from them, warm window light falling across the couple, Rita in a simple dress, Charrière in a clean white shirt — both signing or about to sign a document on the table"
+      ]
+    },
+    {
+      "sentence": "Opens restaurants in Caracas and Maracaibo.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide 35mm — Charrière standing in the doorway of a busy small restaurant, patrons seated at tables inside behind him, a hand-painted sign above the door, warm interior light spilling out onto the evening sidewalk, his posture confident and proprietary as he surveys the room"
+      ]
+    },
+    {
+      "sentence": "Tries gold prospecting.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 50mm low angle — Charrière crouched at a river's edge in rugged backcountry, panning a wide metal dish in shallow brown water, jungle hills rising behind him, sweat-stained shirt and worn hat, the physical labor visible in his arms and shoulders as muddy water sluices over the pan's rim"
+      ]
+    },
+    {
+      "sentence": "Opens a nightclub.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide 35mm — Charrière behind a bar counter in a dim, crowded nightclub, colored lights casting red and amber across the room, patrons dancing or drinking at tables in the background, a band or musicians partially visible on a small stage, Charrière pouring a drink or gesturing to a bartender — the owner in his element"
+      ]
+    },
+    {
+      "sentence": "Becomes a minor celebrity.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 50mm over-shoulder from behind a small crowd — Charrière seated at a café table on a Caracas sidewalk, two or three admirers leaning in to speak with him, a newspaper or book on the table, warm afternoon light, his expression engaged and animated — a man recognized, holding court in his adopted city"
+      ]
+    }
+  ],
+  "C12": [
+    {
+      "sentence": "For twenty-three years, he is just another ex-convict who made good.",
+      "shot_count": 2,
+      "shots": [
+        "Slow lateral dolly 50mm — starting at the beaded curtain and tracking right along the length of the restaurant. The zinc bar passes through frame with its bottle array and warm reflections. Two occupied tables with candle-lit diners. Charrière enters frame standing near the bar in open-collared linen shirt, dark trousers, leather shoes — relaxed posture, one hand on the bar top, surveying the room with the easy confidence of a man who owns the space. Warm amber-gold candlelight fills the room. Dark hardwood wainscoting absorbs the lower register. The beaded curtain sways behind him. He is comfortable, successful, anonymous — just another ex-convict who made good.",
+        "Medium 65mm — Charrière at the bar, candlelight warm on his face, linen shirt open at the collar. He is sixty-two years old now — the compact square-shouldered frame has thickened, the swagger has mellowed to expansiveness. He is mid-conversation with someone off-frame, gesturing with one hand, the raconteur holding court. The zinc bar top reflects amber light. Behind him, the bottle array is a warm colorful blur. His expression is alive, charming, the man who tells stories in restaurants."
+      ]
+    }
+  ],
+  "C13": [
+    {
+      "sentence": "Then in July 1967, he reads about the death of a woman named Albertine Sarrazin — a former prostitute who'd written a bestselling memoir.",
+      "shot_count": 1,
+      "shots": [
+        "Medium close-up 50mm — Charrière seated in a wicker chair on a Caracas apartment balcony, a folded French-language newspaper open in his hands, afternoon light warming the terracotta tiles. His eyes are fixed on a column of text — a small obituary headline visible. His expression shifts from casual reading to sharp attention, brow tightening. Tropical foliage softens the background beyond the balcony railing."
+      ]
+    },
+    {
+      "sentence": "He buys her book at the French bookshop in Caracas.",
+      "shot_count": 2,
+      "shots": [
+        "Medium 65mm — Charrière at the glass-topped display counter, looking down at Sarrazin's book laid flat on the glass surface. Warm afternoon light from the front door catches the right side of his face and his open-collared linen shirt. His left hand rests on the glass counter — the glass shows a faint reflection of his hand and the book. Book spines pack the shelves behind him in vertical rows of cream and white. The shop clerk is a soft-focus figure at the right edge. Charrière's expression is still, calculating — not inspiration but recognition. He is seeing a business model, not finding a muse. Dust motes drift through the shaft of door light.",
+        "Insert 85mm — the Sarrazin book face-up on the glass counter surface. The title and author name visible. Charrière's fingers enter frame from the top, reaching for the book. The glass counter reflects the ceiling fan and the warm golden light. Below the glass, the wooden counter structure is visible. The book is the object that unlocks thirteen notebooks of stolen stories. Shallow depth of field: book sharp, everything else warm golden blur."
+      ]
+    },
+    {
+      "sentence": "Three days after finishing it, he sits down at a restaurant table with a student's spiral notebook.",
+      "shot_count": 1,
+      "shots": [
+        "Medium wide 40mm — Charrière drops into a wooden chair at a small restaurant table, a cheap spiral notebook and a pen placed deliberately in front of him. The restaurant is modest — checkered tablecloth, half-empty wine glass, other diners blurred in the background. He opens the notebook to the first blank page, his posture forward and intent, shoulders squared like a man beginning a job. Late afternoon light slants through a side window across the table surface."
+      ]
+    }
+  ],
+  "C14": [
+    {
+      "sentence": "He is sixty-two years old.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 65mm — Charrière hunched over the table, face in three-quarter profile, reading back what he has written. The notebook is angled toward the candle. His expression is concentrated, urgent — not inspired, not joyful, but a man working against time. His linen shirt is rumpled, collar open wider than in C12. The wine-bottle candle is burned to a stub, wax thick on the tablecloth. Coffee cups plural — this has been hours. The framed photographs on the wall behind him are dark rectangles. He is sixty-two and writing for the first time in his life, and the hunch of his shoulders says he knows this is his only chance."
+      ]
+    },
+    {
+      "sentence": "He has never written anything before.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 35mm — the restaurant after hours. Empty tables with white tablecloths recede into warm darkness. One table at center has a burning candle, and Charrière hunched over it, surrounded by spiral notebooks. The zinc bar is dark behind him. The ceiling fan turns in the upper frame. The beaded curtain is motionless. He is the only figure in the room — the solitary writer in a space designed for company. The warm amber candlelight pools around his table; the rest of the room is dark mahogany shadow."
+      ]
+    },
+    {
+      "sentence": "Thirteen notebooks.",
+      "shot_count": 1,
+      "shots": [
+        "Insert 85mm top-down — a spiral notebook open on the white tablecloth, pages filled with dense handwritten text in blue-black ink. Charrière's handwriting is visible — hurried, slightly slanted, filling margins. The opposite page has a crossed-out passage. The ballpoint pen lies across the gutter. The white tablecloth frames the notebook like evidence on an examination table. Warm candlelight from the lower right."
+      ]
+    },
+    {
+      "sentence": "Two months.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle insert 50mm from table level — the wine-bottle candle burned to a misshapen stub, wax pooled thick on the white tablecloth. Three empty coffee cups crowd the near edge. A full ashtray. Two closed spiral notebooks stacked beside an open one. Charrière's forearm and writing hand are soft-focus in the upper frame, still moving. The accumulated debris of sustained obsessive effort — hours compressed into objects."
+      ]
+    },
+    {
+      "sentence": "Every story he collected in those hospital wards — every open boat, every coconut raft, every scar and wave and drowning he heard from the men who actually ran — all of it.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle medium 50mm — Charrière writing fast at the restaurant table, pen moving without pause, his body leaned forward into the work. Multiple open notebooks fan across the tablecloth around him, pages covered in handwriting. His eyes are down, lips slightly parted — a man emptying a mental archive at speed. The candlelight catches the side of his face and the blue-black ink on the nearest page. The sheer quantity of open notebooks surrounding him visualizes the volume of stolen stories pouring out."
+      ]
+    },
+    {
+      "sentence": "Written down in his own hand.",
+      "shot_count": 1,
+      "shots": [
+        "Tight 85mm — Charrière's hand moving fast across a spiral notebook page, ballpoint pen leaving blue-black ink in hurried cursive. The notebook is open on the white tablecloth. His fingers grip the pen hard — knuckles prominent, tendons visible on the back of the hand, warm ivory skin in amber candlelight. Two closed notebooks stacked beside the open one. The glass ashtray with cigarette butts is in soft focus at the edge of frame. The hand is writing at speed — urgent, calculating, a man emptying his memory before it fades."
+      ]
+    },
+    {
+      "sentence": "As his own experience.",
+      "shot_count": 1,
+      "shots": [
+        "Close-up 85mm — Charrière's face straight-on, eyes lifted from the notebook, looking at nothing in particular. A beat of stillness after continuous writing. His expression is not guilt — it is ownership. The faintest tightening at the corners of his mouth. The candle flickers warm amber across the deep lines of his face. He has just written 'I' where the truth was someone else. The audience sees the decision in his eyes."
+      ]
+    },
+    {
+      "sentence": "His cover letter to the publisher: \"Here are my adventures: have a professional write them up.\"",
+      "shot_count": 1,
+      "shots": [
+        "Over-shoulder medium 65mm — Charrière seated at the restaurant table, holding a single sheet of paper in both hands, reviewing it at arm's length before folding it. The stack of thirteen spiral notebooks is visible on the tablecloth beside him, tied with string. The cover letter is brief — a few lines of handwriting visible on the page. His posture is upright now, not hunched — the writing is done, this is the business of sending it out."
+      ]
+    },
+    {
+      "sentence": "*My* adventures.",
+      "shot_count": 1,
+      "shots": [
+        "Tight insert 85mm — the cover letter flat on the white tablecloth, Charrière's fingertip resting beside the word 'my' in his handwriting. The pronoun is the sharpest lie in the whole project, and his finger next to it is a claim of possession. Warm candlelight rakes across the paper from the left. The spiral notebooks are a blurred mass in the background."
+      ]
+    },
+    {
+      "sentence": "The editor, Jean-Pierre Castelnau, changed almost nothing.",
+      "shot_count": 1,
+      "shots": [
+        "Medium wide 40mm — a publishing office in Paris, daylight through tall windows. Castelnau seated at a wooden desk, one of Charrière's spiral notebooks open before him, a neat stack of others to his right. He leans back slightly in his chair, pen resting idle in his hand, expression of mild surprise — the material barely needs editing. Bookshelves line the wall behind him. The figure is the story: an editor with almost nothing to do."
+      ]
+    },
+    {
+      "sentence": "Corrected the punctuation.",
+      "shot_count": 1,
+      "shots": [
+        "Over-shoulder 65mm — Castelnau leaning forward at the desk, pen tip touching a notebook page, making a small mark — a comma, a period. His hand moves precisely but briefly. The notebook page is dense with Charrière's handwriting; Castelnau's correction is a tiny red mark in a sea of blue-black. The gesture is minimal. The edit is cosmetic."
+      ]
+    },
+    {
+      "sentence": "Cleaned up a few Spanish idioms.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle medium 50mm — Castelnau at the desk from a different axis, flipping a page with one hand, pen hovering with the other. His expression is casual, routine. A coffee cup on the desk, daylight from the window catching the edge of the notebook. He is working through the material quickly — there is nothing structurally wrong with it. The speed of his page-turning tells the audience the prose arrived nearly publication-ready."
+      ]
+    },
+    {
+      "sentence": "That's it.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 35mm — Castelnau pushing back from the desk, the full stack of thirteen notebooks visible in front of him, barely marked. He sets his pen down with finality. The wide framing shows the scale: thirteen notebooks' worth of stolen stories passed through professional editorial review and emerged almost untouched. The ease of the fraud is the horror."
+      ]
+    },
+    {
+      "sentence": "What follows is the story five million readers experience.",
+      "shot_count": 1,
+      "shots": [
+        "Slow push-in medium 50mm — a bookstore display table stacked high with copies of Papillon, the published book with its iconic cover repeated dozens of times. Customers' hands reach into frame pulling copies from the stack. The sheer quantity of identical books filling the frame visualizes the five million number — mass production of a single man's fabrication."
+      ]
+    },
+    {
+      "sentence": "The story that becomes the most famous escape memoir in history.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 40mm — a newsstand or bookshop window from the exterior, the Papillon cover displayed prominently among other titles, a reflection of passing pedestrians ghosting across the glass. The book dominates the display. The street life reflected in the window says this is everywhere — the memoir has escaped the restaurant table and entered the world."
+      ]
+    },
+    {
+      "sentence": "And here is why it works — even on you, right now, knowing what you already know.",
+      "shot_count": 1,
+      "shots": [
+        "Slow return wide 35mm — back to the restaurant after hours. Charrière alone at the candlelit table, pen in hand, notebooks surrounding him. But now the camera is further back than the opening establish_wide — shooting from behind the beaded curtain, the curtain strands framing the edges of the shot like prison bars. The solitary figure and the single candle are smaller in the frame. He is still writing. The audience is watching the con happen and cannot look away — the composition traps them on the other side of the curtain, implicated."
+      ]
+    }
+  ],
+  "C15": [
+    {
+      "sentence": "Forty-two days after arriving at Saint-Laurent, Charrière escapes with two men — Maturette and Clousiot.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle wide shot from the waterline at night: three figures scramble down a muddy riverbank toward a dark shoreline, Charrière leading with Maturette and Clousiot close behind, the silhouette of the Saint-Laurent prison compound looming behind them — lantern light catching the wet ground and their desperate movement"
+      ]
+    },
+    {
+      "sentence": "They steal a boat.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle medium shot: the three men heave a small wooden boat off a bank into black water, arms straining against the hull, Charrière pushing from the stern as the bow cuts into the current — urgency in every gesture, no one looking back"
+      ]
+    },
+    {
+      "sentence": "Open water.",
+      "shot_count": 1,
+      "shots": [
+        "Low water-level wide shot: the tiny grey dinghy centered in frame, three figures hunched inside, the torn canvas sail a dirty white triangle against flat grey-blue horizon. The boat occupies maybe 15% of the frame — the rest is ocean and sky merging into a single oppressive plane. Salt spray catches the light in the foreground like static."
+      ]
+    },
+    {
+      "sentence": "Eighteen hundred kilometers along the coast, through Trinidad, past Curaçao.",
+      "shot_count": 1,
+      "shots": [
+        "High-angle aerial wide shot tracking the boat from above and behind as it moves along a distant green coastline — the craft a tiny speck trailing a thin wake across turquoise water, the scale of the journey visible in the vast stretch of coast curving away to the horizon"
+      ]
+    },
+    {
+      "sentence": "Salt spray burns their lips raw.",
+      "shot_count": 1,
+      "shots": [
+        "Tight 85mm on Charrière's hands gripping the grey weathered gunwale — knuckles white, salt crust visible on skin and wood alike. The ocean surface rushes past just below his fingers, green-blue water blurred with speed. His butterfly tattoo just visible at the edge of his rolled sleeve."
+      ]
+    },
+    {
+      "sentence": "The horizon never gets closer.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot from inside the boat looking forward past Charrière at the bow: his back fills the left third of frame in dirty white cotton, salt-stiff hair blown sideways, and beyond him nothing but flat empty ocean stretching to a hazy vanishing point. The bamboo spar of the mast crosses the frame diagonally. No land. No ships. No rescue."
+      ]
+    },
+    {
+      "sentence": "Three more escapees join them along the way.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot from the boat looking outward: three gaunt figures wade chest-deep through shallows toward the dinghy, arms raised, as Charrière and his companions reach over the gunwale to haul them aboard — six men now crowding the small craft, the waterline visibly lower"
+      ]
+    },
+    {
+      "sentence": "They reach a leper colony — men with nothing left to lose, nothing left to fear — who give them food, supplies, a seaworthy boat.",
+      "shot_count": 2,
+      "shots": [
+        "Eye-level wide shot from the shore: the overloaded dinghy runs aground on a rocky beach as a cluster of leper colony figures — weathered, bandaged, standing with calm authority — watch from a treeline of ragged palms, no fear or hesitation on either side",
+        "Low-angle medium shot looking up at leper colony men passing bundles of dried food and coiled rope down to Charrière and his crew standing beside a larger, sturdier wooden boat beached at the waterline — the exchange framed as an act of solidarity between outcasts"
+      ]
+    }
+  ],
+  "C16": [
+    {
+      "sentence": "Colombian police catch them near Riohacha.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle medium shot of Colombian police officers in olive uniforms seizing Charrière by the arms on a dusty tropical road near Riohacha — police truck angled behind them, harsh midday sun, Charrière's wrists being pulled behind his back as he twists against the grip"
+      ]
+    },
+    {
+      "sentence": "Charrière escapes again — slips out during a rainstorm, lives with an indigenous tribe on the La Guajira Peninsula for months.",
+      "shot_count": 4,
+      "shots": [
+        "Side-angle medium shot of Charrière running through a torrential downpour at night — rain streaking across the frame, his white cotton uniform soaked dark, one arm shielding his face as he pushes through a curtain of water past a low wall, guard post blurred and receding behind him",
+        "Wide 35mm shot from outside the semicircle of huts looking in: Charrière seated on a woven mat near the fire ring, small against the arrangement of low reddish-brown huts with golden-tan palm roofs. Villagers in background engaged in daily tasks — tending fish on the drying rack, working near hut entrances. Long afternoon shadows stretching toward camera. The hazy blue-grey coastline visible between huts in the background.",
+        "Medium shot of Charrière seated cross-legged on a woven grass mat, clay pot of food beside him, firelight playing warm amber across his face. His white cotton uniform is dirty and sun-faded but his posture is relaxed — shoulders down, hands resting on knees. Behind him, out of focus, a villager crouches by the fire ring feeding dry grass into the coals.",
+        "Object insert: a rough clay bowl of water on the sandy earth, Charrière's reflection visible in the still surface — his face fragmented by slight ripples. The terracotta rim of the bowl warm against the pale tan ground."
+      ]
+    }
+  ],
+  "C17": [
+    {
+      "sentence": "Recaptured.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot: Charrière forced forward by two guards gripping his arms, his body resisting, feet dragging on wet ground — the physical struggle of a man being taken back against his will, lit harsh and overhead"
+      ]
+    },
+    {
+      "sentence": "Shipped back.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle shot from dock level: Charrière in shackles being marched up a gangway toward a dark transport vessel, guards flanking him, the massive hull looming above — the scale of the ship dwarfing the prisoner"
+      ]
+    },
+    {
+      "sentence": "Two years of solitary.",
+      "shot_count": 2,
+      "shots": [
+        "Wide shot from inside the cell looking at the iron door: the door fills the frame as a massive dark rectangle, the food slot a thin bright amber line across it. The door is indistinguishable from the walls except for that line. Charrière is not visible — he is behind the camera, in the darkness with the audience. The door is the entire world.",
+        "Extreme close-up: Charrière's fingers touching the damp basalt wall, feeling scratched tally marks he cannot see. The fingers are lit only by the faintest corridor glow — warm ivory skin against charcoal-black wet stone. The tally marks are shallow scratches, lighter grey lines visible only because the camera is inches away."
+      ]
+    },
+    {
+      "sentence": "La mangeuse d'hommes.",
+      "shot_count": 1,
+      "shots": [
+        "Near-black frame: the thin horizontal amber line of the food slot cuts across the lower third of the image. Above it, darkness. Below it, a faint wet glisten on flagstone. In the far right of frame, barely visible, the warm ivory curve of Charrière's shoulder and cheek catching the faintest reflected amber. The rest is void. The frame is 90% black."
+      ]
+    },
+    {
+      "sentence": "His companion Clousiot dies a few days after their sentences end.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot, side angle: Charrière seated alone on a stone bench in pale daylight outside the solitary block, head bowed, hands hanging between his knees — the emptiness of the space beside him where Clousiot should be, the freedom they survived for now hollow"
+      ]
+    }
+  ],
+  "C18": [
+    {
+      "sentence": "He keeps trying.",
+      "shot_count": 1,
+      "shots": [
+        "Shot through the small barred wall opening from outside: the bars cross the frame as dark iron verticals, and through them the cell interior is visible — Charrière standing in the narrow space, his figure fragmented by the bars into vertical slices. The rectangle of daylight from this same opening falls on the far wall behind him. He grips the bars with both hands, his face pressed between two of them, the butterfly tattoo visible on his chest through the open white uniform."
+      ]
+    },
+    {
+      "sentence": "Nine attempts over the next several years.",
+      "shot_count": 2,
+      "shots": [
+        "High-angle looking down into the cell: Charrière crouches on the packed-earth floor, scratching a tally into the stone wall with a shard — eight or nine crude marks already scored in a row, his body coiled with frustrated energy, the barred daylight rectangle falling across his back and shoulders.",
+        "Tight 85mm on the wooden sleeping plank: the surface worn to a dark smooth shine where a body has pressed against it for years. Scratches and gouges in the wood visible in raking daylight from the barred opening. The plank is empty — the body that made these marks is elsewhere, but its impression remains."
+      ]
+    },
+    {
+      "sentence": "One breaks the arches of both his feet — flat-footed forever.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle floor-level shot: the iron shackle rod runs across the full width of the frame in sharp focus, ankle rings at regular intervals catching hard edge-light from the high opening. Beyond the rod, out of focus, Charrière's bare feet on packed earth — one foot visibly flatter, arches broken. The packed-earth floor reads dark warm brown with a bright patch where the daylight rectangle falls."
+      ]
+    },
+    {
+      "sentence": "Another costs eight more years of solitary after a fellow convict informs on a planned raft escape.",
+      "shot_count": 2,
+      "shots": [
+        "Side-angle two-shot in the prison corridor: a fellow convict leans close to a uniformed guard, mouth near the guard's ear, one hand gesturing furtively — the informer's face half-lit from a high barred window, the guard's posture stiff and attentive, both figures framed against the rough stone wall.",
+        "Wide shot from the far end of the solitary cell block: Charrière being marched by two guards down the narrow corridor between iron doors, his wrists shackled in front of him, the perspective lines of the corridor converging on his diminishing figure — the scale of the passage dwarfing him, hard daylight from a single high opening cutting a diagonal slash across the stone floor ahead."
+      ]
+    }
+  ],
+  "C19": [
+    {
+      "sentence": "Then comes the moment readers remember most.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot from the seawall: the timber dock stretches into frame from the left, the child's small white-dressed figure near the edge in the midground, the opaque green-brown water below catching golden afternoon reflections. Guards stand at the far end of the dock, distant and unaware. The water surface is calm but wrong — too opaque, too still. A dark shape moves beneath the surface near the pilings."
+      ]
+    },
+    {
+      "sentence": "A guard's young daughter — Lisette — falls into shark-infested water.",
+      "shot_count": 1,
+      "shots": [
+        "High-angle shot looking down from the dock edge: the child's white dress flares as she tips off the timber planking, arms outstretched, her small figure falling toward the opaque green-brown water below. The splash hasn't happened yet — she is mid-fall, suspended between the solid dock and the dark water. A guard's boot is visible at frame edge, too far away to reach."
+      ]
+    },
+    {
+      "sentence": "Charrière dives in.",
+      "shot_count": 1,
+      "shots": [
+        "Charrière mid-dive from the dock edge — his body stretched horizontal over the green-brown water, arms extended toward the splash where the child fell. Shot from below at water level: his figure is silhouetted against bright tropical sky, the dock's timber edge above him, the water rushing up to meet him. His white uniform billows with the motion."
+      ]
+    },
+    {
+      "sentence": "He saves her life.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot from behind Charrière standing dripping on the dock, the child held against his chest, his white uniform transparent with water clinging to his body. His back fills the left half of frame. Beyond him, the opaque water he just emerged from. The guards are approaching from the far end of the dock, out of focus. His butterfly tattoo visible through the wet fabric."
+      ]
+    },
+    {
+      "sentence": "He risks his own.",
+      "shot_count": 1,
+      "shots": [
+        "Tight insert on the opaque water surface: dark shapes moving just below, the green-brown murk disturbed by ripples from the dive. No figures visible — just water and what lurks in it. A mooring rope trails into the water from the dock above. The afternoon light makes the surface shimmer gold while the depths stay dark and impenetrable."
+      ]
+    },
+    {
+      "sentence": "The reader doesn't know what you know.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle close-up of Charrière's face on the dock, water streaming down his skin, jaw set, eyes fixed forward — the portrait of a hero. Golden afternoon light rakes across his features. The timber dock railing and tropical sky frame him from below. He looks exactly like the man five million readers believed in."
+      ]
+    },
+    {
+      "sentence": "The reader doesn't know about the hospital.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot of a dim colonial hospital corridor — whitewashed walls stained with humidity, a single bare bulb casting long shadows down the hallway, iron-frame beds visible through an open doorway. The space is still and institutional, a world away from the sunlit dock."
+      ]
+    },
+    {
+      "sentence": "About the clean uniform.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot inside the hospital room: a crisp white uniform folded neatly on the foot of an iron-frame bed, untouched, the fabric impossibly clean against the grey hospital linens. The room is sparse — a window lets in flat white light."
+      ]
+    },
+    {
+      "sentence": "About the chair at the bedside.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle shot of a single wooden chair pulled close beside a hospital bed, the seat worn smooth. The bed's iron frame rises into frame on the right. The chair faces the bed as though someone has been sitting vigil for hours. Empty — but recently occupied."
+      ]
+    },
+    {
+      "sentence": "About Steffen.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot from the hospital doorway looking in: a lone figure sits in the bedside chair, back to camera, shoulders hunched forward, silhouetted against the window light. The white uniform hangs on the bed frame beside him. The figure is still — the real man behind the story the audience just watched, unnamed until now."
+      ]
+    },
+    {
+      "sentence": "The reader believes.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle wide shot back on the dock: Charrière stands in the golden afternoon light holding the child against his chest, guards gathered around him, the opaque water behind them all. The composition is painterly, heroic, deliberately too perfect — the myth preserved in amber for everyone who never learned the truth."
+      ]
+    }
+  ],
+  "C20": [
+    {
+      "sentence": "And the rescue earns him his freedom from solitary — and gives the wave its name.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot of Charrière stepping from a dark stone cell doorway into harsh sunlight, the Atlantic ocean visible beyond the cliff edge — freedom and the wave connected in one transitional frame"
+      ]
+    },
+    {
+      "sentence": "Because he has been watching the ocean.",
+      "shot_count": 1,
+      "shots": [
+        "Over-shoulder from behind Charrière seated on black volcanic rock, gazing out at the endless Atlantic below, waves rolling rhythmically toward the cliff face"
+      ]
+    },
+    {
+      "sentence": "Every seventh wave is different.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — Locked tripod 85mm: the ocean surface fills the frame — six sequential waves rolling in, each one similar, the swells dark blue-grey with white caps. Then the seventh wave, visibly larger, its crest higher, its pull stronger, the foam pattern different. The camera does not move. The audience counts."
+      ]
+    },
+    {
+      "sentence": "Bigger.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle from water level looking up at the massive seventh wave cresting overhead, the sheer scale of the swell filling the entire frame, foam spray catching the light"
+      ]
+    },
+    {
+      "sentence": "Stronger outgoing pull.",
+      "shot_count": 1,
+      "shots": [
+        "High angle looking straight down at foam and water dragging violently back from the rocks, the outgoing pull visible in churning patterns scraping across black volcanic stone"
+      ]
+    },
+    {
+      "sentence": "He calls it *Lisette*.",
+      "shot_count": 1,
+      "shots": [
+        "Profile close-up of Charrière's weathered face at the cliff edge, eyes tracking the receding wave with quiet recognition, wind pressing his hair back, the Atlantic reflected as grey light across his features"
+      ]
+    },
+    {
+      "sentence": "And he forms a plan.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot of Charrière crouched on the cliff beside coconuts and burlap sacks, hands tying a weighted sack shut, his expression focused and calculating, the ocean churning in the background below"
+      ]
+    },
+    {
+      "sentence": "Devil's Island.",
+      "shot_count": 1,
+      "shots": [
+        "Wide aerial establishing shot of Devil's Island from the sea — a small dark volcanic rock surrounded by churning white ocean, utterly isolated against the grey Atlantic horizon"
+      ]
+    },
+    {
+      "sentence": "The most notorious rock in the Atlantic.",
+      "shot_count": 1,
+      "shots": [
+        "Low angle from water level looking up at the island's jagged black cliff face rising sheer from violent surf, oppressive and fortress-like, spray exploding against the basalt"
+      ]
+    },
+    {
+      "sentence": "Twelve prisoners at most.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot of the barren island plateau showing twelve figures in white prison uniforms scattered across volcanic ground, the tiny scale of human habitation against the desolate landscape"
+      ]
+    },
+    {
+      "sentence": "No walls necessary — the ocean is the wall.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot from the island edge looking outward — no fences, no barriers, just the endless violent Atlantic in every direction, a single prisoner figure standing near the cliff edge for scale, dwarfed by the water"
+      ]
+    },
+    {
+      "sentence": "Shark-infested water, crushing currents, jagged volcanic stone.",
+      "shot_count": 2,
+      "shots": [
+        "Dark churning water with shark fins cutting the surface amid violent current patterns pulling sideways past the island's base",
+        "Close-up of jagged black volcanic rock faces — sharp, hostile, wet with salt spray, edges like broken glass"
+      ]
+    },
+    {
+      "sentence": "A commandant tells new arrivals: \"If you don't get eaten by sharks or your bones picked clean by ants, you will soon beg to return.\"",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide shot of the commandant in colonial uniform standing before a small group of newly arrived prisoners in white on the barren plateau, his posture rigid and authoritative, the desolate island stretching behind him, prisoners' faces slack with dread"
+      ]
+    },
+    {
+      "sentence": "Escape-proof.",
+      "shot_count": 1,
+      "shots": [
+        "Ultra-wide from far out at sea looking back at Devil's Island — a tiny dark speck in an immense hostile ocean, no land visible in any direction, total isolation rendered as geography"
+      ]
+    },
+    {
+      "sentence": "Charrière throws weighted sacks of coconuts off the cliff.",
+      "shot_count": 2,
+      "shots": [
+        "DIRECTOR SHOT — Wide 24mm from behind Charrière at the cliff edge: his figure stands at the very lip of black volcanic basalt, wind pressing his white uniform against his body, the Atlantic stretching to the horizon as a dark blue-grey mass. Below, fifteen meters of jagged black cliff face dropping to white churning foam. The scale is devastating — man against geology. Burlap sacks of coconuts stacked to his left. A stunted wind-bent tree leans away from the ocean to his right.",
+        "DIRECTOR SHOT — Burlap sack tumbling off the black cliff edge — shot from above looking straight down. The tan-brown sack falls against the jagged black basalt face, shrinking as it drops toward the churning white foam fifteen meters below. The foam fills the bottom of the frame. The sack hits water and bobs — it floats. The current grabs it and pulls it sideways, away from the rocks."
+      ]
+    }
+  ],
+  "C21": [
+    {
+      "sentence": "Salt water hits like stone.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle underwater-to-surface shot: Charrière plunges into black ocean — white explosion of foam and bubbles erupts around his body, arms flailing upward, the cliff face visible above as a dark wall. The impact is violent — his cheeks distort, air bursts from his mouth, salt water floods the frame."
+      ]
+    },
+    {
+      "sentence": "The burlap sack bobs up and he grabs it — coconut husks rough against his fingers, the current already ripping him sideways.",
+      "shot_count": 1,
+      "shots": [
+        "Water-level medium shot: the burlap sack breaks the surface, dark coconut husks spilling out — Charrière lunges through churning water and grabs the bundle, pulling it to his chest. The current visibly drags them both sideways, white water rushing past."
+      ]
+    },
+    {
+      "sentence": "The rocks fall behind.",
+      "shot_count": 1,
+      "shots": [
+        "Over-shoulder from water looking back: the jagged black rocks of Devil's Island recede into darkness — white surf crashes against the base of the cliff where he just jumped. Charrière's wet shoulder and head fill the left foreground, the gap between him and the island widening with each swell."
+      ]
+    },
+    {
+      "sentence": "The sharks are below.",
+      "shot_count": 1,
+      "shots": [
+        "Underwater low-angle looking up: Charrière's silhouette and the dark mass of the coconut raft float on the silver-lit surface above — below, the water drops into black nothing. Dark shapes move in the deep periphery. The vulnerability is total — a thin barrier of burlap between a man and open ocean."
+      ]
+    },
+    {
+      "sentence": "The mainland is ahead, invisible in the dark.",
+      "shot_count": 1,
+      "shots": [
+        "POV from raft level looking forward: nothing but black water meeting black sky, no horizon line visible — faint moonlight catches the nearest wave crests in silver, then absolute darkness beyond. The emptiness ahead is the shot — no landmark, no reference, just void."
+      ]
+    },
+    {
+      "sentence": "His companion Sylvain jumps too.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot from water level looking up at the cliff: Sylvain's figure drops from the rock edge — arms out, legs together — a dark shape falling against marginally lighter sky. The splash impact erupts white against the black ocean surface. Charrière's raft bobs in the near foreground."
+      ]
+    },
+    {
+      "sentence": "They drift for hours.",
+      "shot_count": 1,
+      "shots": [
+        "[DIRECTOR] Wide 35mm at water level: two dark shapes on burlap coconut rafts — tiny warm figures on dark water, separated by three meters of black ocean. Moonlight catches the silver-white reflection path between them. Devil's Island recedes as a black jagged silhouette against a marginally lighter sky behind them. The swells lift and drop the rafts — one figure crests a swell while the other disappears into a trough. The scale is immense and the figures are nothing."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "The coconuts hold.",
+      "shot_count": 1,
+      "shots": [
+        "[DIRECTOR] Tight 85mm on Charrière's hands gripping wet burlap sacking — fingers white against dark tan-brown fabric, salt water streaming over his knuckles, coconut husk fibers rough and dark between his fingers. The ocean surface rushes past at hand level, black water with faint silver moonlight ripples. His grip is desperate — tendons visible, skin puckered from hours of salt water."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "The current drags them past the reef, through the open water, toward the coast of French Guiana.",
+      "shot_count": 3,
+      "shots": [
+        "High-angle wide tracking shot: two rafts sweep past the dark line of reef — white water breaks over coral to the left while the open Atlantic stretches right. The current visibly pulls the tiny figures through the gap and into calmer water beyond. The coastline appears as a faint grey-brown smudge on the horizon ahead.",
+        "[DIRECTOR] Medium shot from Charrière's raft looking toward Sylvain: Sylvain's figure stands upright on what looks like shallow water — three hundred yards from shore, the brown murky shallows replacing the black Atlantic. His legs are already sinking. The water is at his knees. His arms reach sideways for balance. Behind him, the faintest grey-brown line of the mainland shore. He is looking down at his own disappearing legs. The quicksand pulls evenly — no splash, no violence, just steady downward.",
+        "[DIRECTOR] Wide shot from water level: the surface of brown murky water where Sylvain stood — now flat, undisturbed, small waves washing over the spot as if nothing happened. In the left third of frame, Charrière on his raft, gripping wet coconut husks, salt burning his eyes, staring at the empty water. In the background, the dark line of mainland shore. The gap between him and where Sylvain was is the center of the frame — empty water, the real subject of the shot."
+      ],
+      "protected": true
+    }
+  ],
+  "C22": [
+    {
+      "sentence": "Three hundred yards from shore.",
+      "shot_count": 1,
+      "shots": [
+        "Ultra-wide 40mm anamorphic: the entire mudflat from water's edge to mangrove tree line, grey-silver reflective surface stretching flat under overcast sky. Two dark shapes on the water — coconut rafts. The shore looks solid, inviting, close. No human figures yet. The stillness is total. Coffee-brown mud reads as firm ground through the water film."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Sylvain steps off his raft into what looks like shallow water.",
+      "shot_count": 1,
+      "shots": [
+        "Long telephoto 135mm from Charrière's raft position: Sylvain mid-frame, standing on his raft in colony-issue rough cotton shirt, one foot already reaching toward what looks like shallow water. The shore fills the background, compressed by the telephoto — it looks twenty feet away, not three hundred yards. Mangrove roots break the surface around him like dark fingers. His body reads confident, weight shifting forward. The water around his ankles is opaque brown."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Quicksand.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle 85mm close-up at water level: Sylvain's legs from the knees down, colony-issue trousers darkening with water, his feet punching through what looked like solid ground — brown mud surging up around his shins, the surface buckling and liquefying. The raft drifts a foot away behind him, already out of reach."
+      ]
+    },
+    {
+      "sentence": "The waves wash over him as he sinks.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 50mm side angle: Sylvain waist-deep in the mud, arms reaching outward, a grey wave rolling across the flat and washing over his torso. His colony-issue shirt balloons with trapped water. The mangrove tree line sits indifferent in the background. Each wave pushes him lower. His mouth is at water level."
+      ]
+    },
+    {
+      "sentence": "Charrière watches from his raft, gripping wet coconut husks, salt burning his eyes.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 50mm locked tripod: Charrière on his coconut raft in the foreground right third, gripping wet dark-brown coconut husks, colony-issue shirt soaked, salt residue on his face. In the middle distance, the mud surface is disturbed — brown water washing over a shape that was a man moments ago. Waves smooth the surface. The mangrove tree line sits impassive behind. The gap between Charrière and the disturbance is the entire middle of the frame — unbridgeable empty mudflat."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Nothing to be done.",
+      "shot_count": 1,
+      "shots": [
+        "Tight 100mm close-up: Charrière's face filling the frame, jaw clenched, salt-crusted skin, eyes fixed on the middle distance where Sylvain is going under. His knuckles white on the dark coconut husks at the bottom edge of frame. The overcast sky reflects flat grey light on the wet skin of his forehead. No movement — just a man watching something he cannot stop."
+      ]
+    },
+    {
+      "sentence": "Sylvain disappears beneath brown water and doesn't come back up.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 40mm high-angle looking down at the mudflat surface: the spot where Sylvain stood is now smooth opaque brown water, a few bubbles breaking the surface. A small eddy marks where a body was. Waves roll across and erase even that. The mud is flat and featureless again — as if no one was ever there."
+      ]
+    },
+    {
+      "sentence": "Charrière waits.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-long 70mm profile: Charrière in silhouette on his raft, frame left, facing the empty mudflat that fills the right two-thirds. His soaked colony-issue shirt clings to his shoulders. He is motionless. The water is calm. The overcast sky presses down. Time is passing and nothing is changing."
+      ]
+    },
+    {
+      "sentence": "The waves push his raft to solid ground.",
+      "shot_count": 1,
+      "shots": [
+        "Low 35mm tracking angle at ground level: the front edge of the coconut raft scraping onto dark firm sand at the mangrove waterline, a wave pushing it the last few feet. Charrière's bare feet visible on the raft. Mangrove roots rise from solid earth just beyond — actual ground, not mud. The texture change from liquid brown to dark solid shore reads clearly."
+      ]
+    },
+    {
+      "sentence": "He stands on the mainland.",
+      "shot_count": 1,
+      "shots": [
+        "Medium 50mm from slightly below: Charrière stepping off the raft onto firm ground, one foot on dark solid earth, colony-issue clothing dripping. Mangrove trunks frame him. His posture is upright but his expression is vacant — no celebration, no relief yet. The raft sits behind him at the waterline, already being nudged back by a small wave."
+      ]
+    },
+    {
+      "sentence": "He is free.",
+      "shot_count": 1,
+      "shots": [
+        "Extreme wide 35mm: Charrière standing alone on solid ground at the mangrove edge, soaked colony-issue clothing clinging to his compact frame, looking back at the flat silver-grey mudflat behind him. The raft is a dark smudge at the waterline. No trace of Sylvain. The surface is smooth again. He is free. He is alone. The sky and the mud are the same grey."
+      ],
+      "protected": true
+    }
+  ],
+  "C23": [
+    {
+      "sentence": "That is the story five million people read.",
+      "shot_count": 1,
+      "shots": [
+        "Low angle 24mm looking up at the black volcanic cliff edge against flat grey overcast sky. Charrière in colony-issue rough cotton shirt stands at the edge, compact square-shouldered frame silhouetted, looking down at churning white foam fifteen meters below. Burlap sacks of coconuts at his feet. Wind-bent trees behind him. The composition is deliberately heroic — this is the myth as the book sells it. Black basalt wet with spray catching dull specular highlights."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "The story Steve McQueen performed — he insisted on doing the cliff jump himself.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle 35mm wide from the cliff's lateral edge, Charrière mid-stride toward the precipice, arms slightly out for balance, colony-issue shirt billowing in wind. Camera low enough to catch the ocean horizon behind him. The framing is cinematic — widescreen composition with the figure moving through the frame left-to-right, the cliff drop visible in the foreground. The posture is performative, deliberate, a man acting out a movie moment."
+      ]
+    },
+    {
+      "sentence": "Called it \"one of the most exhilarating experiences of my life.\"",
+      "shot_count": 1,
+      "shots": [
+        "Medium close-up 50mm from slightly below eye level, Charrière at the cliff edge in profile, wind pulling at his hair and collar, ocean spray catching light behind him. His expression is fixed forward, jaw set — the face of someone performing exhilaration for an audience. Wet basalt glistens at frame bottom. The shallow depth of field isolates his face against the blurred grey-white churn below."
+      ]
+    },
+    {
+      "sentence": "A cliff jump that never happened, for a rescue that belonged to a dead man, off an island the author was never on.",
+      "shot_count": 3,
+      "shots": [
+        "Flat 85mm telephoto from directly ahead, tripod-locked: the same cliff edge now rendered clinical. Charrière mid-frame but the telephoto compression flattens the cliff drop — it looks like a ten-foot ledge, not a mythic precipice. The ocean behind reads as flat grey texture. The burlap sacks look like props. The colony-issue shirt looks clean. Everything the low angle made heroic, the flat angle makes staged. No spray in frame at this distance.",
+        "Object insert 100mm macro: a burlap sack of coconuts resting on wet black volcanic basalt at the cliff edge, rough tan-brown fabric against gleaming charcoal-black rock. White foam visible in the drop beyond the edge, out of focus. The sack is knotted with rough hemp rope. The coconuts inside bulge against the weave. No figure in frame. The prop without the protagonist — the escape device sitting inert on rock.",
+        "High-angle 24mm looking straight down from above the cliff edge — the black basalt shelf, empty. No figure, no sacks, no props. Just wet volcanic rock and the white churn of the ocean below. The wide angle stretches the emptiness. The cliff that carried the entire myth is just geology — a shelf of rock with no story attached to it."
+      ],
+      "protected": true
+    }
+  ],
+  "C24": [
+    {
+      "sentence": "Papillon was published in 1969.",
+      "shot_count": 1,
+      "shots": [
+        "Slow dolly 50mm from the glass-paned front door looking in: warm afternoon golden light flooding the pale yellow plaster walls, dust motes suspended in the light shaft. In the mid-ground, the glass-topped display counter with a pyramid of Papillon paperbacks — cream-white covers catching the warm light, dozens of identical spines. The wooden cash register open beside them. A customer in a linen jacket holds a copy, reading. The brass-railed ladder on its track catches a warm golden highlight. The entire frame reads warm, intimate, inviting — a beautiful lie. (establish_wide)"
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Seven hundred thousand copies in its first ten weeks.",
+      "shot_count": 1,
+      "shots": [
+        "Object insert 85mm: tight on the pyramid stack of Papillon paperbacks on the glass counter, warm golden light raking across the cream-white covers. The title and author name visible on the top copy. Reflected in the glass counter surface below — a doubled image of the stack. Behind, out of focus, the warm golden blur of bookshelves and afternoon light. The repetition of identical covers fills the frame — mass production of a single man's claim. (object_insert)"
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "One-point-five million in France alone.",
+      "shot_count": 1,
+      "shots": [
+        "Character medium 65mm: Charrière in an open-collared linen shirt and dark trousers — modest restaurateur prosperity — standing at the display counter, one hand resting on the stack of books. His posture is relaxed, expansive, a raconteur at ease. The warm amber-gold midtones of the bookshop light his face from the side. Behind him, the shelves packed with other authors' books — books written by the people who lived their own stories. His hand on the stack is proprietary. Casual. The butterfly tattoo is not visible — the shirt is buttoned enough to cover it. (character_medium)"
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Five million worldwide.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle 35mm looking up past the glass counter toward Charrière from behind the book stack — his figure looming above the massed paperbacks, one hand still resting on the pile. The warm golden bookshop light catches the edges of the stacked spines in the foreground, Charrière's relaxed silhouette dominant in the upper frame. The scale shift from tight object to wide human figure lands the number — five million copies, one man's claim."
+      ]
+    },
+    {
+      "sentence": "Sixteen languages.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle 50mm along the display counter: multiple editions of Papillon fanned across the glass surface — different cover designs, different typefaces, different scripts visible on the spines and front covers. Charrière's hand enters frame from the right, fingertips brushing across the spread of foreign editions. The warm bookshop light rakes across the varied covers. The visual variety of the editions — no two alike — sells the global reach."
+      ]
+    },
+    {
+      "sentence": "A French minister blamed the moral decline of the nation on two things: miniskirts and Papillon.",
+      "shot_count": 1,
+      "shots": [
+        "High-angle 40mm looking down at the open display counter from above: a French newspaper laid flat on the glass beside the Papillon stack, the headline and minister's photograph visible. The customer in the linen jacket reaches past the newspaper to pick up a copy of the book — indifferent to the condemnation, buying it anyway. The warm golden light catches both the newsprint and the cream-white book cover. The gesture of purchase beside the denunciation is the punchline."
+      ]
+    }
+  ],
+  "C25": [
+    {
+      "sentence": "In 1970, France pardoned Charrière for the murder conviction.",
+      "shot_count": 2,
+      "shots": [
+        "Wide symmetric 40mm from directly ahead — identical framing to the Act II trial: the full courtroom, blood-red rugs stretching to the raised oak judicial bench, crimson draperies flanking the arched windows, wooden crucifix on the wall above. Three judges in crimson robes seated at the bench. Charrière stands BEFORE the bench, not in the dock — open-collared linen shirt beneath a dark jacket, posture relaxed and expansive, arms slightly spread. The gallery above is full. The pardon document lies on the bench. The dock railing is empty. Warm incandescent light sinks into the dark wood and deep red fabric.",
+        "Object insert 100mm: the pardon document on the dark oak bench surface — pale cream-white paper against deep umber-brown wood, formal French legal script visible, an official seal or stamp in dark ink. A judge's hand in crimson sleeve resting beside it. The overhead judicial light catches the paper's surface. The wood grain of the bench visible around the document. The cream paper against crimson fabric and dark wood."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "He returned to Paris.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide 40mm street-level: Charrière walking along a Parisian boulevard, older but upright, dark jacket over open-collared linen shirt, the city architecture stretching behind him — Haussmann facades, iron balconies, dappled light through plane trees. He moves with the easy stride of a free man. Pedestrians on the pavement around him. The scale of Paris receives him back."
+      ]
+    },
+    {
+      "sentence": "He was a hero.",
+      "shot_count": 1,
+      "shots": [
+        "Character medium 75mm from low angle: Charrière standing before the bench, shot from the ground floor pew level looking slightly up. His face is older — sixty-three — but his posture is relaxed, chin slightly lifted, a man receiving vindication. Behind and above him, the wooden crucifix on the dark paneled wall. The crimson robes of the judges visible at the bench edge behind him. Blood-red draperies frame the composition. He fills the centre of the frame. The courtroom's vertical grandeur rises behind him."
+      ],
+      "protected": true
+    }
+  ],
+  "C26": [
+    {
+      "sentence": "And then the French government opened the penal colony records.",
+      "shot_count": 1,
+      "shots": [
+        "Object insert 100mm: the closed logbook on the wooden desk near the entrance. Warm medium-brown wood desk surface, the logbook's worn cover slightly buckled with humidity, edges darkened from use. The enamel water pitcher beside it, glossy cream-white. A pen resting across the logbook. Shutter-slat shadows falling across the desk surface in sharp horizontal lines. No hands, no figure — just the recording instrument, closed and silent. The antiseptic green-white light makes the scene read clinical, archival."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Henri Charrière was never imprisoned on Devil's Island.",
+      "shot_count": 1,
+      "shots": [
+        "Telephoto 85mm from the same entrance position: the rows of iron bed frames compressed into a dense stack, dark charcoal-black metal against chalky off-white walls. The forced compression makes the beds look like they're stacked on top of each other — a visual catalogue of every man who lay in them. The chairs beside them are slightly out of focus foreground elements, wooden honey-brown shapes implying the listener's position. The empty enamel trays on the metal cart catch small hard specular highlights in the background. The depth compression makes the ward feel sealed, archived, permanent."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "His first escape was not November 28th, 1933.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle medium shot from inside a penal colony cell corridor looking up through iron bars: CHARRIERE in faded off-white convict uniform standing motionless in the corridor, one hand resting on the bar. Harsh overhead equatorial daylight cutting vertical bar shadows across his face and chest. Stone walls stained with tropical damp. The angle makes the bars dominate the frame — he is contained, not escaping. The date the book claims is a lie; the image shows a man who was still locked in."
+      ]
+    },
+    {
+      "sentence": "It was September 5th, 1934 — ten months later than the book claims.",
+      "shot_count": 1,
+      "shots": [
+        "High-angle wide shot looking down into a penal colony exercise yard: CHARRIERE among a dozen convict figures in identical off-white uniforms crossing the packed-earth yard in different directions. Guard tower shadow falling diagonally across the yard. Ten months of extra confinement visualized as routine — men walking the same dirt, day after day. The high angle flattens them into record entries, administrative data points still being processed."
+      ]
+    },
+    {
+      "sentence": "His final escape was not from a cliff into the Atlantic.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 28mm locked shot of an empty volcanic cliff edge dropping into churning Atlantic surf. Black rock, white spray, deep blue-green water. No figure on the cliff. No figure in the water. The composition leaves the cliff-top center frame where a leaping body should be — the absence is the indictment. Hard equatorial sun, sharp shadows on the rock face. The mythic jump that never happened, shown as a vacant stage."
+      ]
+    },
+    {
+      "sentence": "It was from the Cascades forest camp.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 35mm establishing shot of a jungle forest camp at dusk: crude wooden barracks with corrugated tin roofs half-swallowed by dense tropical foliage. A dirt perimeter track, a sagging wire fence barely visible in the undergrowth. CHARRIERE in faded convict uniform crouching at the tree line at the edge of frame, body angled toward the dark jungle beyond the fence. The banality of the real escape point — no cliff, no drama, just a man slipping into trees."
+      ]
+    },
+    {
+      "sentence": "The mainland.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "Night of March 18th–19th, 1944.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "Five companions.",
+      "shot_count": 1,
+      "shots": [
+        "Medium-wide 40mm night shot from behind: six figures including CHARRIERE moving single-file through dense jungle, barely visible in broken moonlight. Five companions plus Charrière — all in dark rough clothing, crouching low, one figure glancing back over his shoulder. The group is spread across the frame in a staggered line, bodies half-merged with the dark foliage. No heroic solo escape — a group of men creeping through brush together."
+      ]
+    },
+    {
+      "sentence": "No cliffs.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "No coconut raft.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot of an empty muddy shoreline at low tide: mangrove roots exposed, brown water, no craft of any kind. Scattered coconut husks half-buried in tidal mud — raw material that was never assembled. The shore is undisturbed. Flat tropical light, overcast. The mythic raft was never built because the escape never went to sea."
+      ]
+    },
+    {
+      "sentence": "No seventh wave named *Lisette*.",
+      "shot_count": 1,
+      "shots": [
+        "Wide low-angle shot from water level looking out at open ocean: uniform grey-green swells rolling in sequence, each identical to the last, none larger, none named. The horizon line bisects the frame. No dramatic rogue wave, no poetic crescendo — just the mechanical repetition of ordinary surf. Overcast sky pressing down. The ocean doesn't know the story."
+      ]
+    },
+    {
+      "sentence": "No Sylvain drowning in quicksand three hundred yards from shore.",
+      "shot_count": 1,
+      "shots": [
+        "Wide high-angle shot looking down at an undisturbed coastal mudflat: wet grey-brown surface perfectly smooth and unmarked, reflecting pale sky. Mangrove edges framing the flat. No figure, no struggle, no sinking body — the mud has no memory because the event never occurred. Three hundred yards of nothing. The cruelty of the invention — a man's drowning death written for dramatic effect, the real mudflat silent and indifferent."
+      ]
+    },
+    {
+      "sentence": "He was not assigned to hard labor.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 35mm shot of a penal colony quarry or road-building detail: a line of convicts in soiled off-white uniforms breaking rock with hammers under guard supervision in brutal equatorial sun. The camera searches the line — CHARRIERE is not among them. Every face is someone else. The labor gang works without him because he was never there. Dust hanging in the air, sweat on every visible figure, guards with rifles on the ridge above."
+      ]
+    },
+    {
+      "sentence": "He was assigned to the hospital.",
+      "shot_count": 1,
+      "shots": [
+        "Wide 35mm locked from the ward entrance: two rows of stripped iron-frame hospital beds receding into forced perspective down the long rectangular ward. Whitewashed walls with amber moisture stains. Horizontal shutter-slat shadows falling across every bed like projected prison bars. Wooden straight-back chairs pulled close to empty mattresses — the listening positions. The rolling metal cart at the far end, enamel trays empty. Ceiling fans turning slowly, blades catching slat light. No figures. The ward is a crime scene. Antiseptic green-white light pushed toward yellow in the shadows. Overexposed daylight blowing through the shutters."
+      ],
+      "protected": true
+    }
+  ],
+  "C27": [
+    {
+      "sentence": "The French justice ministry published its conclusion: the book \"included episodes that were imagined or involved others\" and \"should be divided by at least ten to get near the truth.\"",
+      "shot_count": 3,
+      "shots": [
+        "Wide symmetric 40mm — third iteration: the same courtroom from the same angle. Blood-red rugs, crimson draperies, wooden crucifix above the bench. But the bench holds two officials in dark suits instead of three judges in crimson. Manila file folders stacked where the pardon document lay. The gallery is sparse — visible gaps between the press. The spectator pews are mostly empty, dark wood visible between scattered observers. A microphone stand on the bench catches overhead light. The room is grand and the event is small. The architecture overwhelms the occupants.",
+        "Object insert 85mm: a stack of manila file folders and a bound government report on the dark oak bench surface. The report is open to a page dense with French text — the justice ministry's conclusion. A pair of reading glasses rests on the open page. The manila folders are thick, edges worn, some with handwritten labels. The overhead judicial light catches the cream-white pages against dark umber wood. Crimson robe fabric visible at the edge of frame — draped over a chair, not worn. The bureaucratic tools of demolition.",
+        "Wide 50mm from the gallery level looking down: the courtroom from above, the blood-red rug a dominant field of crimson with the dark oak bench cutting across the top third. The two officials at the bench are small figures in dark suits against the massive red field. The empty dock railing mid-frame. The scattered pew occupants below — five figures spread across rows meant for fifty. The overhead angle emphasizes the emptiness. The room was designed for spectacle; this is administration."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "A journalist named Gérard de Villiers found something worse: \"Far from being one of the outstanding tough guys in the penal colony, he was a comparatively well-behaved convict, contentedly employed for a long time on latrine duty.\"",
+      "shot_count": 1,
+      "shots": [
+        "Wide 40mm — CHARRIERE in the penal colony yard, not fighting or escaping but sweeping near crude latrine stalls, khaki convict uniform clean, posture upright and unbothered, other convicts hauling stones in the background while he works his mundane assignment — the mythic tough guy revealed as a compliant trusty on sanitation detail."
+      ]
+    }
+  ],
+  "C28": [
+    {
+      "sentence": "And the shark rescue.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "The act of heroism that earned freedom from solitary.",
+      "shot_count": 1,
+      "shots": [
+        "Medium wide from dock level — Steffen's massive broad-shouldered frame in colony-issue rough cotton shirt standing at the dock edge, weight forward, looking down into the churning water below, two guards in khaki visible behind him watching"
+      ]
+    },
+    {
+      "sentence": "That named the wave.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "That five million readers believed belonged to Charrière.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "That was Alfred Steffen.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle medium looking up at Steffen standing on the dock edge — his broad-shouldered frame filling the frame against the afternoon sky, colony-issue cotton shirt catching the light, face set and determined, the reveal of the real man"
+      ]
+    },
+    {
+      "sentence": "Steffen dove into those waters.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR ACTION WIDE 35mm from the dock: Steffen mid-launch off the timber dock — his massive broad-shouldered frame in colony-issue rough cotton shirt fully extended in a forward dive, arms reaching, body airborne over the murky olive-green-brown water. Below and ahead, dark shapes move beneath the surface. Behind him on the dock, two guards in khaki uniforms frozen mid-turn, a third crouching at the edge. Afternoon sun catches his wet cotton shirt. Wooden dock pilings frame the composition. His body explosive, committed, past the point of return. The water he is diving into is opaque."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Steffen grabbed the child.",
+      "shot_count": 1,
+      "shots": [
+        "Water-level medium — Steffen's massive upper body breaking the surface of the murky water, one arm extended and pulling a small figure toward his chest, splashing white water around both of them, the dark olive-green water churning, dock pilings visible behind"
+      ]
+    },
+    {
+      "sentence": "Steffen's legs were destroyed by the sharks.",
+      "shot_count": 1,
+      "shots": [
+        "Underwater wide looking up — Steffen's silhouette thrashing at the surface from below, dark elongated shapes converging beneath his submerged lower body, the murky olive-green water diffusing the afternoon light into sickly yellow-green, violence implied by the churning water and the closing shadows"
+      ]
+    },
+    {
+      "sentence": "He lost both of them.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR CHARACTER MEDIUM 75mm: Steffen in a hospital bed — thin white bedsheet, bare broad torso wrapped in stained bandages below the waist. The sheet lies flat where his legs should be. His massive upper body diminished, sinking into the thin cotton mattress. Iron bed frame visible at edges. A wooden straight-back chair pulled close — empty. Shutter-slat shadows fall across his torso in horizontal lines. Face turned slightly away. Antiseptic green-white hospital light. The bandages below the waist are the visual centre — dark stains on white fabric where his legs were."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "He died from his injuries.",
+      "shot_count": 1,
+      "shots": [
+        "High-angle looking down at the hospital bed — Steffen's diminished form beneath the thin white sheet, the flat absence below the waist, the iron bed frame forming a rectangle around him, the empty straight-back chair beside the bed, antiseptic light pooling on the floor, his face turned away and still"
+      ]
+    },
+    {
+      "sentence": "In the bestseller, in the film, in five million copies and sixteen languages — it's Charrière's rescue.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR OBJECT INSERT tight 100mm: a copy of Papillon lying on the weathered grey-brown timber dock planks — cream-white cover against dark wood grain, afternoon light warming the paper. Dock gaps visible around the book. Murky water visible through the gaps between planks. The book sits where Steffen stood before he jumped. His name is not on the cover. The author's name is."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Charrière's heroism.",
+      "shot_count": 1,
+      "shots": [
+        "Low tight angle on the book cover from dock-plank level — Charrière's name sharp in focus, the cream-white paper warm in golden light, the dark gaps between dock planks framing the edges, the murky water glinting far below through the wood"
+      ]
+    },
+    {
+      "sentence": "Charrière's wave.",
+      "shot_count": 1,
+      "shots": [
+        "Wide from dock level across the water — the calm murky surface in warm golden afternoon light, smooth and undisturbed where Steffen dove, the stone seawall in honey-tan light at the edge, no trace of the act, the beauty of the scene indifferent"
+      ]
+    },
+    {
+      "sentence": "Steffen's name appears nowhere.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR EXTREME WIDE 40mm: the timber dock from high angle — the full structure visible, pilings casting long afternoon shadows across the murky water. The dock is empty now. Mooring ropes hang still. Stone seawall in warm honey-tan light. Dark shapes beneath the surface continue to move. The water where Steffen dove is smooth again — no trace of the act. Afternoon light warm and golden on the weathered wood. The beauty of the scene is an insult to what happened in it."
+      ],
+      "protected": true
+    }
+  ],
+  "C29": [
+    {
+      "sentence": "When confronted, Charrière shrugged.",
+      "shot_count": 1,
+      "shots": [
+        "Charrière in character_medium, 85mm, warm candlelight from below-left casting upward amber glow on his lined face. Open-collared linen shirt, dark trousers. He is mid-shrug — shoulders raised, palms open, the faintest smile pulling at his mouth. The wine glass is at his right elbow, the crushed cigarettes in the ashtray at left. His eyes are bright and unbothered. The background is pure warm bokeh — amber circles on black."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "The gravelly charm of a man who'd spent decades telling stories in Caracas restaurants.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle wide two-shot, 35mm, Charrière at a candlelit restaurant table leaning toward an unseen listener, hands gesturing mid-story. Open-collared linen shirt, dark trousers. Wine bottles and glasses crowd the table. The warm amber restaurant interior stretches behind him — other diners visible in soft focus. He owns the room. The shot captures the performer in his natural habitat, decades of practice visible in the easy posture."
+      ]
+    },
+    {
+      "sentence": "\"I didn't have a typewriter with me.\"",
+      "shot_count": 1,
+      "shots": [
+        "Character medium, tighter than the first — Charrière's mouth and chin only, 135mm macro-close. The gravelly smile as he delivers the line about not having a typewriter. Candlelight catches the stubble on his jaw. The smile is genuine — he finds this funny."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "He conceded the book was \"seventy-five percent true.\"",
+      "shot_count": 1,
+      "shots": [
+        "Over-shoulder reverse medium, 50mm, shooting past the edge of an unseen interviewer's shoulder toward Charrière. Open-collared linen shirt, dark trousers. He tilts his head slightly, conceding the point with a half-nod, fingers loosely wrapped around the stem of his wine glass. Candlelight from the left. His expression is magnanimous — a king granting a small correction."
+      ]
+    },
+    {
+      "sentence": "The investigators said ten.",
+      "shot_count": 1,
+      "shots": [
+        "Object insert: the folded newspaper on the white tablecloth beside the wine glass, headline partially visible — enough to suggest the investigative reporting, the accusations. Charrière's hand rests casually on the table next to it, not touching it, not hiding it. The candle wax has dripped onto the cloth near the paper's edge. Shot at 50mm, directly overhead looking down at the table surface."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "But this is not a story about a liar getting caught.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle looking up, 28mm, Charrière seated at the table, shot from below table-edge height. Open-collared linen shirt, dark trousers. He leans back in his chair, arms relaxed on the armrests, candlelight carving deep shadows upward across his face. He looks larger than the accusation — undiminished. The ceiling of the restaurant recedes above him."
+      ]
+    },
+    {
+      "sentence": "If it were, it would have ended already.",
+      "shot_count": 1,
+      "shots": [
+        "High-angle wide, 24mm, looking down at the full restaurant table from above — Charrière alone at it, open-collared linen shirt, dark trousers, the newspaper, wine, ashtray all spread before him like a still life of a man untouched by consequence. The warm amber light pools on the white tablecloth. He is small in the frame but perfectly centered — the story radiating outward from him."
+      ]
+    }
+  ],
+  "C30": [
+    {
+      "sentence": "There is a man named Charles Brunier.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — Establish wide: the common room from the doorway, 35mm lens, fluorescent overhead light casting flat even illumination. Three armchairs in a loose semicircle around the laminate coffee table. The television glows silently on its bracket. Two elderly residents sit in flanking chairs — one asleep, chin on chest, one watching the TV. The central armchair is occupied by a figure in a worn cardigan, slightly hunched forward, hands on armrests, mouth open mid-sentence — telling a story to no one who is really listening. The medication cart gleams institutional grey against the far wall. The cork notice board is visible by the door. The entire frame reads as fluorescent-lit institutional waiting."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "In 2005, Brunier is one hundred and four years old.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — Character medium: the central armchair figure from the front, 50mm, low angle from seated height looking slightly up. Worn cardigan over a collared shirt, thin hands gripping the armrest upholstery. Behind him, the flat beige wall and the edge of the curtained window — weak afternoon daylight creating the only warm patch in the frame. The fluorescent tube reflects as a long diffuse stripe on the linoleum floor in the foreground."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "A retirement home in Domont, twenty kilometers outside Paris.",
+      "shot_count": 1,
+      "shots": [
+        "Exterior wide of the retirement home building from across the car park — low-rise institutional architecture, beige render, small balconies with metal railings. A sign reading the facility name near the entrance. Bare winter trees line the perimeter fence. A few parked cars. Overcast suburban sky. The building looks like every other public facility in the Île-de-France — anonymous, forgettable, the kind of place history does not visit."
+      ]
+    },
+    {
+      "sentence": "He has a butterfly tattoo — on his left arm.",
+      "shot_count": 1,
+      "shots": [
+        "Close-up, 85mm, of Brunier's left forearm resting on the armchair — the butterfly tattoo faded and spread with age, blue-green ink blurred into papery mottled skin. The cardigan sleeve is pushed up. The tattoo is unmistakable despite decades of fading. Fluorescent light flattens the color."
+      ]
+    },
+    {
+      "sentence": "He was at the penal colony at the same time as Charrière.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot of a tropical penal colony yard — young Brunier in convict whites standing among a group of inmates in the harsh equatorial sun. Stone walls, barred windows, guard tower visible above the roofline. Brunier is distinct in the group — upright posture, arms at his sides, looking directly forward while other figures slouch or turn away."
+      ]
+    },
+    {
+      "sentence": "Called himself \"Johnny King\" on Devil's Island.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot of young Brunier on a rocky coastal outcrop — Devil's Island. Wind-whipped convict clothing, the Atlantic churning behind him. He stands with arms crossed, chin raised, the posture of a man who has renamed himself. Other convicts crouch or sit on rocks in the middle distance. The island is barren, sun-blasted, claustrophobic despite the open ocean."
+      ]
+    },
+    {
+      "sentence": "Escaped three times.",
+      "shot_count": 1,
+      "shots": [
+        "Action wide, low angle — young Brunier and two other convicts running through dense jungle undergrowth at night, bodies crashing through vines and fronds. One figure is ahead, one stumbles behind. Moonlight cuts through the canopy in shafts. The urgency is physical — arms pumping, mouths open. The jungle is a wall of dark green closing in from all sides."
+      ]
+    },
+    {
+      "sentence": "Once reached Venezuela by boat and lived there for months before recapture.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot from water level — young Brunier and one other figure in a crude open boat on choppy blue-green Caribbean water, a distant Venezuelan coastline on the horizon. Brunier rows or holds the tiller, squinting into the sun. The boat is low in the water, barely seaworthy. Blazing tropical sky. The scale of open ocean against the tiny vessel communicates the audacity."
+      ]
+    },
+    {
+      "sentence": "On his last escape, at the outbreak of World War Two, he reached the coast of Mexico and enrolled as a fighter pilot.",
+      "shot_count": 1,
+      "shots": [
+        "Medium wide — young Brunier wading ashore on a Mexican beach, soaked convict clothing clinging to his frame, surf breaking around his knees. He looks back over his shoulder at the sea he just crossed. Sandy scrubland and palm trees behind him. The light is golden late afternoon."
+      ]
+    },
+    {
+      "sentence": "Fought with the Free French in Africa.",
+      "shot_count": 1,
+      "shots": [
+        "Action wide — Brunier in military uniform moving with a squad of Free French soldiers across North African terrain, dust kicked up by boots, rifles at the ready. Desert light hammers down. Brunier is in the middle of the group, same height as the others, one of them now. Low scrub and rocky ground stretch to the horizon."
+      ]
+    },
+    {
+      "sentence": "Personally decorated by Charles de Gaulle.",
+      "shot_count": 1,
+      "shots": [
+        "Medium two-shot — de Gaulle in full military dress pinning a medal to Brunier's chest. Brunier stands at rigid attention, chin up. De Gaulle towers over him. Other officers stand in formation in the background. The light is formal, indoor — a ceremonial hall. Brunier's uniform is pressed, his posture immaculate. A former convict being honored by the leader of Free France."
+      ]
+    },
+    {
+      "sentence": "Finished the war as chief warrant officer.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot — Brunier in chief warrant officer's dress uniform, seated at a military desk, paperwork before him, pen in hand. Ribbons and the Croix de Guerre visible on his chest. Behind him, a map pinned to the wall and a unit photograph. He looks up from the desk toward camera — the face of a man who clawed his way from Devil's Island to this rank."
+      ]
+    },
+    {
+      "sentence": "Despite all of it — the Croix de Guerre, the combat service, the decoration from de Gaulle himself — France sent him back to the penal colony.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot — Brunier in civilian clothes being escorted by two uniformed gendarmes across a dockside toward a prison transport ship. His wrists are in front of him, not quite cuffed but held. He walks upright, military posture intact even now. The ship looms behind them, dark hull. Other prisoners file up the gangway ahead. The sky is overcast, grey French port city. The man who was decorated by de Gaulle walks back toward the place de Gaulle's government is sending him."
+      ]
+    },
+    {
+      "sentence": "Released in 1948.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot — Brunier walking out through the penal colony gate alone, a small bundle under one arm. The gate is heavy wood and iron, partially open. Behind him the colony walls stretch away. Ahead of him, a dirt road into tropical vegetation. He is mid-stride, one foot past the threshold. No one is there to meet him. Harsh midday sun. The frame is split — prison behind, empty freedom ahead."
+      ]
+    },
+    {
+      "sentence": "The staff at his retirement home said: \"From time to time Monsieur Brunier tells us stories from his life.",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — Action wide: the common room from a high corner angle — surveillance camera position. The three armchairs, the silent television, the medication cart, the cork board. The figure in the central chair is mid-gesture — one hand raised, telling a story. The two flanking residents are not engaged. The nurse at the far wall is turned away. A man telling extraordinary truths to a room that has heard too many old men's stories."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "They all seemed so far-fetched, but they were true.\"",
+      "shot_count": 1,
+      "shots": [
+        "DIRECTOR SHOT — Object insert: the laminate coffee table surface, 50mm overhead. Stacked magazines — Paris Match, television guides. A plastic flower arrangement. A half-drunk cup of tea on a saucer. No spiral notebooks. No publisher's proofs. No bestseller. The mundane objects of a life that produced no record."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Brunier was convinced Charrière stole the idea for *Papillon* from him.",
+      "shot_count": 1,
+      "shots": [
+        "Medium close-up, 65mm, side angle from Brunier's left — he leans forward in the armchair, one thin hand raised with index finger extended, making a point. His jaw is set, eyes sharp despite his age. The butterfly tattoo is just visible where the cardigan sleeve has ridden up. Behind him, the flat institutional wall. The fluorescent light catches the conviction on his face. This is not an old man rambling — this is a man who knows he was robbed."
+      ]
+    },
+    {
+      "sentence": "He's probably right.",
+      "shot_count": 1,
+      "shots": [
+        "Tight close-up, 85mm, straight on — Brunier's face fills the frame. Deep-set eyes looking directly past camera, mouth closed now, the point made. Every line on his face is a map of the century he has lived. The fluorescent light is unflattering but honest. He does not need the audience to believe him. He knows."
+      ]
+    },
+    {
+      "sentence": "But in 2005, Brunier is telling his stories to nurses in a retirement home.",
+      "shot_count": 1,
+      "shots": [
+        "Medium wide from behind the nurse's shoulder — Brunier visible in his armchair across the common room, mouth open mid-story, one hand gesturing. The nurse is in soft focus in the foreground, back turned, attending to the medication cart. The distance between them is the shot — he is speaking, she is not listening. The television flickers silently on its bracket. The room swallows his words."
+      ]
+    },
+    {
+      "sentence": "Charrière told them to five million people.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot of a 1970s Parisian bookshop interior — floor-to-ceiling shelves, a front display table stacked high with copies of Papillon, the butterfly cover repeated dozens of times. Customers crowd the table, reaching for copies, holding them open. A cardboard standup advertisement bears Charrière's name in bold type. The sheer volume of books — the multiplication of one man's stolen story into a mass commodity. No Brunier. No butterfly tattoo. Just the product."
+      ]
+    }
+  ],
+  "C31": [
+    {
+      "sentence": "On July 29th, 1973, Henri Charrière died of throat cancer in Madrid.",
+      "shot_count": 1,
+      "shots": [
+        "Establish wide: the empty restaurant from the entrance, 35mm lens, deep focus. Every table visible — white tablecloths, cold candles, empty bentwood chairs. Charrière's table is identifiable by its position but no figure occupies it. The zinc bar gleams dully in the background. The beaded curtain hangs motionless. The ceiling fan is still. Framed black-and-white photographs line the walls — faces looking down at empty chairs. The only light is ambient — warm gold from the street through windows, no candles lit. The herringbone terra-cotta floor stretches unbroken to the bar."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Sixty-six years old.",
+      "shot_count": 1,
+      "shots": [
+        "Character medium framing applied to an empty chair: 85mm, same angle and distance as C29's medium shots of Charrière. The bentwood chair with its woven cane seat, the table edge, the cold candle. Shot as though the subject is still sitting there — the framing expects a face and finds wood and cane. Warm ambient gold light from the street catches the chair's back."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "He did not live to see the McQueen film released.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle side view of the restaurant wall, 50mm — framed black-and-white photographs of faces looking down at the empty dining room below them. The warm gold street light catches the glass of the frames. The stillness of the photographs rhymes with the stillness of the room — frozen faces watching a space their subject will never return to."
+      ]
+    },
+    {
+      "sentence": "He left behind thirteen spiral notebooks and a question that still hasn't been answered.",
+      "shot_count": 1,
+      "shots": [
+        "Object insert: Charrière's table, tight 85mm from directly above. The white tablecloth, a clean glass ashtray, the wine-bottle candle holder with its cold wax drips, an empty bentwood chair pushed slightly back from the table. No notebooks. No pen. No wine glass. No newspaper. The table surface reads as a cleared stage — everything that mattered has been removed. The tablecloth has a faint circular stain where a wine glass sat for years."
+      ],
+      "protected": true
+    }
+  ],
+  "C32": [
+    {
+      "sentence": "Seventy thousand men entered the French penal colony system.",
+      "shot_count": 1,
+      "shots": [
+        "Establish wide, 2.39:1 anamorphic: the full channel from the stone quay, looking across to the far island. The murky opaque water fills the bottom two-thirds of the frame. The stone quay extends from the left foreground — wet cut stone, moss, iron mooring rings. The wheelbarrow sits at left-center, angled against the low wall. The iron bell on its post is visible at the quay's edge, right of center. The far island is a low dark-green line under flat grey sky. The water is absolutely still — not serene but dead. No boats, no figures, no movement."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "The death rate in bad years approached fifty percent.",
+      "shot_count": 1,
+      "shots": [
+        "Medium wide from low angle: rows of crude stone sleeping platforms inside a colony barracks, iron rods bolted along the edges where shackles were fixed, the space cramped and suffocating — half the platforms visibly empty, bare stone, the absence itself telling the story of attrition."
+      ]
+    },
+    {
+      "sentence": "Shackled to iron rods at night.",
+      "shot_count": 1,
+      "shots": [
+        "Close-up, 85mm: a heavy iron shackle clamped around a rusted rod bolted into stone, the chain links thick with corrosion, the stone surface worn smooth where ankles dragged against it night after night."
+      ]
+    },
+    {
+      "sentence": "Loaded into wheelbarrows when they died.",
+      "shot_count": 1,
+      "shots": [
+        "Action wide, 2.39:1: the wheelbarrow in the foreground, framed so the channel water fills the background. The wheelbarrow is empty — weathered grey-brown wood, iron-rimmed wheel, rust on the handles. It is tilted against the low stone wall at the quay's edge. Through the gap between the wheelbarrow and the wall, the murky water is visible. The far island and grey sky fill the upper third. No figures anywhere in the frame."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Dumped into the channel where the sharks were already circling.",
+      "shot_count": 2,
+      "shots": [
+        "Object insert: the iron bell on its wooden post, 65mm anamorphic, shot from below at a slight upward angle. The dark oxidized green-grey metal against the flat grey sky. The rope pull hangs slack. Water is visible behind and below the bell, filling the background — opaque green-brown. Moss grows on the wooden post. The bell is small, functional, unremarkable — the kind used to call workers to meals.",
+        "Reality wide, 2.39:1: the channel water surface only, filling the entire frame edge to edge. No quay, no sky, no land — just opaque green-brown water. Dark shapes of reef or rock are barely suggested beneath the surface in the lower portion of the frame. The water reads as a flat, dead, impenetrable plane. A single bright sky reflection stripe crosses the center horizontally."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "A painting of the Prodigal Son on the church wall promised redemption.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot, slightly low angle: the faded painting of the Prodigal Son on a cracked plaster church wall, water stains bleeding down from the ceiling across the canvas, the colours washed out by decades of tropical humidity, a crude wooden frame barely holding the image together — the promise of redemption visibly rotting."
+      ]
+    },
+    {
+      "sentence": "One historian called it a French Guianese *Arbeit Macht Frei*.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "The colony ran for a century.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "1852 to 1953.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "Slavery by another name.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot from the far island looking back across the channel toward the quay: the stone dock, the wheelbarrow, the bell post all visible as small shapes against the grey sky — the entire apparatus of disposal reduced to a quiet waterfront tableau, distance making it look like any colonial port."
+      ]
+    },
+    {
+      "sentence": "Almost no one outside French Guiana knew.",
+      "shot_count": 1,
+      "shots": [
+        "Extreme wide, high angle looking down at the channel and surrounding jungle canopy: the quay is a tiny pale scar at the water's edge, the jungle pressing in from every side, the sheer geographic isolation visible — the colony buried in green, invisible to the outside world."
+      ]
+    },
+    {
+      "sentence": "René Belbenoît published *Dry Guillotine* in 1938 — it caused a brief stir.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "Albert Londres wrote an exposé in 1923 — mostly forgotten.",
+      "shot_count": 0,
+      "shots": []
+    },
+    {
+      "sentence": "The colony kept grinding through bodies until there were no more bodies to grind.",
+      "shot_count": 1,
+      "shots": [
+        "Final wide, 2.39:1 anamorphic from the quay looking out across the channel: the same framing as the establish wide but now the light has shifted — flatter, greyer, the water even more opaque and still, the wheelbarrow and bell post unchanged, the far island barely distinguishable from the water — the machine at rest not because it was stopped but because it ran out of material."
+      ]
+    }
+  ],
+  "C33": [
+    {
+      "sentence": "Then a nursing assistant with a good memory sat down at a restaurant table with a spiral notebook and made the whole world listen.",
+      "shot_count": 4,
+      "shots": [
+        "Establish wide: the restaurant from the entrance, 50mm. Every table lit by its wine-bottle candle — pools of amber on white cloth islands. Charrière is visible at his usual table, hunched forward, pen moving. Surrounding tables have couples and groups eating, talking, living normal evenings. Waiters cross the frame. The beaded curtain catches amber light. The ceiling fan turns slowly. Charrière is the only solitary figure — one man writing furiously among people who are simply dining.",
+        "Character medium: Charrière from across the table, 85mm, shallow depth of field. Open-collared linen shirt, dark trousers. He is hunched forward over the notebooks, pen in hand, not looking up. The candlelight catches his face from below — warm amber on lined skin, shadows in his eye sockets. His mouth is slightly open, lips moving — he is speaking the words as he writes them. The wine glass is a dark ruby shape in the soft foreground bokeh. Behind him, the warm blur of the busy restaurant.",
+        "Object insert: direct overhead, 85mm macro. Two open spiral notebooks on the white tablecloth, pages covered in dense handwriting — blue ballpoint ink, the script of a man who has never written before (uneven lines, cramped margins, words crowding the edges). Charrière's hand enters from the bottom of frame, pen mid-stroke. Candlelight throws warm amber across the pages. A wine stain ring overlaps one notebook's edge. Ink smudges on his fingers.",
+        "Character reaction: tight on Charrière's face, 135mm, as he pauses writing and looks up — not at anything in the restaurant but into middle distance, remembering. His eyes are unfocused, seeing the hospital ward, the men in beds. The candle flickers. For one moment his face is not charming — it is the face of a man accessing a catalog of suffering. Then the pen moves again."
+      ],
+      "protected": true
+    }
+  ],
+  "C34": [
+    {
+      "sentence": "Those thirteen notebooks — filled with other men's suffering, published under one man's name — are the only reason fifty thousand tourists a year step off ferries at the Salvation Islands.",
+      "shot_count": 2,
+      "shots": [
+        "Establish wide, 2.39:1 anamorphic: the corridor of ruined cells from one end, looking down its full length. Grey granite walls, roofless, bright sky above, vivid green vines cascading over the tops of walls. Rusted iron door frames punctuate the corridor at regular intervals — each one a cell entrance. Tourists move through the corridor in small groups, some pausing at cell openings, some photographing. The packed-earth path is visible at the far end leading to the gift shop. Afternoon light falls directly into the roofless corridor, creating a bright open-air gallery of former cages.",
+        "Object insert: the gift shop window, 65mm anamorphic. Through the glass: stacked copies of Papillon — white and red covers, the title visible. The window reflects the ruined corridor behind the camera — ghost images of grey stone cells superimposed on the bestseller display. The hand-painted shop sign is partially visible above the window. Afternoon light catches the glass, splitting the image between product and ruin."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "The only reason anyone photographs the guillotine blocks on Île Royale.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot, 50mm: a tourist crouches with phone raised, framing the weathered guillotine blocks on a low stone platform. Other visitors drift past in the background along the corridor. The heavy iron and wood mechanism sits inert in bright afternoon light, its function unmistakable. The tourist's screen shows the image they are capturing — suffering repackaged as content."
+      ]
+    },
+    {
+      "sentence": "The only reason the wheelbarrows and the iron rods and the shark bell are part of the historical record anyone reads.",
+      "shot_count": 2,
+      "shots": [
+        "Low-angle wide, 35mm: rusted wheelbarrows, corroded iron shackling rods, and the heavy shark-warning bell displayed together on a stone plinth or open-air exhibit area. A small cluster of tourists reads the interpretive placard beside them. Vines creep over the display edges. Bright overhead tropical light throws short shadows beneath each artifact.",
+        "Object insert: the carved name in the stone floor of Cell 47, shot from directly above at 65mm. The letters are worn smooth by decades of tourist footsteps — legible but fading. A tourist's sandaled foot is visible at the edge of frame, standing on the adjacent flagstone. The stone surface is warm grey, the carved letters slightly darker where shadow collects in the shallow grooves. Bright overhead light falls flat on the floor."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "The stolen stories became the only memorial.",
+      "shot_count": 1,
+      "shots": [
+        "Reality wide, 2.39:1: the cell interior from the collapsed wall gap, looking inward. Grey granite walls, vivid green vines, the rusted door frame. A tourist crouches at the carved name, camera raised. Through the intact doorway opposite, the corridor and distant gift shop are visible — the entire journey from cell to souvenir shop compressed into a single deep-focus frame. Overhead tropical light fills the roofless cell evenly."
+      ],
+      "protected": true
+    }
+  ],
+  "C35": [
+    {
+      "sentence": "Steffen dove into shark-infested water.",
+      "shot_count": 2,
+      "shots": [
+        "Establish wide, 2.39:1 anamorphic: the full dock extending from volcanic rock shoreline into the murky channel. Timber planks in warm golden-brown afternoon light, wooden pilings casting long shadows on the water. The stone seawall runs along the left of frame. The murky green-brown water fills the right side and background — opaque, still, dark shapes barely suggested beneath the surface. Steffen stands alone at the dock's far end — a broad-shouldered silhouette against bright sky and water. Colony-issue rough cotton shirt and trousers. He is looking down at the water. No other figures anywhere. The dock is a stage for one man.",
+        "Object insert: the murky water surface at the dock's edge, 65mm, shot from the dock looking straight down. Timber plank edges frame the top of the image. The water is opaque green-brown — no transparency, no bottom visible. Dark shapes are barely suggested beneath the surface. A single bright sky reflection sits in the center of the water. The water reads as a threshold — the line between the dock and the sharks, between safety and sacrifice."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "He saved a child.",
+      "shot_count": 1,
+      "shots": [
+        "Character medium: Steffen from dock level, 65mm anamorphic, camera placed on the timber planks shooting upward. His broad-shouldered frame fills the upper two-thirds of the frame — colony-issue rough cotton shirt, the fabric worn thin, catching afternoon light. His face is in three-quarter profile, looking toward the water. Behind him: bright sky, the far dark-green island, the flat grey surface of the channel. The low angle gives him the monumentality of a statue. His hands are at his sides, open — the posture of a man about to act."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "He lost both legs.",
+      "shot_count": 1,
+      "shots": [
+        "Medium close-up from water level looking up at the dock edge, 85mm. The timber planks cut a hard horizontal line across the upper third of the frame. Below, the murky green-brown water churns — opaque, disturbed, no longer still. Dark turbulence breaks the surface. The bright afternoon sky above the dock is overexposed, blinding. The frame is split between the solid world of the dock above and the violent water below — the threshold already crossed, the cost already extracted."
+      ]
+    },
+    {
+      "sentence": "He died.",
+      "shot_count": 1,
+      "shots": [
+        "Action wide, 2.39:1: the dock from the shoreline, looking out. Steffen's figure is at the far end, small against the water and sky — but unmistakable in his broad silhouette. The dock's timber planks create strong perspective lines converging on his figure. The stone seawall anchors the left edge. The murky water surrounds the dock on three sides. The frame reads as a man at the end of a pier at the end of the world — the furthest point you can stand before the water takes you."
+      ],
+      "protected": true
+    }
+  ],
+  "C36": [
+    {
+      "sentence": "Brunier escaped three times.",
+      "shot_count": 1,
+      "shots": [
+        "Tight medium on Brunier's left forearm resting on the wheelchair arm — the butterfly tattoo visible on aged skin, faded blue-green ink stretched over tendons and liver spots. His fingers curl loosely around the armrest. The cardigan sleeve is pushed up just enough. Shallow depth of field — the background dissolves to pale institutional nothing. 85mm macro, locked tripod, the fluorescent light rendering the tattoo flat and clinical."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Fought for France.",
+      "shot_count": 1,
+      "shots": [
+        "Low-angle medium from beside the wheelchair looking up at Brunier's profile — jaw set, shoulders still squared with a fighter pilot's posture even at 104, the cardigan hanging loose on a frame built for a cockpit. The window behind him catches afternoon light. The angle gives him stature the institution tries to flatten. 35mm, locked."
+      ]
+    },
+    {
+      "sentence": "Was decorated by de Gaulle.",
+      "shot_count": 1,
+      "shots": [
+        "Close-up from above: Brunier's hands resting on the cardigan lapel, fingers brushing the bare fabric where a decoration once sat — no medal, no ribbon, just threadbare wool over a collared shirt. The gesture is automatic, habitual. Shallow focus, the wheelchair arm and medication cart soft in the background. 85mm, locked."
+      ]
+    },
+    {
+      "sentence": "Was sent back to the colony anyway.",
+      "shot_count": 1,
+      "shots": [
+        "Side-angle medium of Brunier in the wheelchair facing the window, shot through the doorframe of the common room — the warm wedge of light hits his face but the institutional corridor stretches behind him into flat fluorescent grey. He is framed inside two thresholds, contained. 50mm, locked, eye-level."
+      ]
+    },
+    {
+      "sentence": "Neither name appears in any bestseller.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot from across the common room: Brunier alone in his wheelchair near the window, the wedge of warm afternoon light falling across his lap and the left arm where the butterfly tattoo sits. The rest of the room stretches away in flat fluorescent grey — empty armchairs, the dark television, the medication cart. The copy of Papillon on the coffee table is visible in the mid-ground, its red cover the only point of colour saturation. Brunier is small in the frame — a centenarian swallowed by institutional space. 35mm, locked, eye-level from seated height."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Neither face is on any poster.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot from directly in front: Brunier's face — 104 years mapped in deep creases, jaw still hard beneath paper-thin skin, eyes sharp and focused, looking directly into camera. Behind him the window curtain glows warm white. The fluorescent overhead flattens everything except his eyes, which catch a point of light. His mouth is slightly open — mid-sentence, telling a story. Cardigan over collared shirt, the fabric hanging loose on a frame that was once a fighter pilot's. 50mm, locked, the patience of the frame demanding the viewer sit with this face."
+      ],
+      "protected": true
+    }
+  ],
+  "C37": [
+    {
+      "sentence": "Cell forty-seven on Île Royale still has a name carved in the stone floor.",
+      "shot_count": 1,
+      "shots": [
+        "Ground-level extreme low angle — camera on the stone floor, 24mm wide, looking across the surface of the flagstone at the carved name filling the foreground in sharp focus. The incised letters cast thin shadows in the overhead sun. Beyond the name, through the rusted iron door frame, the corridor of identical ruined cells stretches away in a vanishing point of grey stone and green overgrowth. A tourist figure is visible in soft focus in the corridor, small against the repetition of cells. The 2.39:1 ratio stretches the corridor into infinity."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "Tourists photograph it.",
+      "shot_count": 1,
+      "shots": [
+        "Aerial straight down — God's-eye directly into the roofless cell from above. The four granite walls form a grey rectangle. Inside: the stone floor with the carved name dead centre, vines creeping in from the collapsed wall, the rusted door frame at the bottom of frame. A tourist couple crouches near the carved letters, phone out, casting long afternoon shadows across the flagstones. The jungle presses green against the grey on all sides. 24mm equivalent, locked, no movement — a surveillance shot from seventy years too late."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "They step off ferries within sight of the channel where guards dumped bodies to the sharks.",
+      "shot_count": 1,
+      "shots": [
+        "Wide shot from the stone jetty — tourists file off a small white ferry onto the dock, backpacks and sun hats, the gangway bridging water and land. Beyond the ferry, the narrow channel between Île Royale and Île du Diable stretches away under hard equatorial light, dark water choppy with current. The channel fills the right half of frame, the tourists the left — the holiday and the graveyard sharing the same vista. 35mm, locked, afternoon sun flattening the water to a grey-green sheet."
+      ]
+    },
+    {
+      "sentence": "They buy copies of *Papillon* in the gift shop.",
+      "shot_count": 1,
+      "shots": [
+        "Medium wide from the packed-earth path looking back at the gift shop window — stacked copies of Papillon visible through the glass, red-and-white spines in neat rows, the hand-painted sign above. A tourist browses in the doorway. Behind the shop, through a gap between buildings, the stone corridor of cells is visible — grey granite and green vines. The contrast is the shot: the book in the window, the cells behind it. 50mm, locked, afternoon light warm on the wooden building."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "The thirteen notebooks are the only reason they come.",
+      "shot_count": 1,
+      "shots": [
+        "Medium shot inside the gift shop — a tourist's hand lifts a copy of Papillon from the display stack, the cover facing camera. Through the shop's rear window behind the tourist, the sunlit ruins of the cell block are visible, blurred but unmistakable — grey walls, empty doorways, jungle overtaking stone. The book dominates the foreground, the prison it mythologised fills the background. 50mm, shallow depth of field, the transaction between story and place made literal."
+      ]
+    },
+    {
+      "sentence": "Steffen's name is in none of them.",
+      "shot_count": 1,
+      "shots": [
+        "Slow push-in on the carved name in the stone floor — starting from a medium shot showing the full flagstone with tourist shoes visible at the edge of frame, pushing in over eight seconds until only the carved letters fill the frame. The incised name sharpens as the lens moves closer. The shadows in the letter grooves deepen. The tourist shoes disappear from frame. The final frame is just stone and a name — no context, no decoration, no book cover. 85mm on a macro slider, the only camera movement in the cluster. Hold on the tight frame for three full seconds of stillness."
+      ],
+      "protected": true
+    },
+    {
+      "sentence": "*[END]*\n\n---\n\n**Word count: ~3,350 words | Estimated runtime: ~17 minutes at 150 wpm**",
+      "sentence_index": 7,
+      "shot_count": 0,
+      "shots": [],
+      "source": "coverage_fix"
+    }
+  ]
+}

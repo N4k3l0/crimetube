@@ -1,0 +1,487 @@
+{
+  "clusters": [
+    {
+      "cluster_id": "C01",
+      "name": "HIJACKING",
+      "act": "I",
+      "script_blocks": [
+        "0:00",
+        "0:12",
+        "0:34",
+        "0:52",
+        "1:04"
+      ],
+      "location_tag": "ITALIAN_HIGHWAY_SHOULDER",
+      "cast_tags": "TRUCK_DRIVER",
+      "cluster_type": "threat",
+      "lighting_mood": "daylight_overcast",
+      "character_state": "alert",
+      "state_field_1": "unreported",
+      "state_field_2": "exploited",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C02",
+      "name": "THE_DETECTIVE",
+      "act": "I",
+      "script_blocks": [
+        "1:17",
+        "1:46",
+        "2:00"
+      ],
+      "location_tag": "NAVCIS_OFFICE_COVENTRY",
+      "cast_tags": "DAWBER",
+      "cluster_type": "establishment",
+      "lighting_mood": "office_fluorescent",
+      "character_state": "frustrated",
+      "state_field_1": "reported",
+      "state_field_2": "vulnerable",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C03",
+      "name": "REPORT_LANDS",
+      "act": "II",
+      "script_blocks": [
+        "2:08"
+      ],
+      "location_tag": "NAVCIS_OFFICE_COVENTRY",
+      "cast_tags": "DAWBER",
+      "cluster_type": "establishment",
+      "lighting_mood": "office_fluorescent",
+      "character_state": "resigned",
+      "state_field_1": "reported",
+      "state_field_2": "vulnerable",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C04",
+      "name": "GIFT_WRAPPED_TARGET",
+      "act": "II",
+      "script_blocks": [
+        "2:29",
+        "2:37"
+      ],
+      "location_tag": "EUROPEAN_ROADSIDE_LAYBY",
+      "cast_tags": "",
+      "cluster_type": "reveal",
+      "lighting_mood": "daylight_overcast",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "vulnerable",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C05",
+      "name": "READING_THE_CUTS",
+      "act": "II",
+      "script_blocks": [
+        "2:57"
+      ],
+      "location_tag": "NAVCIS_OFFICE_COVENTRY",
+      "cast_tags": "DAWBER",
+      "cluster_type": "reveal",
+      "lighting_mood": "office_fluorescent",
+      "character_state": "calculating",
+      "state_field_1": "investigated",
+      "state_field_2": "exploited",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C06",
+      "name": "NOWHERE_TO_HIDE",
+      "act": "II",
+      "script_blocks": [
+        "3:32"
+      ],
+      "location_tag": "EUROPEAN_ROADSIDE_LAYBY",
+      "cast_tags": "",
+      "cluster_type": "reveal",
+      "lighting_mood": "highway_sodium",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "vulnerable",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C07",
+      "name": "CLASSIFICATION_PROBLEM",
+      "act": "II",
+      "script_blocks": [
+        "3:55"
+      ],
+      "location_tag": "NAVCIS_OFFICE_COVENTRY",
+      "cast_tags": "DAWBER",
+      "cluster_type": "reveal",
+      "lighting_mood": "office_fluorescent",
+      "character_state": "frustrated",
+      "state_field_1": "investigated",
+      "state_field_2": "exposed",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C08",
+      "name": "SAME_COMMITTEES",
+      "act": "II",
+      "script_blocks": [
+        "4:20"
+      ],
+      "location_tag": "GOVERNMENT_BRIEFING_ROOM",
+      "cast_tags": "DAWBER",
+      "cluster_type": "collapse",
+      "lighting_mood": "courtroom_formal",
+      "character_state": "determined",
+      "state_field_1": "stalled",
+      "state_field_2": "exposed",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C09",
+      "name": "PHANTOM_CARRIERS",
+      "act": "II",
+      "script_blocks": [
+        "4:48",
+        "5:17"
+      ],
+      "location_tag": "EUROPEAN_ROADSIDE_LAYBY",
+      "cast_tags": "",
+      "cluster_type": "threat",
+      "lighting_mood": "highway_sodium",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "exploited",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C10",
+      "name": "CARGO_AT_REST",
+      "act": "II",
+      "script_blocks": [
+        "5:44",
+        "5:58"
+      ],
+      "location_tag": "GOVERNMENT_BRIEFING_ROOM",
+      "cast_tags": "DAWBER",
+      "cluster_type": "collapse",
+      "lighting_mood": "courtroom_formal",
+      "character_state": "frustrated",
+      "state_field_1": "stalled",
+      "state_field_2": "unchanged",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C11",
+      "name": "DUGNY_HEIST",
+      "act": "III",
+      "script_blocks": [
+        "6:30",
+        "6:44"
+      ],
+      "location_tag": "DUGNY_LOGISTICS_WAREHOUSE",
+      "cast_tags": "",
+      "cluster_type": "threat",
+      "lighting_mood": "night_ambient",
+      "character_state": "n/a",
+      "state_field_1": "unreported",
+      "state_field_2": "exploited",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C12",
+      "name": "CONVOY_AMBUSH",
+      "act": "III",
+      "script_blocks": [
+        "7:14",
+        "7:28"
+      ],
+      "location_tag": "FRENCH_HIGHWAY_AMBUSH",
+      "cast_tags": "",
+      "cluster_type": "threat",
+      "lighting_mood": "night_ambient",
+      "character_state": "n/a",
+      "state_field_1": "unreported",
+      "state_field_2": "exploited",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C13",
+      "name": "BURNING_BLOCKADE",
+      "act": "III",
+      "script_blocks": [
+        "8:06"
+      ],
+      "location_tag": "A14_MOTORWAY_BLOCKADE",
+      "cast_tags": "",
+      "cluster_type": "threat",
+      "lighting_mood": "fire_amber",
+      "character_state": "n/a",
+      "state_field_1": "unreported",
+      "state_field_2": "exploited",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C14",
+      "name": "MEDIA_CIRCUS",
+      "act": "IV",
+      "script_blocks": [
+        "8:29",
+        "8:46",
+        "8:56",
+        "9:16"
+      ],
+      "location_tag": "NAVCIS_OFFICE_COVENTRY",
+      "cast_tags": "DAWBER",
+      "cluster_type": "reveal",
+      "lighting_mood": "monitor_glow",
+      "character_state": "frustrated",
+      "state_field_1": "viral",
+      "state_field_2": "exposed",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C15",
+      "name": "POLITICAL_THEATRE",
+      "act": "IV",
+      "script_blocks": [
+        "9:19"
+      ],
+      "location_tag": "US_SENATE_CHAMBER",
+      "cast_tags": "",
+      "cluster_type": "reveal",
+      "lighting_mood": "civic_bright",
+      "character_state": "formal",
+      "state_field_1": "viral",
+      "state_field_2": "exposed",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C16",
+      "name": "DAWBER_KNOWS",
+      "act": "IV",
+      "script_blocks": [
+        "9:36"
+      ],
+      "location_tag": "NAVCIS_OFFICE_COVENTRY",
+      "cast_tags": "DAWBER",
+      "cluster_type": "collapse",
+      "lighting_mood": "office_fluorescent",
+      "character_state": "resigned",
+      "state_field_1": "viral",
+      "state_field_2": "unchanged",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C17",
+      "name": "BATCH_CODE_TRACKER",
+      "act": "IV",
+      "script_blocks": [
+        "9:59",
+        "10:20",
+        "10:30"
+      ],
+      "location_tag": "TESCO_SUPERMARKET_INTERIOR",
+      "cast_tags": "",
+      "cluster_type": "reveal",
+      "lighting_mood": "civic_bright",
+      "character_state": "n/a",
+      "state_field_1": "investigated",
+      "state_field_2": "exposed",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C18",
+      "name": "BRADFORD_RAID",
+      "act": "IV",
+      "script_blocks": [
+        "10:52",
+        "10:54",
+        "11:30"
+      ],
+      "location_tag": "BRADFORD_WAREHOUSE",
+      "cast_tags": "DAWBER",
+      "cluster_type": "reveal",
+      "lighting_mood": "warehouse_industrial",
+      "character_state": "determined",
+      "state_field_1": "investigated",
+      "state_field_2": "exploited",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C19",
+      "name": "ABSURDIST_CATALOG",
+      "act": "IV",
+      "script_blocks": [
+        "11:36"
+      ],
+      "location_tag": "NAVCIS_OFFICE_COVENTRY",
+      "cast_tags": "DAWBER",
+      "cluster_type": "process",
+      "lighting_mood": "office_fluorescent",
+      "character_state": "frustrated",
+      "state_field_1": "stalled",
+      "state_field_2": "exploited",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C20",
+      "name": "BARBECUE_LOOP",
+      "act": "IV",
+      "script_blocks": [
+        "12:07"
+      ],
+      "location_tag": "TESCO_SUPERMARKET_INTERIOR",
+      "cast_tags": "",
+      "cluster_type": "collapse",
+      "lighting_mood": "civic_bright",
+      "character_state": "n/a",
+      "state_field_1": "unresolved",
+      "state_field_2": "exploited",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C21",
+      "name": "NOTHING_CHANGES",
+      "act": "IV",
+      "script_blocks": [
+        "12:30"
+      ],
+      "location_tag": "GOVERNMENT_BRIEFING_ROOM",
+      "cast_tags": "DAWBER",
+      "cluster_type": "collapse",
+      "lighting_mood": "courtroom_formal",
+      "character_state": "defeated",
+      "state_field_1": "stalled",
+      "state_field_2": "unchanged",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C22",
+      "name": "KITCHEN_LIGHT",
+      "act": "IV",
+      "script_blocks": [
+        "13:02"
+      ],
+      "location_tag": "DAWBER_HOME_KITCHEN",
+      "cast_tags": "DAWBER",
+      "cluster_type": "reveal",
+      "lighting_mood": "suburban_incandescent",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C23",
+      "name": "NO_ARRESTS",
+      "act": "V",
+      "script_blocks": [
+        "13:26"
+      ],
+      "location_tag": "NAVCIS_OFFICE_COVENTRY",
+      "cast_tags": "DAWBER",
+      "cluster_type": "collapse",
+      "lighting_mood": "office_fluorescent",
+      "character_state": "resigned",
+      "state_field_1": "unresolved",
+      "state_field_2": "unchanged",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C24",
+      "name": "CAMORRA_SIGNATURE",
+      "act": "V",
+      "script_blocks": [
+        "13:38"
+      ],
+      "location_tag": "ITALIAN_HIGHWAY_SHOULDER",
+      "cast_tags": "",
+      "cluster_type": "reveal",
+      "lighting_mood": "daylight_overcast",
+      "character_state": "n/a",
+      "state_field_1": "investigated",
+      "state_field_2": "exploited",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C25",
+      "name": "SKEPTICS_CASE",
+      "act": "V",
+      "script_blocks": [
+        "14:07"
+      ],
+      "location_tag": "NAVCIS_OFFICE_COVENTRY",
+      "cast_tags": "DAWBER",
+      "cluster_type": "decision",
+      "lighting_mood": "office_fluorescent",
+      "character_state": "calculating",
+      "state_field_1": "investigated",
+      "state_field_2": "exposed",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C26",
+      "name": "GLOBAL_SCALE",
+      "act": "V",
+      "script_blocks": [
+        "14:41"
+      ],
+      "location_tag": "EUROPEAN_ROADSIDE_LAYBY",
+      "cast_tags": "",
+      "cluster_type": "reveal",
+      "lighting_mood": "highway_sodium",
+      "character_state": "n/a",
+      "state_field_1": "reported",
+      "state_field_2": "exploited",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C27",
+      "name": "LEGISLATIVE_HOPE",
+      "act": "V",
+      "script_blocks": [
+        "15:16"
+      ],
+      "location_tag": "US_SENATE_CHAMBER",
+      "cast_tags": "",
+      "cluster_type": "decision",
+      "lighting_mood": "civic_bright",
+      "character_state": "formal",
+      "state_field_1": "investigated",
+      "state_field_2": "exposed",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C28",
+      "name": "MONDAY_MORNING",
+      "act": "V",
+      "script_blocks": [
+        "15:45",
+        "16:17"
+      ],
+      "location_tag": "NAVCIS_OFFICE_COVENTRY",
+      "cast_tags": "DAWBER",
+      "cluster_type": "collapse",
+      "lighting_mood": "office_fluorescent",
+      "character_state": "defeated",
+      "state_field_1": "unresolved",
+      "state_field_2": "unchanged",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C29",
+      "name": "UNNAMED_DRIVER",
+      "act": "V",
+      "script_blocks": [
+        "16:35"
+      ],
+      "location_tag": "ITALIAN_HIGHWAY_SHOULDER",
+      "cast_tags": "TRUCK_DRIVER",
+      "cluster_type": "collapse",
+      "lighting_mood": "daylight_overcast",
+      "character_state": "defeated",
+      "state_field_1": "unresolved",
+      "state_field_2": "unchanged",
+      "aspect_ratio": "2.39:1"
+    }
+  ]
+}

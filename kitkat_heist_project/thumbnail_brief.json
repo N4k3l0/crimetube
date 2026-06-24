@@ -1,0 +1,26 @@
+{
+  "concept": "Zip-tied truck driver kneels on highway shoulder watching fake police drive away with his truck full of chocolate",
+  "image_prompt": "3D rendered scene on a sunlit European highway shoulder. In the foreground left, a bold red-suited mannequin figure with smooth red head kneels on grey asphalt facing right, wrists bound behind his back with white zip ties. In the mid-ground right, ONE large white refrigerated truck trailer — a single truck only. Two bright navy-blue suited mannequin figures with smooth bright blue heads at the truck — one in the driver seat visible through the open cab door, the other stepping up on the running board. The truck trailer doors are closed, the trailer is white and large. Camera is at a dramatic low angle from behind and slightly to the side of the kneeling red figure, looking up at the towering single truck. Bright overcast sky, clean asphalt. Photorealistic 3D render, high saturation, vivid colors, crisp lighting. Only ONE truck in the entire scene.",
+  "labels": [
+    {
+      "text": "DRIVER",
+      "color": "red",
+      "position": "above-figure-left",
+      "target": "directly above the red kneeling figure head, centered over the head with a small gap above"
+    },
+    {
+      "text": "FAKE POLICE",
+      "color": "black",
+      "position": "above-figure-right",
+      "target": "directly above the blue figures heads near the truck cab"
+    },
+    {
+      "text": "12 TONNES OF KITKAT",
+      "color": "green",
+      "position": "bottom-right",
+      "target": "large, centered on the white truck trailer body",
+      "scale": 1.5
+    }
+  ],
+  "aspect_ratio": "16:9"
+}

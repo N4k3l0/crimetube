@@ -1,0 +1,663 @@
+{
+  "clusters": [
+    {
+      "cluster_id": "C01",
+      "name": "ALARM_CLOCK_DELIVERY",
+      "act": "I",
+      "script_blocks": [
+        "0:00",
+        "0:13",
+        "0:19"
+      ],
+      "location_tag": "SOCIETE_GENERALE_BANK_LOBBY",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "establishment",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "calculating",
+      "state_field_1": "calculating",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C02",
+      "name": "ALARM_CLOCK_TEST",
+      "act": "I",
+      "script_blocks": [
+        "0:25",
+        "0:28",
+        "0:29",
+        "0:39",
+        "0:50",
+        "0:52"
+      ],
+      "location_tag": "SOCIETE_GENERALE_VAULT",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "reveal",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "calculating",
+      "state_field_1": "calculating",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C03",
+      "name": "DISCOVERY_FLASH_FORWARD",
+      "act": "I",
+      "script_blocks": [
+        "0:53",
+        "1:18",
+        "1:19",
+        "1:30",
+        "1:33",
+        "1:35"
+      ],
+      "location_tag": "SOCIETE_GENERALE_VAULT",
+      "cast_tags": "LOCKSMITH,SEWER_CREW",
+      "cluster_type": "reveal",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "urgent",
+      "state_field_1": "urgent",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C04",
+      "name": "VAULT_EXPERTISE_BACKSTORY",
+      "act": "II",
+      "script_blocks": [
+        "1:49",
+        "1:54"
+      ],
+      "location_tag": "SOCIETE_GENERALE_VAULT",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "process",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "disciplined",
+      "state_field_1": "disciplined",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C05",
+      "name": "MILITARY_PAST",
+      "act": "II",
+      "script_blocks": [
+        "2:18"
+      ],
+      "location_tag": "MILITARY_PRISON_CELL",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "process",
+      "lighting_mood": "bare_bulb",
+      "character_state": "disciplined",
+      "state_field_1": "defiant",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C06",
+      "name": "PHOTOGRAPHY_STUDIO_LIFE",
+      "act": "II",
+      "script_blocks": [
+        "2:52"
+      ],
+      "location_tag": "SPAGGIARI_PHOTOGRAPHY_STUDIO",
+      "cast_tags": "SPAGGIARI,AUDI",
+      "cluster_type": "establishment",
+      "lighting_mood": "professional_warm",
+      "character_state": "relaxed",
+      "state_field_1": "relaxed",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C07",
+      "name": "VILLA_DOMESTIC_FACADE",
+      "act": "II",
+      "script_blocks": [
+        "3:16",
+        "3:18",
+        "3:30"
+      ],
+      "location_tag": "LES_OIES_SAUVAGES_VILLA",
+      "cast_tags": "SPAGGIARI,AUDI",
+      "cluster_type": "decision",
+      "lighting_mood": "suburban_incandescent",
+      "character_state": "calculating",
+      "state_field_1": "relaxed",
+      "state_field_2": "calculating",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C08",
+      "name": "RECORDS_OFFICE_BLUEPRINTS",
+      "act": "II",
+      "script_blocks": [
+        "3:50",
+        "4:01",
+        "4:25",
+        "4:27"
+      ],
+      "location_tag": "NICE_PUBLIC_RECORDS_OFFICE",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "process",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "calculating",
+      "state_field_1": "calculating",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C09",
+      "name": "MARSEILLES_RECRUITMENT",
+      "act": "III",
+      "script_blocks": [
+        "4:38",
+        "4:40",
+        "5:01"
+      ],
+      "location_tag": "BAR_OPPOSITE_STUDIO",
+      "cast_tags": "SPAGGIARI,CASSANDRI,SEWER_CREW",
+      "cluster_type": "process",
+      "lighting_mood": "bare_bulb",
+      "character_state": "disciplined",
+      "state_field_1": "disciplined",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C10",
+      "name": "TUNNEL_CONSTRUCTION",
+      "act": "III",
+      "script_blocks": [
+        "5:13",
+        "5:18"
+      ],
+      "location_tag": "HAND_DUG_TUNNEL",
+      "cast_tags": "SPAGGIARI,SEWER_CREW",
+      "cluster_type": "process",
+      "lighting_mood": "bare_bulb",
+      "character_state": "disciplined",
+      "state_field_1": "urgent",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C11",
+      "name": "JUNCTION_CAMP_SETUP",
+      "act": "III",
+      "script_blocks": [
+        "6:01",
+        "6:22"
+      ],
+      "location_tag": "SEWER_JUNCTION_CAMP",
+      "cast_tags": "SEWER_CREW",
+      "cluster_type": "process",
+      "lighting_mood": "bare_bulb",
+      "character_state": "disciplined",
+      "state_field_1": "relaxed",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C12",
+      "name": "SAFEHOUSE_NEAR_MISS",
+      "act": "III",
+      "script_blocks": [
+        "6:25",
+        "6:51",
+        "6:55"
+      ],
+      "location_tag": "SAFEHOUSE_VILLA_NORTH",
+      "cast_tags": "SEWER_CREW",
+      "cluster_type": "threat",
+      "lighting_mood": "suburban_incandescent",
+      "character_state": "alert",
+      "state_field_1": "alert",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C13",
+      "name": "TUNNEL_GROWING",
+      "act": "III",
+      "script_blocks": [
+        "7:11"
+      ],
+      "location_tag": "HAND_DUG_TUNNEL",
+      "cast_tags": "SEWER_CREW",
+      "cluster_type": "process",
+      "lighting_mood": "bare_bulb",
+      "character_state": "disciplined",
+      "state_field_1": "disciplined",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C14",
+      "name": "BASTILLE_DAY_BRIDGE",
+      "act": "IV",
+      "script_blocks": [
+        "7:13",
+        "7:31"
+      ],
+      "location_tag": "AVENUE_JEAN_MEDECIN_STREET",
+      "cast_tags": "",
+      "cluster_type": "establishment",
+      "lighting_mood": "sodium_night",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C15",
+      "name": "FINAL_RIVERBED_ENTRY",
+      "act": "IV",
+      "script_blocks": [
+        "7:32"
+      ],
+      "location_tag": "PAILLON_DRY_RIVERBED",
+      "cast_tags": "SPAGGIARI,SEWER_CREW",
+      "cluster_type": "process",
+      "lighting_mood": "bare_bulb",
+      "character_state": "urgent",
+      "state_field_1": "disciplined",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C16",
+      "name": "VAULT_HEIST",
+      "act": "IV",
+      "script_blocks": [
+        "7:48",
+        "7:49",
+        "8:03",
+        "8:24",
+        "8:25",
+        "8:47",
+        "9:01",
+        "9:23",
+        "9:43",
+        "9:55",
+        "10:21",
+        "10:38",
+        "11:03",
+        "11:17",
+        "11:21",
+        "11:23"
+      ],
+      "location_tag": "SOCIETE_GENERALE_VAULT",
+      "cast_tags": "SPAGGIARI,SEWER_CREW",
+      "cluster_type": "reveal",
+      "lighting_mood": "bare_bulb",
+      "character_state": "disciplined",
+      "state_field_1": "relaxed",
+      "state_field_2": "careless",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C17",
+      "name": "SEWER_EXIT",
+      "act": "IV",
+      "script_blocks": [
+        "11:41",
+        "11:47"
+      ],
+      "location_tag": "NICE_SEWER_TUNNELS",
+      "cast_tags": "SPAGGIARI,SEWER_CREW",
+      "cluster_type": "process",
+      "lighting_mood": "bare_bulb",
+      "character_state": "alert",
+      "state_field_1": "urgent",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C18",
+      "name": "MONDAY_DISCOVERY",
+      "act": "V",
+      "script_blocks": [
+        "11:49",
+        "11:53",
+        "12:10",
+        "12:14",
+        "12:15"
+      ],
+      "location_tag": "SOCIETE_GENERALE_VAULT",
+      "cast_tags": "LOCKSMITH",
+      "cluster_type": "reveal",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "urgent",
+      "state_field_1": "urgent",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C19",
+      "name": "CUSTOMERS_OUTSIDE_BANK",
+      "act": "V",
+      "script_blocks": [
+        "12:41"
+      ],
+      "location_tag": "AVENUE_JEAN_MEDECIN_STREET",
+      "cast_tags": "",
+      "cluster_type": "collapse",
+      "lighting_mood": "civic_bright",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C20",
+      "name": "INVESTIGATION_STALLS",
+      "act": "V",
+      "script_blocks": [
+        "12:52",
+        "12:56",
+        "13:21"
+      ],
+      "location_tag": "POLICE_INTERROGATION_ROOM",
+      "cast_tags": "",
+      "cluster_type": "process",
+      "lighting_mood": "interrogation_flat",
+      "character_state": "calculating",
+      "state_field_1": "calculating",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C21",
+      "name": "GOLD_TRACED",
+      "act": "V",
+      "script_blocks": [
+        "13:29",
+        "13:40",
+        "13:43"
+      ],
+      "location_tag": "CREDIT_AGRICOLE_ROQUEFORT",
+      "cast_tags": "",
+      "cluster_type": "collapse",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "careless",
+      "state_field_1": "careless",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C22",
+      "name": "ARRESTS_SWEEP",
+      "act": "V",
+      "script_blocks": [
+        "13:51",
+        "14:03"
+      ],
+      "location_tag": "POLICE_INTERROGATION_ROOM",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "collapse",
+      "lighting_mood": "interrogation_flat",
+      "character_state": "urgent",
+      "state_field_1": "urgent",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C23",
+      "name": "BAR_ARREST",
+      "act": "V",
+      "script_blocks": [
+        "14:06"
+      ],
+      "location_tag": "BAR_OPPOSITE_STUDIO",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "collapse",
+      "lighting_mood": "professional_warm",
+      "character_state": "relaxed",
+      "state_field_1": "relaxed",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C24",
+      "name": "INTERROGATION_CONFESSION",
+      "act": "V",
+      "script_blocks": [
+        "14:20",
+        "14:24",
+        "14:30",
+        "14:31",
+        "14:33",
+        "14:45"
+      ],
+      "location_tag": "POLICE_INTERROGATION_ROOM",
+      "cast_tags": "SPAGGIARI,AUDI",
+      "cluster_type": "decision",
+      "lighting_mood": "interrogation_flat",
+      "character_state": "defiant",
+      "state_field_1": "cornered",
+      "state_field_2": "cooperating",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C25",
+      "name": "PRETRIAL_HEARING",
+      "act": "VI",
+      "script_blocks": [
+        "15:03",
+        "15:16",
+        "15:22",
+        "15:25"
+      ],
+      "location_tag": "PALAIS_DE_JUSTICE_HEARING_ROOM",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "decision",
+      "lighting_mood": "judicial_overhead",
+      "character_state": "calculating",
+      "state_field_1": "calculating",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C26",
+      "name": "COURTHOUSE_JUMP",
+      "act": "VI",
+      "script_blocks": [
+        "15:27",
+        "15:35"
+      ],
+      "location_tag": "PALAIS_DE_JUSTICE_STREET",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "decision",
+      "lighting_mood": "civic_bright",
+      "character_state": "defiant",
+      "state_field_1": "defiant",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C27",
+      "name": "MOTORCYCLE_ESCAPE",
+      "act": "VI",
+      "script_blocks": [
+        "16:02",
+        "16:06"
+      ],
+      "location_tag": "OLD_NICE_NARROW_STREETS",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "process",
+      "lighting_mood": "civic_bright",
+      "character_state": "defiant",
+      "state_field_1": "defiant",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C28",
+      "name": "CHEQUE_COMPENSATION",
+      "act": "VI",
+      "script_blocks": [
+        "16:10"
+      ],
+      "location_tag": "PALAIS_DE_JUSTICE_STREET",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "reveal",
+      "lighting_mood": "civic_bright",
+      "character_state": "defiant",
+      "state_field_1": "defiant",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C29",
+      "name": "MANHUNT_AND_SENTENCING",
+      "act": "VI",
+      "script_blocks": [
+        "16:19",
+        "16:31",
+        "16:38"
+      ],
+      "location_tag": "PALAIS_DE_JUSTICE_HEARING_ROOM",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "collapse",
+      "lighting_mood": "judicial_overhead",
+      "character_state": "defiant",
+      "state_field_1": "defiant",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C30",
+      "name": "FUGITIVE_PERFORMANCES",
+      "act": "VI",
+      "script_blocks": [
+        "16:44",
+        "17:16"
+      ],
+      "location_tag": "SPAGGIARI_PHOTOGRAPHY_STUDIO",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "reveal",
+      "lighting_mood": "monitor_glow",
+      "character_state": "careless",
+      "state_field_1": "defiant",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C31",
+      "name": "AUDI_WAITING",
+      "act": "VI",
+      "script_blocks": [
+        "17:21"
+      ],
+      "location_tag": "LES_OIES_SAUVAGES_VILLA",
+      "cast_tags": "AUDI",
+      "cluster_type": "collapse",
+      "lighting_mood": "suburban_incandescent",
+      "character_state": "defeated",
+      "state_field_1": "defeated",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C32",
+      "name": "BELLUNO_DEATH",
+      "act": "VI",
+      "script_blocks": [
+        "17:39"
+      ],
+      "location_tag": "BELLUNO_COUNTRY_HOUSE",
+      "cast_tags": "SPAGGIARI,AUDI",
+      "cluster_type": "collapse",
+      "lighting_mood": "suburban_incandescent",
+      "character_state": "defeated",
+      "state_field_1": "defeated",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C33",
+      "name": "MOTHERS_HOME_BURIAL",
+      "act": "VI",
+      "script_blocks": [
+        "17:54",
+        "18:10"
+      ],
+      "location_tag": "HYERES_MOTHERS_HOME",
+      "cast_tags": "SPAGGIARI,AUDI",
+      "cluster_type": "collapse",
+      "lighting_mood": "suburban_incandescent",
+      "character_state": "defeated",
+      "state_field_1": "defeated",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C34",
+      "name": "CASSANDRI_BOOK",
+      "act": "VI",
+      "script_blocks": [
+        "18:14"
+      ],
+      "location_tag": "BAR_OPPOSITE_STUDIO",
+      "cast_tags": "CASSANDRI",
+      "cluster_type": "reveal",
+      "lighting_mood": "professional_warm",
+      "character_state": "defiant",
+      "state_field_1": "defiant",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C35",
+      "name": "CASSANDRI_TRIAL",
+      "act": "VI",
+      "script_blocks": [
+        "18:38"
+      ],
+      "location_tag": "PALAIS_DE_JUSTICE_HEARING_ROOM",
+      "cast_tags": "CASSANDRI",
+      "cluster_type": "collapse",
+      "lighting_mood": "judicial_overhead",
+      "character_state": "defiant",
+      "state_field_1": "formal",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C36",
+      "name": "REFLECTIVE_THESIS",
+      "act": "VI",
+      "script_blocks": [
+        "18:57",
+        "19:28",
+        "19:44"
+      ],
+      "location_tag": "SOCIETE_GENERALE_VAULT",
+      "cast_tags": "SPAGGIARI",
+      "cluster_type": "reveal",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "calculating",
+      "state_field_1": "calculating",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C37",
+      "name": "CLOSING_AVENUE",
+      "act": "VI",
+      "script_blocks": [
+        "19:49",
+        "20:00"
+      ],
+      "location_tag": "AVENUE_JEAN_MEDECIN_STREET",
+      "cast_tags": "",
+      "cluster_type": "establishment",
+      "lighting_mood": "civic_bright",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    }
+  ]
+}

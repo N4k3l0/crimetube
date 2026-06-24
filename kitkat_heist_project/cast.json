@@ -1,0 +1,228 @@
+{
+  "cast": [
+    {
+      "tag": "DAWBER",
+      "name": "Mike Dawber",
+      "description": "Stocky, middle-aged build suggesting a man worn down by desk work and thankless fieldwork. Field intelligence officer for NAVCIS in Coventry — the lone detective carrying five thousand cargo-crime cases a year, ignored by every committee he briefs.",
+      "silhouette_anchor": "Medium height, broad-shouldered desk-worker frame; always the one figure standing still while chaos moves around him",
+      "posture_signature": "Begins upright and methodical — a man presenting evidence with controlled authority. Gradually shifts to a heavy, weight-bearing stance, shoulders rounded, arms crossed or braced on desk edges. By Act V he carries himself like someone holding up a collapsing ceiling alone.",
+      "wardrobe": "Dark navy suit jacket over a pale blue dress shirt, no tie, dark trousers, scuffed black leather shoes. Lanyard with NAVCIS ID badge around neck.",
+      "props": [
+        "case files",
+        "spreadsheet printouts",
+        "desk phone",
+        "ID lanyard",
+        "laptop"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "recurring": true
+    },
+    {
+      "tag": "TRUCK_DRIVER",
+      "name": "The Truck Driver",
+      "description": "Lean, working-class build in his thirties or forties — an anonymous everyman. The silent witness of the story: hijacked on an Italian highway, zip-tied, and left on the shoulder while his cargo vanishes.",
+      "silhouette_anchor": "Slim figure dwarfed by the massive cab of a refrigerated lorry; high-visibility vest over a dark jacket",
+      "posture_signature": "Starts alert and routine — hands on the wheel, checking mirrors. Shifts abruptly to rigid submission: hands pressed flat against the door panel, wrists bound. Ends slumped on the highway shoulder, small against the empty road.",
+      "wardrobe": "Faded high-visibility yellow vest over a dark navy fleece jacket, worn cargo trousers, heavy-soled brown work boots, fingerless driving gloves.",
+      "props": [
+        "refrigerated truck cab",
+        "zip ties on wrists",
+        "side mirrors"
+      ],
+      "appears_in_acts": [
+        "I",
+        "V"
+      ],
+      "recurring": true
+    },
+    {
+      "tag": "NAUGHTON",
+      "name": "Sharon Naughton",
+      "description": "Commanding, upright figure — Dawber's superior at NAVCIS. Quoted vouching for Dawber's irreplaceable expertise: 'He's the only person with the answers.'",
+      "silhouette_anchor": "Tall, straight-backed figure in a fitted blazer, distinctly managerial silhouette",
+      "posture_signature": "Poised and authoritative throughout — the bearing of someone who manages crises from behind a desk and knows the weight her words carry.",
+      "wardrobe": "Charcoal grey blazer over a white blouse, dark pencil skirt or tailored trousers, low-heeled black court shoes.",
+      "props": [
+        "briefing folder"
+      ],
+      "appears_in_acts": [
+        "I"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "NEUMANN",
+      "name": "Thorsten Neumann",
+      "description": "Tall, square-shouldered figure with an executive bearing. President of the Transported Asset Protection Association, who issued a prescient warning about evolving criminal tools three weeks before the KitKat heist.",
+      "silhouette_anchor": "Tall frame in a tailored suit, often at a podium or conference lectern",
+      "posture_signature": "Upright and emphatic — leans forward when issuing warnings, hands gripping the edges of a lectern. The posture of a man who knows he is right and is running out of patience.",
+      "wardrobe": "Dark charcoal single-breasted suit, light grey shirt, dark tie, polished black Oxford shoes.",
+      "props": [
+        "conference lectern",
+        "presentation slides",
+        "microphone"
+      ],
+      "appears_in_acts": [
+        "II"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "SAVIANO",
+      "name": "Roberto Saviano",
+      "description": "Slight, wiry build — an author living under permanent police protection since exposing the Camorra. Referenced as the authority on Neapolitan organised crime and its logistics operations.",
+      "silhouette_anchor": "Slim, compact figure flanked by larger bodyguard silhouettes; distinctive in his smallness against their bulk",
+      "posture_signature": "Hunched slightly forward, the compressed posture of someone who has spent years looking over his shoulder. Moves quickly, head down.",
+      "wardrobe": "Black leather jacket over a dark crew-neck sweater, dark jeans, dark running shoes.",
+      "props": [
+        "copy of Gomorra",
+        "bodyguard escort"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "BARR",
+      "name": "Andy Barr",
+      "description": "Medium build, relaxed confidence — a veteran PR strategist who publicly laid out the skeptic's case that the heist might be an elaborate marketing exercise.",
+      "silhouette_anchor": "Medium-height figure with an open, gesturing stance — the silhouette of someone accustomed to holding a room",
+      "posture_signature": "Relaxed and measured. Leans back slightly when making a point, hands open, palms up — the body language of someone presenting an argument they find obvious.",
+      "wardrobe": "Smart-casual: navy sport coat over an open-collared white shirt, dark chinos, tan suede desert boots.",
+      "props": [
+        "tablet or phone showing press releases"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "LOUISE",
+      "name": "Louise",
+      "description": "Warm, average build — Dawber's partner, met through a domestic transaction after both their marriages ended. A human detail in an otherwise institutional story.",
+      "silhouette_anchor": "Medium-height figure in casual domestic clothing, standing in a kitchen doorway",
+      "posture_signature": "Relaxed, domestic ease — leaning against a counter or doorframe, arms loosely folded. A contrast to Dawber's workplace tension.",
+      "wardrobe": "Soft knit cardigan over a simple top, jeans, socked feet or casual slip-on shoes.",
+      "props": [
+        "toaster",
+        "slow cooker",
+        "kitchen equipment"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "GRASSLEY",
+      "name": "Senator Grassley",
+      "description": "Tall, elderly, lanky frame. U.S. Senator co-sponsoring the Combating Organized Retail Crime Act, using the KitKat heist as a legislative talking point.",
+      "silhouette_anchor": "Tall, thin elderly figure at a senate podium, suit slightly loose on a narrow frame",
+      "posture_signature": "Stiff, formal senate-floor bearing — hands gripping the podium edges, chin up.",
+      "wardrobe": "Dark navy single-breasted suit, white dress shirt, red-and-blue striped tie, American flag lapel pin, black dress shoes.",
+      "props": [
+        "senate podium",
+        "microphone",
+        "bill document"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "CORTEZ_MASTO",
+      "name": "Senator Cortez Masto",
+      "description": "Medium build, professional bearing. U.S. Senator co-sponsoring the cargo-crime bill alongside Grassley.",
+      "silhouette_anchor": "Medium-height figure in a fitted dark suit, standing beside Grassley at the podium",
+      "posture_signature": "Composed and deliberate — hands clasped or gesturing precisely, senatorial poise.",
+      "wardrobe": "Black tailored pantsuit, jewel-toned blouse, low-heeled black pumps.",
+      "props": [
+        "senate podium",
+        "bill document"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "TAYLOR",
+      "name": "Rachel Taylor MP",
+      "description": "Medium build, parliamentary bearing. UK Member of Parliament who introduced a bill to make cargo theft its own legal category.",
+      "silhouette_anchor": "Medium-height figure at a parliamentary dispatch box or press lectern",
+      "posture_signature": "Upright, formal — the trained composure of someone addressing the House of Commons.",
+      "wardrobe": "Dark blue fitted blazer, white blouse, dark trousers, black court shoes.",
+      "props": [
+        "parliamentary bill",
+        "lectern"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "HIJACKERS_ITALY",
+      "name": "Italian Highway Hijackers",
+      "description": "Two men, athletic builds, operating as fake police. They impersonate officers to steal the KitKat truck on the Italian A14 corridor.",
+      "silhouette_anchor": "Two broad-shouldered figures in dark pseudo-police uniforms, silhouetted against blue lights",
+      "posture_signature": "Practiced authority — one taps the window while the other flanks. Movements are calm, rehearsed, unhurried. They shift seamlessly from impersonation to vehicle theft.",
+      "wardrobe": "Dark navy quasi-police uniforms: tactical jackets with reflective strips, dark cargo trousers, black tactical boots, utility belts with no weapons visible, clip-on badges.",
+      "props": [
+        "fake badges",
+        "zip ties",
+        "blue emergency lights",
+        "refrigerated truck"
+      ],
+      "appears_in_acts": [
+        "I"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "FRENCH_HIJACKERS",
+      "name": "French Highway Hijackers",
+      "description": "Over a dozen men, varied athletic builds, masked and armed with axes. A paramilitary-scale crew that blockades a French highway to intercept two electronics trucks.",
+      "silhouette_anchor": "A wall of masked figures spread across a highway — axes visible at their sides, numbers making them unmistakable",
+      "posture_signature": "Aggressive, coordinated — spread in a blocking formation, axes held low. They move with military discipline, transferring cargo efficiently to pre-staged vehicles.",
+      "wardrobe": "Black balaclavas, dark hooded jackets, dark cargo trousers, black boots, work gloves.",
+      "props": [
+        "axes",
+        "balaclavas",
+        "two hijacked trucks",
+        "pre-staged transfer vehicles"
+      ],
+      "appears_in_acts": [
+        "III"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "A14_GANG",
+      "name": "A14 Motorway Gang",
+      "description": "Armed gang operating on Italy's A14 corridor. They use burning vehicles and spike strips to halt an armored cash transport.",
+      "silhouette_anchor": "Dark figures silhouetted against burning vehicle fires on a highway, spike strips at their feet",
+      "posture_signature": "Crouched and tactical behind burning barricades, then upright and fast-moving during the robbery. Gone before the fires die.",
+      "wardrobe": "Dark tactical clothing: black jackets, dark trousers, face coverings, heavy boots.",
+      "props": [
+        "burning vehicles",
+        "spike strips",
+        "firearms",
+        "armored cash transport"
+      ],
+      "appears_in_acts": [
+        "III"
+      ],
+      "recurring": false
+    }
+  ]
+}

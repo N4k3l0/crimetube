@@ -1,0 +1,17 @@
+{
+  "_comment": "Template schema for locations.json. LLM fills in locations array. Descriptions MUST be PHYSICAL ARCHITECTURE ONLY — no lighting, no mood, no atmosphere.",
+  "_schema": {
+    "tag": "UPPERCASE_TAG — unique identifier",
+    "name": "Human-readable location name",
+    "description": "PHYSICAL ARCHITECTURE ONLY — walls, floors, fixtures, furniture. What you can touch. No lighting, no mood.",
+    "props": ["physical objects present in this location"],
+    "recurring": true,
+    "color_lock": {
+      "material_palette": "absolute material colors — what surfaces look like under neutral light",
+      "light_response": {
+        "lighting_mood_name": "how materials look under this specific lighting condition"
+      }
+    }
+  },
+  "locations": []
+}

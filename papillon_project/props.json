@@ -1,0 +1,272 @@
+{
+  "props": [
+    {
+      "tag": "SPIRAL_NOTEBOOKS",
+      "name": "Charrière's Thirteen Spiral Notebooks",
+      "description": "Standard student spiral notebooks, thirteen in total, filled with dense handwriting in blue or black ink. Dog-eared pages, wire spiral binding, the kind sold cheaply in any Caracas stationery shop. Small enough to write on a restaurant table.",
+      "significance": "These notebooks are the vessel through which stolen stories became the only memorial to 70,000 prisoners — the central object of the entire documentary.",
+      "associated_characters": [
+        "CHARRIERE"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II",
+        "III"
+      ]
+    },
+    {
+      "tag": "HOSPITAL_CHAIR",
+      "name": "Bedside Chair at André-Bouron Hospital",
+      "description": "A simple wooden chair, the kind found in colonial institutions — slatted back, no cushion, light enough to drag across a tile floor to a patient's bedside.",
+      "significance": "The chair represents Charrière's true role in the colony — not an escapee but a listener, collecting other men's stories from their hospital beds.",
+      "associated_characters": [
+        "CHARRIERE"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II"
+      ]
+    },
+    {
+      "tag": "CLEAN_UNIFORM",
+      "name": "Nursing Assistant's Uniform",
+      "description": "A white cotton hospital uniform — clean, pressed, conspicuously unblemished compared to the filthy rags of logging-camp prisoners. Light fabric suited to equatorial heat.",
+      "significance": "The clean uniform visually marks Charrière's privileged posting, contradicting the rugged survivor image he later crafted in his memoir.",
+      "associated_characters": [
+        "CHARRIERE"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II"
+      ]
+    },
+    {
+      "tag": "TAILORED_SUIT",
+      "name": "Charrière's Courtroom Suit",
+      "description": "A well-cut dark suit worn with a white shirt and a pale-blue bow tie — the dress of a man from the Montmartre underworld who understood presentation.",
+      "significance": "The suit establishes Charrière's self-conscious image-crafting, a trait that would later define his literary theft.",
+      "associated_characters": [
+        "CHARRIERE"
+      ],
+      "appears_in_acts": [
+        "I"
+      ]
+    },
+    {
+      "tag": "COURTROOM_DRAPES",
+      "name": "Blood-Red Courtroom Furnishings",
+      "description": "Deep crimson rugs, heavy draperies, and judicial robes inside the Palais de Justice de la Seine — an oppressive, theatrical wash of red across the entire chamber.",
+      "significance": "The all-red courtroom visually foreshadows the violence of the penal system Charrière is about to enter.",
+      "associated_characters": [
+        "CHARRIERE",
+        "HUBERT"
+      ],
+      "appears_in_acts": [
+        "I"
+      ]
+    },
+    {
+      "tag": "PRISON_SHIP_MARTINIERE",
+      "name": "Prison Ship Martinière",
+      "description": "A transport vessel with below-deck metal cages packed shoulder to shoulder. Stinking of sulfur and sweat, dark holds that guards could fill with steam as punishment. Fifteen days at sea.",
+      "significance": "The Martinière is the threshold between France and the colony — the crossing that many prisoners did not survive.",
+      "associated_characters": [
+        "CHARRIERE"
+      ],
+      "appears_in_acts": [
+        "I"
+      ]
+    },
+    {
+      "tag": "LEG_SHACKLES",
+      "name": "Iron Rod and Leg Shackles",
+      "description": "Heavy iron ankle shackles connected to a fixed iron rod bolted to the cell floor, locking prisoners in place at night. Rust-stained, crude, sized to fit over bare skin.",
+      "significance": "The shackles represent the daily physical brutality of the colony that the memoir brought to worldwide attention.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "I",
+        "III"
+      ]
+    },
+    {
+      "tag": "WHEELBARROWS",
+      "name": "Body Wheelbarrows",
+      "description": "Wooden wheelbarrows used to transport dead prisoners — rough-hewn, stained, functional. Pushed to the channel edge and tipped so bodies tumble into shark-circled water.",
+      "significance": "The wheelbarrows are the colony's most chilling logistical detail — reducing human death to a disposal routine.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "I",
+        "III"
+      ]
+    },
+    {
+      "tag": "COCONUT_RAFT",
+      "name": "Coconut-Husk Burlap Raft",
+      "description": "Weighted burlap sacks stuffed with dried coconut husks, lashed together to form a crude flotation device. Rough fiber against the hands, buoyant enough to carry a man through open water.",
+      "significance": "The coconut raft is the iconic escape device from the memoir's climax — a scene that never happened to its claimed author.",
+      "associated_characters": [
+        "CHARRIERE",
+        "SYLVAIN"
+      ],
+      "appears_in_acts": [
+        "II"
+      ]
+    },
+    {
+      "tag": "BUTTERFLY_TATTOO",
+      "name": "Papillon Butterfly Tattoo",
+      "description": "A tattoo of a butterfly inked on the chest — Charrière's was on his chest, Brunier's on his left arm. Dark ink, prison-style linework, the symbol that became the book's title.",
+      "significance": "The butterfly tattoo links Charrière and Brunier, raising the question of who the real 'Papillon' was.",
+      "associated_characters": [
+        "CHARRIERE",
+        "BRUNIER"
+      ],
+      "appears_in_acts": [
+        "I",
+        "III"
+      ]
+    },
+    {
+      "tag": "PAPILLON_BOOK",
+      "name": "Papillon — The Published Bestseller",
+      "description": "A thick paperback or hardcover, depending on edition. Bold title, Charrière's name prominent. The McQueen film tie-in edition features Steve McQueen on the cover. Five million copies printed in sixteen languages.",
+      "significance": "The book itself is the documentary's central artifact — a stolen memorial that became the only record the world would read.",
+      "associated_characters": [
+        "CHARRIERE",
+        "CASTELNAU"
+      ],
+      "appears_in_acts": [
+        "II",
+        "III"
+      ]
+    },
+    {
+      "tag": "SARRAZIN_BOOK",
+      "name": "Albertine Sarrazin's Memoir",
+      "description": "A French-language paperback purchased at the French bookshop in Caracas — the bestselling memoir of a former prostitute, the catalyst that convinced Charrière he could write his own.",
+      "significance": "This book is the spark that triggered Charrière to finally write down twenty-three years of collected stories.",
+      "associated_characters": [
+        "CHARRIERE"
+      ],
+      "appears_in_acts": [
+        "II"
+      ]
+    },
+    {
+      "tag": "COVER_LETTER",
+      "name": "Charrière's Cover Letter to Publisher",
+      "description": "A brief handwritten note accompanying the thirteen notebooks, written in Charrière's unpolished hand on loose paper.",
+      "significance": "The line 'Here are my adventures: have a professional write them up' reveals Charrière's casual claim of ownership over other men's lives.",
+      "associated_characters": [
+        "CHARRIERE",
+        "CASTELNAU"
+      ],
+      "appears_in_acts": [
+        "II"
+      ]
+    },
+    {
+      "tag": "SHARK_BELL",
+      "name": "Shark Bell",
+      "description": "A metal bell mounted near the channel where bodies were dumped — rung to signal disposal, its sound drawing the circling sharks that had been conditioned to associate the tone with feeding.",
+      "significance": "The shark bell distills the colony's institutionalized horror into a single auditory image.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "I",
+        "III"
+      ]
+    },
+    {
+      "tag": "GUILLOTINE_BLOCKS",
+      "name": "Guillotine Blocks on Île Royale",
+      "description": "Heavy stone blocks on Île Royale where the guillotine once stood — weathered, moss-streaked, still visible to tourists stepping off ferries at the Salvation Islands.",
+      "significance": "The blocks are a surviving physical remnant of the colony's violence, now a tourist photo opportunity because of Charrière's book.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "CELL_47_CARVING",
+      "name": "Name Carved in Cell 47 Floor",
+      "description": "A name scratched or chiseled into the stone floor of cell forty-seven on Île Royale — shallow grooves worn smooth by decades of weather and tourist footsteps.",
+      "significance": "The carving is a tangible trace of an individual prisoner, photographed by tourists who come only because of a book that erased most prisoners' names.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "PRODIGAL_SON_PAINTING",
+      "name": "Prodigal Son Painting",
+      "description": "A painting of the biblical Prodigal Son mounted on the wall of the colony's church — promising redemption to men the system was designed to destroy.",
+      "significance": "The painting represents the colony's cruel hypocrisy — a promise of mercy inside a machine of death.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "CROIX_DE_GUERRE",
+      "name": "Croix de Guerre Medal",
+      "description": "A French military decoration — a bronze cross suspended from a green-and-red-striped ribbon, awarded for heroism in combat. Brunier's was personally pinned by Charles de Gaulle.",
+      "significance": "The medal proves Brunier's extraordinary real heroism — which France rewarded and then punished by sending him back to the colony.",
+      "associated_characters": [
+        "BRUNIER"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "MCQUEEN_POSTER",
+      "name": "Steve McQueen Film Poster",
+      "description": "The 1973 film poster featuring Steve McQueen's face — rugged, sun-weathered, embodying the fictional Papillon. Bold typography, tropical color palette.",
+      "significance": "The poster cemented Charrière's stolen narrative as cinematic truth in the global imagination.",
+      "associated_characters": [
+        "CHARRIERE"
+      ],
+      "appears_in_acts": [
+        "II",
+        "III"
+      ]
+    },
+    {
+      "tag": "DRY_GUILLOTINE_BOOK",
+      "name": "Dry Guillotine by René Belbenoît",
+      "description": "A 1938 published memoir — a modest hardcover documenting life in the penal colony, predating Papillon by three decades.",
+      "significance": "Belbenoît's earlier, truthful account caused only a brief stir, illustrating that stolen stories told dramatically outlast honest ones told plainly.",
+      "associated_characters": [
+        "BELBENOIT"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "OPEN_BOAT",
+      "name": "Escape Boat",
+      "description": "A small open wooden boat — no cabin, no cover, battered by salt spray. The kind provided by leper colony residents to escaping prisoners, seaworthy enough for coastal passage but offering no protection from sun or sea.",
+      "significance": "The open boat is the recurring vessel of escape attempts — real ones undertaken by real men whose stories Charrière later claimed.",
+      "associated_characters": [
+        "CHARRIERE",
+        "MATURETTE",
+        "CLOUSIOT"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II"
+      ]
+    },
+    {
+      "tag": "GIFT_SHOP_COPIES",
+      "name": "Gift Shop Copies of Papillon",
+      "description": "Mass-market paperback editions of Papillon stacked in the gift shop at the Salvation Islands — bright covers, tourist-friendly, sold steps from the channel where bodies were dumped.",
+      "significance": "The gift shop copies complete the documentary's central irony — stolen stories sold as souvenirs at the site of the suffering they describe.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "III"
+      ]
+    }
+  ]
+}

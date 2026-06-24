@@ -1,0 +1,387 @@
+{
+  "props": [
+    {
+      "tag": "ALARM_CLOCK",
+      "name": "Alarm Clock",
+      "description": "A small, portable alarm clock set for midnight, compact enough to fit inside a standard safe deposit box; its ticking and eventual screaming ring echo unheard inside the sealed vault.",
+      "significance": "Spaggiari's ingenious test device that confirms the vault has zero acoustic monitoring, greenlighting the entire heist.",
+      "associated_characters": [
+        "SPAGGIARI"
+      ],
+      "appears_in_acts": [
+        "I",
+        "V"
+      ]
+    },
+    {
+      "tag": "SAFE_DEPOSIT_BOX",
+      "name": "Safe Deposit Box",
+      "description": "One of four thousand small steel doors with individual numbers, lining the vault walls floor to ceiling; each secured with a drill-resistant lock.",
+      "significance": "The containers holding the heist's fifty-million-franc prize — three hundred are cracked over the weekend.",
+      "associated_characters": [
+        "SPAGGIARI",
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "I",
+        "III",
+        "IV"
+      ]
+    },
+    {
+      "tag": "VAULT_DOOR",
+      "name": "Twenty-Tonne Vault Door",
+      "description": "A massive steel door weighing twenty tonnes, set into walls of two-meter-thick reinforced concrete — the Société Générale's sole line of defense.",
+      "significance": "Its imposing mass gives the bank false confidence, and the crew welds it shut from inside to seal themselves in during the robbery.",
+      "associated_characters": [
+        "SPAGGIARI",
+        "CREW",
+        "LOCKSMITH"
+      ],
+      "appears_in_acts": [
+        "I",
+        "III",
+        "IV"
+      ]
+    },
+    {
+      "tag": "SEWER_BLUEPRINTS",
+      "name": "Municipal Sewer Blueprints",
+      "description": "Large-format architectural plans of Nice's sewer network, obtained from the public records office — paper sheets showing pipe routes, junctions, and access points beneath the city.",
+      "significance": "Laid against the bank's architectural plans, they reveal the ten-meter gap between sewer line and vault that makes the tunnel feasible.",
+      "associated_characters": [
+        "SPAGGIARI"
+      ],
+      "appears_in_acts": [
+        "II"
+      ]
+    },
+    {
+      "tag": "BANK_BLUEPRINTS",
+      "name": "Bank Architectural Plans",
+      "description": "Detailed building plans of the Société Générale branch on Avenue Jean Médecin, showing wall thicknesses, vault placement, and structural layout.",
+      "significance": "Combined with sewer blueprints, they let Spaggiari pinpoint the exact dig route from underground to vault floor.",
+      "associated_characters": [
+        "SPAGGIARI"
+      ],
+      "appears_in_acts": [
+        "II"
+      ]
+    },
+    {
+      "tag": "CAMERA_BAG",
+      "name": "Spaggiari's Camera Bag",
+      "description": "A photographer's shoulder bag, carried daily by Spaggiari as he leaves for his studio — ordinary-looking, large enough to conceal items beyond camera equipment.",
+      "significance": "The everyday prop that maintains Spaggiari's cover as a respectable photographer while his wife Audi never questions its contents.",
+      "associated_characters": [
+        "SPAGGIARI",
+        "AUDI"
+      ],
+      "appears_in_acts": [
+        "II",
+        "V"
+      ]
+    },
+    {
+      "tag": "INFLATABLE_RAFTS",
+      "name": "Inflatable Rubber Rafts",
+      "description": "Small inflatable rafts used to float through knee-deep sewer water in dim headlamp light, navigating tunnels with low ceilings and slick walls.",
+      "significance": "The crew's transport through the sewer system, enabling repeated nightly access to the dig site over two months.",
+      "associated_characters": [
+        "SPAGGIARI",
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "TUNNEL",
+      "name": "Hand-Dug Tunnel",
+      "description": "An eight-meter passage roughly eighty centimeters wide and just over a meter high, reinforced with wooden supports set in concrete, the floor carpeted, walls pinned with photographs — barely room to crawl, shoulders scraping both sides.",
+      "significance": "The central engineering feat of the heist, a two-month hand-built passage connecting the sewer system to the vault floor.",
+      "associated_characters": [
+        "SPAGGIARI",
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "WOODEN_SUPPORTS",
+      "name": "Wooden Tunnel Supports",
+      "description": "Timber braces set in concrete, shoring the tunnel walls like a mine shaft to prevent cave-ins along the eight-meter passage.",
+      "significance": "Show the military-grade engineering discipline Spaggiari imposed — the tunnel was built to last, not merely to hold.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "PINUP_PHOTOGRAPHS",
+      "name": "Pinup Photographs",
+      "description": "Photographs of nude women pinned along the narrow tunnel walls, visible in the glow of headlamps as workers crawl past.",
+      "significance": "Morale boosters for men spending nights on their bellies in the dark — a humanizing, absurd detail of the operation.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "ELECTRICAL_CABLE",
+      "name": "Spliced Electrical Cable",
+      "description": "Hundreds of meters of electrical cable running from the tunnel through the sewers, spliced into a car park lamppost above to provide power and ventilation.",
+      "significance": "The improvised lifeline supplying air and electricity to the dig site deep underground.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "HYDRAULIC_RAMS",
+      "name": "Hydraulic Rams",
+      "description": "Portable hydraulic jacks used to tip a multi-tonne freestanding safe that blocked the tunnel exit into the vault — pushing it inch by inch with wedges.",
+      "significance": "The emergency solution to an unplanned obstacle; one wrong move and the crashing safe alerts police above.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "FREESTANDING_SAFE",
+      "name": "Freestanding Vault Safe",
+      "description": "A massive safe weighing several tonnes sitting on the vault floor directly above the tunnel exit, like a boulder blocking a doorway.",
+      "significance": "The one obstacle the crew didn't plan for — it nearly ends the operation at the moment of breakthrough.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "GOLD_INGOTS",
+      "name": "Gold Ingots",
+      "description": "Heavy, dense bars cold to the touch, each roughly the weight of a large book, pulled from cracked safe deposit boxes and loaded into bags.",
+      "significance": "The most valuable loot — and ultimately the crew's undoing, as their serial numbers lead police to the gang.",
+      "associated_characters": [
+        "SPAGGIARI",
+        "CREW",
+        "CASSANDRI"
+      ],
+      "appears_in_acts": [
+        "III",
+        "IV"
+      ]
+    },
+    {
+      "tag": "SPRAY_PAINT_CAN",
+      "name": "Can of Spray Paint",
+      "description": "An aerosol spray paint can used to write large letters on the interior concrete wall of the vault.",
+      "significance": "The instrument of Spaggiari's signature moment — transforming a robbery into a theatrical statement.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "VAULT_GRAFFITI",
+      "name": "\"Sans armes, ni haine, ni violence\" Graffiti",
+      "description": "Seven words in large spray-painted letters on the vault's concrete wall — 'Sans armes, ni haine, ni violence' — bold, defiant, legible to the first investigators who enter.",
+      "significance": "The heist's iconic signature that elevates the crime to legend and reveals Spaggiari's fatal need for recognition.",
+      "associated_characters": [
+        "SPAGGIARI",
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "I",
+        "III",
+        "IV"
+      ]
+    },
+    {
+      "tag": "WINE_BOTTLES",
+      "name": "Wine Bottles",
+      "description": "Multiple bottles of wine consumed during the weekend inside the vault, their corks popping and echoing in the underground chamber, left behind as debris.",
+      "significance": "Evidence of the crew's audacious dinner party — transforming the vault from crime scene into celebration venue.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III",
+        "IV"
+      ]
+    },
+    {
+      "tag": "FOLDING_TABLES",
+      "name": "Folding Tables and Gas Stoves",
+      "description": "Portable folding tables and gas camping stoves carried into the vault, set up for cooking pâté, ravioli, and bread — the smell of gas fuel mixing with concrete dust.",
+      "significance": "Props of the underground dinner party that reveal the heist as performance, not mere theft.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "SILVER_TUREENS",
+      "name": "Antique Silver Tureens",
+      "description": "Ornate antique silver tureens pulled from safe deposit boxes, repurposed by the crew as chamber pots during their three-day occupation of the vault.",
+      "significance": "The ultimate act of irreverence — priceless heirlooms used as toilets, mocking the wealth they've plundered.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "CODED_DOCUMENT",
+      "name": "Coded Fictitious Document",
+      "description": "A document carried by Spaggiari into the courtroom, covered in codes and markings designed to look important — entirely fabricated as a diversion.",
+      "significance": "The decoy that draws Judge Bouaziz's attention downward while Spaggiari lunges for the window and escapes.",
+      "associated_characters": [
+        "SPAGGIARI",
+        "BOUAZIZ"
+      ],
+      "appears_in_acts": [
+        "V"
+      ]
+    },
+    {
+      "tag": "ESCAPE_MOTORCYCLE",
+      "name": "Getaway Motorcycle",
+      "description": "A motorcycle parked on the street below the courthouse window, engine running, rider waiting — positioned just beyond a parked car.",
+      "significance": "The pre-staged escape vehicle that spirits Spaggiari through the narrow streets of old Nice into twelve years of freedom.",
+      "associated_characters": [
+        "SPAGGIARI"
+      ],
+      "appears_in_acts": [
+        "V"
+      ]
+    },
+    {
+      "tag": "PARKED_CAR",
+      "name": "Parked Car (Dented Roof)",
+      "description": "A car parked beneath the courthouse window whose roof buckles under Spaggiari's weight as he lands from the jump — later compensated with a five-thousand-franc cheque.",
+      "significance": "The involuntary landing pad for Spaggiari's cinematic escape, and the recipient of his gentlemanly anonymous compensation.",
+      "associated_characters": [
+        "SPAGGIARI"
+      ],
+      "appears_in_acts": [
+        "V"
+      ]
+    },
+    {
+      "tag": "COMPENSATION_CHEQUE",
+      "name": "Five-Thousand-Franc Cheque",
+      "description": "A cheque for five thousand francs mailed to the car owner weeks after the escape, with no return address — compensation for the dented roof.",
+      "significance": "A theatrical flourish proving Spaggiari's compulsion to perform even in hiding — the gentleman fugitive's calling card.",
+      "associated_characters": [
+        "SPAGGIARI"
+      ],
+      "appears_in_acts": [
+        "V"
+      ]
+    },
+    {
+      "tag": "SEWERS_OF_PARADISE_BOOK",
+      "name": "Les Égouts du Paradis (The Sewers of Paradise)",
+      "description": "A bestselling book written by Spaggiari while a fugitive — a full account of the heist, translated into English, so popular some editions carried Ken Follett's name.",
+      "significance": "The ultimate proof that Spaggiari valued fame over freedom — a wanted man publishing the story of his own crime.",
+      "associated_characters": [
+        "SPAGGIARI"
+      ],
+      "appears_in_acts": [
+        "V"
+      ]
+    },
+    {
+      "tag": "FATHER_CHRISTMAS_PHOTO",
+      "name": "Father Christmas Costume Photograph",
+      "description": "A photograph sent by Spaggiari to newspapers showing himself dressed as Father Christmas — one of several costumed self-portraits mailed during his fugitive years.",
+      "significance": "Embodies Spaggiari's pathological need for attention, taunting authorities while living as a wanted man.",
+      "associated_characters": [
+        "SPAGGIARI"
+      ],
+      "appears_in_acts": [
+        "V"
+      ]
+    },
+    {
+      "tag": "CASSANDRI_BOOK",
+      "name": "Cassandri's Memoir",
+      "description": "A book published in 2010 by seventy-four-year-old Jacques Cassandri claiming he was the true mastermind of the heist — used as evidence and later dismissed as 'a novel.'",
+      "significance": "The rival claim that reopens the central question: was Spaggiari the architect of the crime or merely the architect of its legend?",
+      "associated_characters": [
+        "CASSANDRI"
+      ],
+      "appears_in_acts": [
+        "V"
+      ]
+    },
+    {
+      "tag": "DRILL",
+      "name": "Locksmith's / Crew's Drill",
+      "description": "Power drills used both by the crew to crack three hundred safe deposit box locks (screaming against steel, echoing off concrete) and by locksmiths to punch through the vault wall on Monday morning.",
+      "significance": "The tool that opens the vault from both sides of the story — for the thieves going in and the investigators breaking through.",
+      "associated_characters": [
+        "CREW",
+        "LOCKSMITH"
+      ],
+      "appears_in_acts": [
+        "III",
+        "IV"
+      ]
+    },
+    {
+      "tag": "PICNIC_TABLES",
+      "name": "Sewer Junction Picnic Tables",
+      "description": "Tables set up in the wider sewer junctions along with air mattresses — rest stations for the crew between shifts during the two-month dig.",
+      "significance": "Show the infrastructure of a military-grade operation hidden in the sewers beneath an unsuspecting city.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "DYNAMITE_AND_GUNS",
+      "name": "Dynamite, Guns, and Ammunition",
+      "description": "Weapons and explosives discovered at Les Oies Sauvages during the police search — enough to threaten Audi with accomplice charges.",
+      "significance": "The leverage that breaks Spaggiari's thirty-six hours of silence — he confesses to protect his wife from prosecution.",
+      "associated_characters": [
+        "SPAGGIARI",
+        "AUDI"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "SINGLE_FINGERPRINT",
+      "name": "Single Unidentifiable Fingerprint",
+      "description": "One lone fingerprint found in the entire ransacked vault — among wine bottles, debris, and shredded documents — never matched to anyone.",
+      "significance": "The tantalizing sole piece of forensic evidence from the vault, highlighting how meticulously the crew covered their tracks.",
+      "associated_characters": [
+        "CREW"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    }
+  ]
+}

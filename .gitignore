@@ -1,0 +1,70 @@
+# ─── Secrets ───────────────────────────────────────────────
+secrets_local.py
+.env
+.env.local
+*.pem
+*.key
+
+# ─── Generated media (huge — never commit) ─────────────────
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tiff
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+
+# Common media output directories (belt-and-suspenders)
+**/images/
+**/videos/
+**/audio/
+**/final/
+**/compilation/
+**/clips/
+**/renders/
+
+# ─── Databases & caches ────────────────────────────────────
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# ─── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ─── Node / Remotion (postproduction) ──────────────────────
+node_modules/
+dist/
+build/
+out/
+.cache/
+
+# ─── Logs ──────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── OS / editor ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

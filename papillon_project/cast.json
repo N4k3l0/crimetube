@@ -1,0 +1,310 @@
+{
+  "cast": [
+    {
+      "tag": "CHARRIERE",
+      "name": "Henri Charrière",
+      "description": "Medium-stocky build, a man who ages from his mid-twenties to sixty-six across the story. Petty criminal turned nursing assistant turned bestselling memoirist — the central figure who absorbs other men's suffering and publishes it as his own.",
+      "silhouette_anchor": "Butterfly tattoo on chest visible in open-shirt scenes; compact, square-shouldered frame that shifts from young swagger to elderly stoop",
+      "posture_signature": "Early acts: coiled, alert, leaning forward in chairs — a listener gathering material. Trial scene: rigid defiance gripping a railing. Venezuela years: relaxed, expansive, a raconteur holding court. Final writing scenes: hunched over spiral notebooks, hand moving fast.",
+      "wardrobe": "Act II trial: tailored dark suit, white dress shirt, pale-blue bow tie. Colony hospital: clean white cotton uniform, cloth belt, canvas shoes. Venezuela: open-collared linen shirt, dark trousers, leather shoes — modest restaurateur prosperity.",
+      "props": [
+        "spiral notebook",
+        "chair pulled to bedside",
+        "coconut-husk raft (book narrative)",
+        "pen"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "recurring": true
+    },
+    {
+      "tag": "STEFFEN",
+      "name": "Alfred Steffen",
+      "description": "Broad-shouldered, powerfully built convict — the kind of frame that could dive into shark water and fight. The true hero of the shark rescue: saved a guard's daughter, lost both legs, died from his injuries. His name appears in no bestseller.",
+      "silhouette_anchor": "Massive upper body tapering to absent or bandaged legs in hospital scenes; unmistakable seated silhouette — broad torso, flat where legs should be",
+      "posture_signature": "First appearance: collapsed in a hospital bed, barely able to turn his head. Flashback dive: explosive forward lunge off a dock. Final hospital scenes: diminished, legless, sinking into the mattress.",
+      "wardrobe": "Colony-issue rough cotton shirt and trousers (pre-rescue). Hospital scenes: thin white bedsheet, bare torso wrapped in stained bandages below the waist.",
+      "props": [
+        "hospital bed",
+        "bandages",
+        "iron shackles (removed)"
+      ],
+      "appears_in_acts": [
+        "I",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "recurring": true
+    },
+    {
+      "tag": "BRUNIER",
+      "name": "Charles Brunier",
+      "description": "Wiry, angular frame — a man of 104 in his main scene but shown in flashback as a lean, hard-jawed fighter pilot. Escaped three times, fought for Free France, decorated by de Gaulle, sent back to the colony anyway. Convinced Charrière stole his story.",
+      "silhouette_anchor": "Butterfly tattoo on left arm; in retirement-home scenes an impossibly thin centenarian in a wheelchair; in flashbacks a narrow-hipped pilot in flight gear",
+      "posture_signature": "Retirement home: seated, fragile, hands resting on chair arms but eyes sharp and alert. Wartime flashback: upright military bearing, chin lifted. Colony flashback: crouched, feral, mid-escape.",
+      "wardrobe": "Retirement home: cardigan over collared shirt, wool trousers, slippers. Wartime flashback: Free French leather flight jacket, canvas trousers, aviator cap. Colony: rough grey cotton convict uniform.",
+      "props": [
+        "butterfly tattoo (left arm)",
+        "Croix de Guerre medal",
+        "wheelchair"
+      ],
+      "appears_in_acts": [
+        "VII"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "NENETTE",
+      "name": "Nénette",
+      "description": "Slight, sharp-featured silhouette — Charrière's girlfriend who screams loyalty from the courtroom balcony. A woman of the Montmartre demi-monde, fiercely devoted.",
+      "silhouette_anchor": "Small frame leaning dangerously far over a balcony railing; narrow waist, arms outstretched",
+      "posture_signature": "Bolt upright on the gallery bench, then surging forward to scream down to the dock — raw, unguarded desperation.",
+      "wardrobe": "Dark fitted coat over a patterned dress, close-fitting cloche hat, low heels — 1931 Parisian working-class style with an attempt at elegance.",
+      "props": [
+        "balcony railing"
+      ],
+      "appears_in_acts": [
+        "II"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "HUBERT",
+      "name": "Raymond Hubert",
+      "description": "Tall, slender build draped in advocate's robes — Charrière's defence lawyer who promised acquittal and delivered life imprisonment. A figure of confident legal theatre undone by the verdict.",
+      "silhouette_anchor": "Tall and narrow in a black advocate's gown with white bib; the tallest figure at the defence table",
+      "posture_signature": "Pre-verdict: assured lean toward the bench, one hand on lapel. Post-verdict: shoulders dropped, hands flat on the table — deflated.",
+      "wardrobe": "Black advocate's robe with white jabot bib, dark suit underneath, polished shoes.",
+      "props": [
+        "case dossier",
+        "advocate's bib"
+      ],
+      "appears_in_acts": [
+        "II"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "LE_PETIT",
+      "name": "Roland Le Petit",
+      "description": "Stocky, compact figure — a Montmartre pimp shot dead before the story begins. Exists only in courtroom reference and flashback.",
+      "silhouette_anchor": "Broad-chested, low center of gravity; a nightlife silhouette in a dark overcoat",
+      "posture_signature": "Seen only in a single flashback moment — walking a Montmartre street, then crumpling.",
+      "wardrobe": "Dark wool overcoat, collarless shirt, flat cap — 1930 Montmartre underworld attire.",
+      "props": [],
+      "appears_in_acts": [
+        "II"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "POLEIN",
+      "name": "Polein",
+      "description": "Lean, hollow-chested figure — professional informant and later convicted cocaine trafficker. The man whose testimony sent Charrière to the colony.",
+      "silhouette_anchor": "Narrow frame, sunken chest, restless hands — the thinnest figure in the courtroom",
+      "posture_signature": "Witness stand: leaning slightly forward, one hand gripping the rail, eager to testify — a man performing certainty.",
+      "wardrobe": "Ill-fitting dark jacket, rumpled shirt, no tie — dressed just well enough for court.",
+      "props": [
+        "witness stand rail"
+      ],
+      "appears_in_acts": [
+        "II"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "MATURETTE",
+      "name": "Maturette",
+      "description": "Slight, youthful build — one of Charrière's two companions on the first open-boat escape. A young convict pressed into an eighteen-hundred-kilometer coastal voyage.",
+      "silhouette_anchor": "Smallest of the three escapees; narrow shoulders, boyish frame crouched in a stolen boat",
+      "posture_signature": "Hunched low in the boat, arms wrapped around knees, flinching at salt spray — endurance without bravado.",
+      "wardrobe": "Torn convict-issue cotton shirt and trousers, barefoot, sun-blistered skin implied by posture.",
+      "props": [
+        "stolen boat",
+        "oar"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "CLOUSIOT",
+      "name": "Clousiot",
+      "description": "Solid, thick-limbed build — the other companion on the first escape. Dies shortly after his solitary sentence ends, his body broken by the colony.",
+      "silhouette_anchor": "Heaviest of the three boat escapees; barrel-chested frame that visibly deteriorates across his scenes",
+      "posture_signature": "Escape scenes: strong, pulling oars. Solitary aftermath: slumped, barely upright, a frame that has been hollowed from within.",
+      "wardrobe": "Colony-issue rough cotton trousers and shirt, later a thin solitary-confinement smock.",
+      "props": [
+        "oar",
+        "shackles"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "SYLVAIN",
+      "name": "Sylvain",
+      "description": "Lean, wiry frame — Charrière's companion on the coconut-raft jump from Devil's Island. Steps into quicksand three hundred yards from shore and disappears.",
+      "silhouette_anchor": "Gaunt figure silhouetted mid-jump against open sky, then a diminishing shape sinking into brown water",
+      "posture_signature": "Cliff jump: arms wide, body committed to the fall. Quicksand: arms flailing upward, torso sinking, posture collapsing from vertical to nothing.",
+      "wardrobe": "Ragged convict trousers cut at the knee, bare torso, barefoot — stripped down for the water jump.",
+      "props": [
+        "coconut-husk raft",
+        "burlap sack"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "LISETTE",
+      "name": "Lisette",
+      "description": "Small, child-sized figure — a prison guard's young daughter who falls into shark-infested water. The rescue that saves her becomes the book's emotional hinge and the name of the seventh wave.",
+      "silhouette_anchor": "Tiny figure — child-height, flailing arms above water, dwarfed by everything around her",
+      "posture_signature": "Falling: arms windmilling. In the water: thrashing, small limbs barely breaking the surface.",
+      "wardrobe": "Simple cotton child's dress, light-coloured, bare feet.",
+      "props": [],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "CASTELNAU",
+      "name": "Jean-Pierre Castelnau",
+      "description": "Upright, professorial build — the editor at Robert Laffont who received Charrière's notebooks and changed almost nothing. The man who let the stolen stories pass into print.",
+      "silhouette_anchor": "Trim figure behind a desk stacked with spiral notebooks; reading glasses pushed up on forehead",
+      "posture_signature": "Seated, bent over manuscripts, one hand turning pages — focused, precise, unhurried.",
+      "wardrobe": "Tweed sport coat, open-collared shirt, dark trousers — late-1960s Parisian publishing world.",
+      "props": [
+        "spiral notebooks (thirteen)",
+        "red editing pencil",
+        "reading glasses"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "SARRAZIN",
+      "name": "Albertine Sarrazin",
+      "description": "Mentioned only — the former prostitute whose bestselling memoir triggered Charrière to write his own. Her death notice in a newspaper is the catalyst for the thirteen notebooks.",
+      "silhouette_anchor": "Appears only as a book cover and a newspaper obituary photograph — no physical scene",
+      "posture_signature": "N/A — referenced only, not physically present in scenes.",
+      "wardrobe": "N/A",
+      "props": [
+        "her published memoir"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "RITA",
+      "name": "Rita",
+      "description": "Medium build — Charrière's Venezuelan wife. A brief presence in the Caracas years, standing beside a man building a new life from restaurants and nightclubs.",
+      "silhouette_anchor": "Female figure beside Charrière in Venezuela scenes; warm-climate silhouette",
+      "posture_signature": "Relaxed, standing close to Charrière — a partner in his civilian reinvention.",
+      "wardrobe": "Light cotton dress, low heels — 1950s–60s Venezuelan style.",
+      "props": [],
+      "appears_in_acts": [
+        "IV"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "DE_VILLIERS",
+      "name": "Gérard de Villiers",
+      "description": "Lean, sharp-postured journalist — the investigator who found the most damning details: that Charrière was a well-behaved convict contentedly employed on latrine duty, not the daring escapee of the memoir.",
+      "silhouette_anchor": "Narrow frame in a journalist's rumpled suit; notepad in hand, leaning into a conversation",
+      "posture_signature": "Forward-leaning, aggressive — a man pressing sources for the truth, chin down, eyes level.",
+      "wardrobe": "Light-grey suit jacket, open-collared shirt, dark trousers — early 1970s French journalist.",
+      "props": [
+        "reporter's notepad",
+        "pen"
+      ],
+      "appears_in_acts": [
+        "VI"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "BELBENOIT",
+      "name": "René Belbenoît",
+      "description": "Gaunt, weathered frame — author of *Dry Guillotine* (1938), an earlier penal colony memoir that caused a brief stir but was ultimately forgotten. A forerunner whose truth couldn't compete with Charrière's fiction.",
+      "silhouette_anchor": "Emaciated ex-convict frame; the silhouette of a man the colony nearly consumed",
+      "posture_signature": "Hunched over a writing desk — a survivor's careful, guarded posture.",
+      "wardrobe": "Worn wool suit jacket, collarless shirt — late 1930s modest attire.",
+      "props": [
+        "manuscript pages",
+        "copy of *Dry Guillotine*"
+      ],
+      "appears_in_acts": [
+        "VII"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "LONDRES",
+      "name": "Albert Londres",
+      "description": "Trim, upright figure — the journalist who wrote a penal colony exposé in 1923, mostly forgotten. Another voice that tried and failed to make the world listen.",
+      "silhouette_anchor": "Compact journalist's frame in a 1920s overcoat; press credentials visible",
+      "posture_signature": "Standing upright amid colony squalor — the outsider's stiff, appalled bearing.",
+      "wardrobe": "Long wool overcoat, fedora, leather shoes, pressed shirt and tie — 1920s French journalist abroad.",
+      "props": [
+        "notebook",
+        "pen"
+      ],
+      "appears_in_acts": [
+        "VII"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "MCQUEEN",
+      "name": "Steve McQueen",
+      "description": "Tall, athletic build — the Hollywood star who played Charrière in the 1973 film. Insisted on performing the cliff jump himself. Appears only in production/poster references.",
+      "silhouette_anchor": "Tall, rangy American frame; instantly recognizable even as a mannequin by the athletic slouch and sun-bleached wardrobe",
+      "posture_signature": "Coiled ease — the actor's trademark relaxed tension, leaning back but ready to move.",
+      "wardrobe": "Torn prison shirt, cut-off trousers, barefoot — the film's iconic convict costume. Off-set: aviator sunglasses, fitted T-shirt, khakis.",
+      "props": [
+        "film poster",
+        "coconut-raft prop"
+      ],
+      "appears_in_acts": [
+        "VI"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "DE_GAULLE",
+      "name": "Charles de Gaulle",
+      "description": "Towering, unmistakable silhouette — the tallest figure in any room. Appears briefly to personally decorate Brunier for wartime service, making the colony's subsequent betrayal all the more bitter.",
+      "silhouette_anchor": "Exceptionally tall — head and shoulders above surrounding officers; the most vertical silhouette in the cast",
+      "posture_signature": "Ramrod military bearing, chin elevated, arms precise in the gesture of pinning a medal — formal, solemn, immovable.",
+      "wardrobe": "French military dress uniform: dark tunic with double-breasted buttons, kepi hat, polished boots, Sam Browne belt.",
+      "props": [
+        "Croix de Guerre medal",
+        "medal case"
+      ],
+      "appears_in_acts": [
+        "VII"
+      ],
+      "recurring": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "C22": {
+    "cluster_mood": "The trap closing — deceptive calm masking lethal ground, the audience knowing what Sylvain doesn't, watching a man walk into his own death three hundred yards from freedom.",
+    "location_overrides": {
+      "QUICKSAND_SHORE": {
+        "visual_state": "Pre-dawn mudflat stretching flat and silver-grey under overcast light. A coconut-husk raft beached at the waterline, wet fibres dark against the reflective mud. Scattered mangrove roots breaking the surface like skeletal fingers. The mud appears deceptively solid — a thin film of standing water gives it an almost beautiful silver mirror quality. No footprints yet. The mangrove tree line behind is a dark green-black wall. A second raft drifts fifty meters out, barely visible. The shore and the shallows are indistinguishable — water and mud merge into one continuous brown-silver surface.",
+        "camera_philosophy": "Ultra-wide anamorphic 40mm for the establishing geography — the audience must understand the scale of the flat nothing between water and shore. Then shift to long telephoto 135mm for Sylvain stepping off, compressing the distance between him and the mangroves so the shore looks close, achievable, safe. Never go handheld. Locked tripod only — the stillness of the camera is the cruelty. When Sylvain sinks, hold the wide. Do not cut closer. The audience should feel the distance between Charrière on his raft and Sylvain disappearing. Horizontal framing dominant — the flatness IS the danger.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Ultra-wide 40mm anamorphic: the entire mudflat from water's edge to mangrove tree line, grey-silver reflective surface stretching flat under overcast sky. Two dark shapes on the water — coconut rafts. The shore looks solid, inviting, close. No human figures yet. The stillness is total. Coffee-brown mud reads as firm ground through the water film.",
+        "role": "establish_wide",
+        "narrative_function": "Establishes the killing ground before anyone steps onto it — the audience must see how beautiful and safe the shore appears so the betrayal registers."
+      },
+      {
+        "description": "Long telephoto 135mm from Charrière's raft position: Sylvain mid-frame, standing on his raft in colony-issue rough cotton shirt, one foot already reaching toward what looks like shallow water. The shore fills the background, compressed by the telephoto — it looks twenty feet away, not three hundred yards. Mangrove roots break the surface around him like dark fingers. His body reads confident, weight shifting forward. The water around his ankles is opaque brown.",
+        "role": "action_wide",
+        "narrative_function": "The moment of fatal miscalculation — telephoto compression makes the shore look close enough to walk to, mirroring Sylvain's perception. The audience sees what he sees and understands why he steps off."
+      },
+      {
+        "description": "Wide 50mm locked tripod: Charrière on his coconut raft in the foreground right third, gripping wet dark-brown coconut husks, colony-issue shirt soaked, salt residue on his face. In the middle distance, the mud surface is disturbed — brown water washing over a shape that was a man moments ago. Waves smooth the surface. The mangrove tree line sits impassive behind. The gap between Charrière and the disturbance is the entire middle of the frame — unbridgeable empty mudflat.",
+        "role": "character_reaction",
+        "narrative_function": "The aftermath held in a single composition — Charrière watching, unable to act, the distance between them the visual argument for helplessness. This is the image the audience will remember: the survivor gripping his raft while the mud erases his companion."
+      },
+      {
+        "description": "Extreme wide 35mm: Charrière standing alone on solid ground at the mangrove edge, soaked colony-issue clothing clinging to his compact frame, looking back at the flat silver-grey mudflat behind him. The raft is a dark smudge at the waterline. No trace of Sylvain. The surface is smooth again. He is free. He is alone. The sky and the mud are the same grey.",
+        "role": "reality_wide",
+        "narrative_function": "Freedom as emptiness — the visual reversal of every escape fantasy. The hero stands on shore and there is nothing triumphant in the frame. The mud has already forgotten."
+      }
+    ],
+    "visual_callbacks": [
+      "C22 wide mudflat with single figure standing on shore must visually contrast with C23's cliff-edge composition — same lone figure, same freedom moment, but C22 is flat horizontal grey nothingness while C23 is vertical dramatic black rock. The comparison exposes C23 as the mythologized version of this mundane, terrible truth."
+    ]
+  },
+  "C23": {
+    "cluster_mood": "The myth collapsing in real time — the iconic image the audience already knows from the McQueen poster revealed as a fabrication, the documentary camera pulling back to show the machinery behind the legend.",
+    "location_overrides": {
+      "DEVIL_ISLAND_CLIFF": {
+        "visual_state": "The iconic cliff edge — jagged black volcanic basalt dropping to churning white Atlantic surf below. Burlap sacks of coconuts scattered on the bare rock cliff top, one resting at the very edge. Stunted wind-bent trees behind. Heavy grey-green ocean swells. No structures, no fences, no other figures. The scene is staged exactly as the book describes it — but the camera treats it as a crime scene reconstruction, not a heroic moment. Low stone ruins visible far background. Spray mist rising from below. The rock is wet and gleaming with dark mineral sheen.",
+        "camera_philosophy": "Begin with the mythic framing — low angle looking up at the cliff edge against grey sky, 24mm wide, the composition Steve McQueen would recognize. Then systematically deconstruct: pull to a flat surveillance-style wide from directly ahead, 85mm telephoto compressing the cliff height so it looks manageable rather than heroic. The shift from heroic low angle to clinical flat angle IS the editorial argument. Final shot should be the cliff empty — the absence of the jump that never happened. Never go handheld. Tripod locked. Treat this like evidence photography.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Low angle 24mm looking up at the black volcanic cliff edge against flat grey overcast sky. Charrière in colony-issue rough cotton shirt stands at the edge, compact square-shouldered frame silhouetted, looking down at churning white foam fifteen meters below. Burlap sacks of coconuts at his feet. Wind-bent trees behind him. The composition is deliberately heroic — this is the myth as the book sells it. Black basalt wet with spray catching dull specular highlights.",
+        "role": "action_wide",
+        "narrative_function": "The iconic image presented straight — give the audience the poster shot they know, the McQueen frame, before the narration destroys it. This shot must be beautiful enough to believe."
+      },
+      {
+        "description": "Flat 85mm telephoto from directly ahead, tripod-locked: the same cliff edge now rendered clinical. Charrière mid-frame but the telephoto compression flattens the cliff drop — it looks like a ten-foot ledge, not a mythic precipice. The ocean behind reads as flat grey texture. The burlap sacks look like props. The colony-issue shirt looks clean. Everything the low angle made heroic, the flat angle makes staged. No spray in frame at this distance.",
+        "role": "reality_wide",
+        "narrative_function": "The deconstruction shot — same location, same figure, radically different visual grammar. The audience feels the myth deflate as the camera angle shifts from movie framing to documentary framing."
+      },
+      {
+        "description": "Object insert 100mm macro: a burlap sack of coconuts resting on wet black volcanic basalt at the cliff edge, rough tan-brown fabric against gleaming charcoal-black rock. White foam visible in the drop beyond the edge, out of focus. The sack is knotted with rough hemp rope. The coconuts inside bulge against the weave. No figure in frame. The prop without the protagonist — the escape device sitting inert on rock.",
+        "role": "object_insert",
+        "narrative_function": "The coconut sack stripped of narrative — without a figure, without action, it's just a bag of fruit on a rock. The object that carries the entire mythic escape reduced to its material reality."
+      }
+    ],
+    "visual_callbacks": [
+      "C23 heroic low-angle cliff shot must be recognizable as the Papillon poster composition — and then the flat 85mm deconstruction shot must visually rhyme with C22's flat mudflat wide, connecting the real escape location (flat, grey, horizontal) with the fake one (vertical, dramatic, black). The audience should feel the substitution.",
+      "C23 empty cliff edge (if used as final beat) should callback to C22's empty mudflat — both locations abandoned, both stories over, but only one of them actually happened."
+    ]
+  },
+  "C24": {
+    "cluster_mood": "Obscene velocity — the con paying off at industrial scale, numbers cascading like a slot machine jackpot, the audience watching a theft become permanent through sheer commercial momentum.",
+    "location_overrides": {
+      "CARACAS_FRENCH_BOOKSHOP": {
+        "visual_state": "The small bookshop transformed into a monument to the lie's success. The glass-topped display counter has a pyramid stack of identical paperback copies of Papillon — cream-white covers with bold typography visible, dozens of copies. The floor-to-ceiling bookshelves still packed but now the featured titles on the wooden display tables are all Papillon. A handwritten sign in French on card stock propped beside the stack. The brass door bell still. Warm afternoon light through the glass-paned front door catches dust motes. The wooden cash register is open. The room feels like a shrine to a single book.",
+        "camera_philosophy": "Warm intimate 50mm for the space — let the golden afternoon light and butter-yellow walls do the emotional work. This is the ONLY location in the film permitted genuine warmth, and that warmth is now weaponized: the cozy bookshop is selling stolen stories. Push in slowly on the book stacks. Let the repetition of identical covers fill the frame. One slow dolly from the door toward the counter — the audience walks into the shop the way five million readers walked into the lie. No harsh cuts. Everything warm, inviting, trustworthy.",
+        "ambient_population": {
+          "description": "Two customers browsing the shelves — one woman in a light cotton dress reaching for a high shelf, one older man in a linen jacket reading a back cover near the display table. A shop clerk behind the counter, middle-aged, spectacles on a chain.",
+          "count_range": [2, 3],
+          "wardrobe": "Light summer clothing appropriate to 1969 Caracas — cotton dresses, linen jackets, open-collared shirts",
+          "placement": "One customer mid-ground left near bookshelves, one customer mid-ground right at display table, clerk behind counter in background"
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Slow dolly 50mm from the glass-paned front door looking in: warm afternoon golden light flooding the pale yellow plaster walls, dust motes suspended in the light shaft. In the mid-ground, the glass-topped display counter with a pyramid of Papillon paperbacks — cream-white covers catching the warm light, dozens of identical spines. The wooden cash register open beside them. A customer in a linen jacket holds a copy, reading. The brass-railed ladder on its track catches a warm golden highlight. The entire frame reads warm, intimate, inviting — a beautiful lie.",
+        "role": "establish_wide",
+        "narrative_function": "The bookshop as seduction — the audience enters the space that made the theft permanent. The warmth of the light and the intimacy of the room are the visual argument for why five million people believed."
+      },
+      {
+        "description": "Object insert 85mm: tight on the pyramid stack of Papillon paperbacks on the glass counter, warm golden light raking across the cream-white covers. The title and author name visible on the top copy. Reflected in the glass counter surface below — a doubled image of the stack. Behind, out of focus, the warm golden blur of bookshelves and afternoon light. The repetition of identical covers fills the frame — mass production of a single man's claim.",
+        "role": "object_insert",
+        "narrative_function": "The book as object multiplied — the stolen stories made physical, stacked, sold. The glass reflection doubles the count. Five million copies begin here, in this warm golden room."
+      },
+      {
+        "description": "Character medium 65mm: Charrière in an open-collared linen shirt and dark trousers — modest restaurateur prosperity — standing at the display counter, one hand resting on the stack of books. His posture is relaxed, expansive, a raconteur at ease. The warm amber-gold midtones of the bookshop light his face from the side. Behind him, the shelves packed with other authors' books — books written by the people who lived their own stories. His hand on the stack is proprietary. Casual. The butterfly tattoo is not visible — the shirt is buttoned enough to cover it.",
+        "role": "character_medium",
+        "narrative_function": "The thief with his merchandise — Charrière's relaxed proprietary posture beside the stack of books carrying other men's suffering is the visual thesis of the entire documentary."
+      }
+    ],
+    "visual_callbacks": [
+      "C24's warm golden bookshop must contrast with every other location in the film — this is the only space permitted genuine warmth per the style bible, and that warmth now reads as the comfort of a successful lie. The audience should feel the temperature difference from C22's grey mudflat and C23's cold black cliff."
+    ]
+  },
+  "C25": {
+    "cluster_mood": "Grotesque inversion — the same courtroom that condemned an innocent man now pardons a liar, the architecture of justice performing its own humiliation, red velvet and crimson robes wrapping around the wrong verdict twice.",
+    "location_overrides": {
+      "PALAIS_DE_JUSTICE_COURTROOM": {
+        "visual_state": "The same grand courtroom from Act II, but now 1970 — nearly four decades later. The blood-red wool rugs and velvet draperies unchanged. The carved oak judicial bench unchanged. The wooden dock railing unchanged. But the gallery above is full — not with society women seeking theatre, but with press and admirers. Charrière stands not in the dock but before the bench as a free man receiving a pardon. The judges' crimson robes are freshly pressed. The wooden crucifix behind the bench watches over a ceremony that rewards the wrong man. A document — the pardon — lies on the bench surface, pale cream paper against dark oak.",
+        "camera_philosophy": "Exact same locked camera positions as the Act II trial — same wide from the gallery, same angles on the dock railing — but now the figure is in a different position and the mood is inverted. The audience must recognize the courtroom and feel the irony through spatial memory. Wide symmetric 40mm from directly ahead. The blood-red saturates. Overhead judicial lighting pools downward. Hold the wides — let the architecture do the acting. The courtroom hasn't changed. Only the verdict has.",
+        "ambient_population": {
+          "description": "Gallery filled with press photographers and admirers — some standing, some seated. Ground floor pews half-full with well-dressed observers. Three judges seated at the raised bench in crimson robes. A bailiff standing to the side. Two court officials at a lower desk.",
+          "count_range": [12, 18],
+          "wardrobe": "1970 formal: judges in heavy crimson robes, press in dark suits with cameras, gallery observers in business attire and modest dresses, bailiff in dark uniform",
+          "placement": "Judges elevated at bench background centre, bailiff standing frame right, gallery observers filling the wrought-iron balustrade level above, ground floor pews half-occupied mid-ground, court officials at lower desk frame left"
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide symmetric 40mm from directly ahead — identical framing to the Act II trial: the full courtroom, blood-red rugs stretching to the raised oak judicial bench, crimson draperies flanking the arched windows, wooden crucifix on the wall above. Three judges in crimson robes seated at the bench. But now Charrière stands BEFORE the bench, not in the dock — open-collared linen shirt visible beneath a dark jacket, his posture relaxed and expansive, arms slightly spread. The gallery above is full. The pardon document lies on the bench. The dock railing is empty. Warm incandescent light sinks into the dark wood and deep red fabric.",
+        "role": "establish_wide",
+        "narrative_function": "The courtroom palindrome — same room, same red, same architecture, opposite verdict. The audience who remembers the trial scene must feel the spatial déjà vu and the moral vertigo of a liar being pardoned in the same room that condemned him."
+      },
+      {
+        "description": "Object insert 100mm: the pardon document on the dark oak bench surface — pale cream-white paper against deep umber-brown wood, formal French legal script visible, an official seal or stamp in dark ink. A judge's hand in crimson sleeve resting beside it. The overhead judicial light catches the paper's surface. The wood grain of the bench visible around the document. The cream paper against crimson fabric and dark wood — the colour palette of institutional authority legitimizing a fraud.",
+        "role": "object_insert",
+        "narrative_function": "The physical instrument of the second wrong verdict — the pardon document is the bookend to the guilty verdict, and both are mistakes. The object carries the weight of institutional failure."
+      },
+      {
+        "description": "Character medium 75mm from low angle: Charrière standing before the bench, shot from the ground floor pew level looking slightly up. His face is older — sixty-three — but his posture is relaxed, chin slightly lifted, a man receiving vindication. Behind and above him, the wooden crucifix on the dark paneled wall. The crimson robes of the judges visible at the bench edge behind him. Blood-red draperies frame the composition. He fills the centre of the frame. The courtroom's vertical grandeur rises behind him. He looks like a hero. That is the problem.",
+        "role": "character_medium",
+        "narrative_function": "The false hero framed by sacred and judicial authority — crucifix above, judges behind, crimson all around. The composition deliberately creates the hagiographic image that the next cluster will destroy."
+      }
+    ],
+    "visual_callbacks": [
+      "C25 wide courtroom shot MUST match the Act II trial cluster's establishing wide exactly — same 40mm symmetric angle, same overhead judicial light pooling on blood-red surfaces, same crucifix centred above the bench. The only differences: Charrière's position (before the bench, not in the dock), his wardrobe (linen and jacket, not tailored suit with bow tie), his age, and the gallery composition (press, not society women). The architecture is identical. The irony is structural."
+    ]
+  },
+  "C26": {
+    "cluster_mood": "The autopsy of a legend — clinical, fluorescent, merciless, the documentary stripping away every layer of the myth with the cold precision of a coroner cutting through tissue to find the cause of death.",
+    "location_overrides": {
+      "ANDRE_BOURON_HOSPITAL_WARD": {
+        "visual_state": "The hospital ward returned to — but now empty of patients. The iron-frame beds are stripped bare, thin cotton mattresses exposed without sheets. Wooden straight-back chairs sit beside empty beds, pulled close as if waiting for patients who won't come. The louvred shutters are half-closed, cutting the tropical light into horizontal slats across the empty beds. The rolling metal cart at the far end holds no medicine bottles — the enamel trays are empty. The logbook on the wooden desk is closed. Ceiling fans turn slowly. The ward reads as an archive of the crime — the room where stories were stolen, now preserved as evidence. Dust visible in the slat light. Moisture stains on the whitewashed walls more prominent without the activity of a functioning ward.",
+        "camera_philosophy": "Surveillance-style locked wide from the entrance looking down the full length of the ward — the two rows of empty beds receding in forced perspective. 35mm wide for the establishing shot, then 85mm telephoto from the same position to compress the rows of beds into a claustrophobic stack of identical empty frames. The horizontal shutter-slat shadows are the dominant visual motif — they look like prison bars projected across the beds. Never move the camera. The stillness is the accusation. Antiseptic green-white pushed toward yellow in shadows per the color grade. Highlights clipped to simulate overexposed tropical daylight.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide 35mm locked from the ward entrance: two rows of stripped iron-frame hospital beds receding into forced perspective down the long rectangular ward. Whitewashed walls with amber moisture stains. Horizontal shutter-slat shadows falling across every bed like projected prison bars. Wooden straight-back chairs pulled close to empty mattresses — the listening positions. The rolling metal cart at the far end, enamel trays empty. Ceiling fans turning slowly, blades catching slat light. No figures. The ward is a crime scene. Antiseptic green-white light pushed toward yellow in the shadows. Overexposed daylight blowing through the shutters.",
+        "role": "establish_wide",
+        "narrative_function": "The crime scene revealed — the hospital ward where Charrière collected other men's stories, now shown empty and preserved like evidence. Every empty chair beside every empty bed is a stolen story. The shutter shadows reading as bars completes the visual argument: the hospital was its own kind of prison."
+      },
+      {
+        "description": "Telephoto 85mm from the same entrance position: the rows of iron bed frames compressed into a dense stack, dark charcoal-black metal against chalky off-white walls. The forced compression makes the beds look like they're stacked on top of each other — a visual catalogue of every man who lay in them. The chairs beside them are slightly out of focus foreground elements, wooden honey-brown shapes implying the listener's position. The empty enamel trays on the metal cart catch small hard specular highlights in the background. The depth compression makes the ward feel sealed, archived, permanent.",
+        "role": "reality_wide",
+        "narrative_function": "The telephoto compression transforms the ward from a room into a ledger — each bed is a line item, each chair a theft. The density of empty beds in the compressed frame visualizes the scale of appropriation."
+      },
+      {
+        "description": "Object insert 100mm: the closed logbook on the wooden desk near the entrance. Warm medium-brown wood desk surface, the logbook's worn cover slightly buckled with humidity, edges darkened from use. The enamel water pitcher beside it, glossy cream-white. A pen resting across the logbook. Shutter-slat shadows falling across the desk surface in sharp horizontal lines. No hands, no figure — just the recording instrument, closed and silent. The antiseptic green-white light makes the scene read clinical, archival.",
+        "role": "object_insert",
+        "narrative_function": "The logbook as the anti-notebook — the official record that Charrière never used, preferring his memory as the medium of theft. The closed book on the desk contrasts with the spiral notebooks he would later fill with stolen material."
+      }
+    ],
+    "visual_callbacks": [
+      "C26 empty hospital ward MUST match the earlier hospital ward clusters exactly — same architecture, same beds, same shutters, same ward — but stripped of patients, stripped of the nursing assistant, stripped of everything that made it a functioning space. The comparison between the populated ward (Act I/III) and this empty version IS the reveal: the room without its victims.",
+      "C26 logbook on desk should visually rhyme with C24's Papillon paperback stack — both are objects of recording, but the logbook is closed and honest while the paperbacks are multiplied and fraudulent."
+    ]
+  },
+  "C27": {
+    "cluster_mood": "Institutional verdict delivered without passion — the cold bureaucratic weight of government files crushing a bestseller's mythology, the same judicial architecture that failed twice now finally producing truth, too late for it to matter.",
+    "location_overrides": {
+      "PALAIS_DE_JUSTICE_COURTROOM": {
+        "visual_state": "The courtroom repurposed as a press briefing space — not a trial, not a pardon, but a government announcement. The blood-red rugs and draperies unchanged, but the judicial bench is occupied by officials in dark suits, not crimson-robed judges. Stacks of manila file folders and bound government reports on the bench surface — the penal colony records. A microphone stand on the bench. The dock is empty. The gallery holds a sparse press corps — fewer people than the pardon, the story already cooling. The spectator pews are mostly empty. The wooden crucifix still watches from above. The room feels like it's being used for something beneath its station — bureaucratic housekeeping in a grand theatrical space.",
+        "camera_philosophy": "Same locked 40mm symmetric wide as C25 and Act II — the third iteration of the same courtroom framing. But now the composition is deliberately deflated: fewer people, less red visible (suits covering the crimson chairs), more empty pew space. The grandeur of the room mocks the smallness of the announcement. Pull to 85mm for the document stacks — let the manila folders and bound reports fill the frame. The paperwork is the weapon now. Cool-neutral grade with crimson punctuation only in the fabric, not in the light. The room reads tired.",
+        "camera_philosophy_note": "The visual argument is architectural repetition revealing institutional absurdity: same room, third verdict, diminishing audience each time.",
+        "ambient_population": {
+          "description": "Sparse press corps in the gallery — three photographers, two journalists with notepads. Ground floor pews mostly empty — four or five observers scattered. Two officials in dark suits at the bench instead of crimson-robed judges. One aide standing with additional files.",
+          "count_range": [8, 12],
+          "wardrobe": "1970s formal but muted: officials in dark charcoal or navy suits, press in dark jackets with cameras, scattered observers in business attire",
+          "placement": "Two officials seated at the elevated bench centre, aide standing frame right with files, sparse press in gallery above with gaps between them, four-five observers scattered across ground floor pews leaving visible empty sections"
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide symmetric 40mm — third iteration: the same courtroom from the same angle. Blood-red rugs, crimson draperies, wooden crucifix above the bench. But the bench holds two officials in dark suits instead of three judges in crimson. Manila file folders stacked where the pardon document lay. The gallery is sparse — visible gaps between the press. The spectator pews are mostly empty, dark wood visible between scattered observers. A microphone stand on the bench catches overhead light. The room is grand and the event is small. The architecture overwhelms the occupants.",
+        "role": "establish_wide",
+        "narrative_function": "The third courtroom beat — same frame, diminishing returns. The audience recognizes the room from the trial and the pardon, and now sees it used for a press briefing. The visual deflation — fewer people, less ceremony, more empty space — mirrors the anticlimax of institutional correction arriving decades too late."
+      },
+      {
+        "description": "Object insert 85mm: a stack of manila file folders and a bound government report on the dark oak bench surface. The report is open to a page dense with French text — the justice ministry's conclusion. A pair of reading glasses rests on the open page. The manila folders are thick, edges worn, some with handwritten labels. The overhead judicial light catches the cream-white pages against dark umber wood. Crimson robe fabric visible at the edge of frame — draped over a chair, not worn. The bureaucratic tools of demolition.",
+        "role": "object_insert",
+        "narrative_function": "The penal colony records as the real weapon — manila folders and government reports doing what the courtroom couldn't: telling the truth. The reading glasses on the open page suggest someone has been working through this for a long time, methodically."
+      },
+      {
+        "description": "Wide 50mm from the gallery level looking down: the courtroom from above, the blood-red rug a dominant field of crimson with the dark oak bench cutting across the top third. The two officials at the bench are small figures in dark suits against the massive red field. The empty dock railing mid-frame. The scattered pew occupants below — five figures spread across rows meant for fifty. The overhead angle emphasizes the emptiness. The room was designed for spectacle; this is administration.",
+        "role": "action_wide",
+        "narrative_function": "The god's-eye view of institutional anticlimax — the grandest room in the film used for its smallest moment. The blood-red rug filling the frame from above is beautiful, but the human sparseness makes the beauty pointless."
+      }
+    ],
+    "visual_callbacks": [
+      "C27 MUST be the third locked-wide of the same courtroom — identical 40mm symmetric framing to the Act II trial and C25 pardon. The visual rhyme is the entire point: same architecture, same angle, three different verdicts (guilty, pardoned, exposed), diminishing audience each time. The room doesn't change. Only what it's used for changes.",
+      "C27 manila file stack on the bench should visually echo C25's pardon document on the same surface — same dark oak, same overhead light, but bureaucratic bulk replacing ceremonial single page."
+    ]
+  },
+  "C28": {
+    "cluster_mood": "Sacred fury — the real hero restored to his body and his act, the documentary's camera finally giving Steffen what the book took from him: his name, his dive, his destruction, seen clearly and without theft.",
+    "location_overrides": {
+      "COLONY_WATERFRONT_DOCK": {
+        "visual_state": "The timber dock in blazing afternoon tropical light. Wooden pilings crusted with barnacles, iron mooring cleats throwing small warm specular highlights. The dock extends from volcanic rock shoreline into murky olive-green-brown water. Beneath the surface, dark shapes move — suggested by shadow-breaks in the surface reflection. The low stone seawall runs along the shore behind the dock. Mooring ropes hang from cleats, wet portions darkened to brown. The water at the dock's edge is opaque, impenetrable — what's below cannot be seen clearly. The dock planks are weathered warm grey-brown with dark gaps between boards. The afternoon sun casts long shadows of the pilings across the water surface.",
+        "camera_philosophy": "Begin underwater-level — camera at the waterline looking along the dock's surface, 35mm wide, the planks stretching away and the water filling the bottom half of frame. Then cut to a high wide showing the full dock and surrounding water for the dive. For Steffen's dive itself: track from dock level as he launches forward, hold the wide as he hits the water. For the aftermath — the hospital, the legs, the death — shift to tight 85mm character work, claustrophobic and intimate. The dock scenes should feel raw, kinetic, real; the aftermath should feel still and suffocating. This is the only action sequence in the film shot with deliberate energy — because this one actually happened.",
+        "ambient_population": {
+          "description": "Colonial guards in khaki uniforms along the dock — two standing, one crouching at the dock edge in panic looking at the water. A small girl's figure implied at the water's edge or already in the water (the guard's daughter). Three or four convicts in colony-issue rough cotton pausing on the dock or shoreline, turning to watch.",
+          "count_range": [5, 7],
+          "wardrobe": "Guards in khaki colonial uniforms with leather belts, convicts in rough off-white cotton shirts and trousers, the child in a simple light cotton dress",
+          "placement": "Guards clustered at dock edge right side, convicts scattered along dock and shoreline mid-ground to background, child at or in water below dock level"
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Action wide 35mm from the dock: Steffen mid-launch off the timber dock — his massive broad-shouldered frame in colony-issue rough cotton shirt fully extended in a forward dive, arms reaching, body airborne over the murky olive-green-brown water. Below and ahead, dark shapes move beneath the surface — shadow-breaks in the water's reflection. Behind him on the dock, two guards in khaki uniforms are frozen mid-turn, a third crouching at the edge. The afternoon sun catches Steffen's wet cotton shirt. The wooden dock pilings frame the composition. His body is explosive, committed, already past the point of return. The water he's diving into is opaque.",
+        "role": "action_wide",
+        "narrative_function": "The real dive — the act of courage that Charrière claimed, shown for the first time belonging to the man who actually performed it. Steffen's massive frame in mid-air is the documentary's correction: this body, not Charrière's, hit that water."
+      },
+      {
+        "description": "Character medium 75mm: Steffen in a hospital bed — thin white bedsheet, bare broad torso wrapped in stained bandages below the waist. The sheet lies flat where his legs should be. His massive upper body is diminished, sinking into the thin cotton mattress. The iron bed frame visible at edges. A wooden straight-back chair pulled close — empty. Shutter-slat shadows fall across his torso in horizontal lines. His face is turned slightly away. The antiseptic green-white hospital light. The bandages below the waist are the visual centre of the frame — dark stains on white fabric where his legs were.",
+        "role": "character_medium",
+        "narrative_function": "The price of heroism — Steffen's destroyed body in the hospital bed that Charrière sat beside. The empty chair is the listening position — where the story was heard, remembered, and stolen. The flat sheet where legs should be is the image the audience will not forget."
+      },
+      {
+        "description": "Extreme wide 40mm: the timber dock from high angle — the full structure visible, pilings casting long afternoon shadows across the murky water. The dock is empty now. The mooring ropes hang still. The stone seawall sits in warm honey-tan light. The dark shapes beneath the surface continue to move. The water where Steffen dove is smooth again — no trace of the act. The afternoon light is warm and golden on the weathered wood. The beauty of the scene is an insult to what happened in it.",
+        "role": "establish_wide",
+        "narrative_function": "The dock after — the location that remembers nothing, the water that closed over a hero and erased him. The empty dock in beautiful golden light is the visual equivalent of Steffen's name appearing nowhere in the bestseller."
+      },
+      {
+        "description": "Object insert tight 100mm: a copy of Papillon lying on the weathered grey-brown timber dock planks — cream-white cover against dark wood grain, afternoon light warming the paper. The dock gaps visible around the book. The murky water visible through the gaps between planks. The book sits where Steffen stood before he jumped. His name is not on the cover. The author's name is.",
+        "role": "object_insert",
+        "narrative_function": "The theft made literal — the book placed on the dock where the real hero stood. The juxtaposition of the physical object (the lie) against the physical location (the truth) is the documentary's final visual accusation before the coda."
+      }
+    ],
+    "visual_callbacks": [
+      "C28 Steffen in the hospital bed MUST visually match the Act I opening — same ward, same iron bed frame, same wooden chair pulled close, same shutter-slat shadows — but now the audience knows who the man in the bed is and what was done to him. The chair is empty because the man who sat in it took the story.",
+      "C28 empty dock wide should rhyme with C22 empty mudflat wide and C23 empty cliff — three locations of escape/heroism, all shown empty, all beautiful, all indifferent to what happened on them. The trilogy of empty locations is the documentary's visual thesis.",
+      "C28 book on dock planks should callback to C24 bookshop stack — the same object, but removed from the warm golden shrine and placed on the raw wood where the truth happened. The warmth is gone. Only the theft remains."
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+## 1. Logline
+
+A nursing assistant in a French penal colony spent decades collecting the escape stories of broken men, then published them as his own autobiography — creating the most famous prison memoir in history while erasing the real heroes who lived and died for those stories.
+
+## 2. Tone Reference
+
+**Film 1: *Zodiac* (2007, dir. David Fincher, DP Harris Savides)**
+Why: Institutional dread rendered through fluorescent mundanity — courtrooms, offices, basement archives — where the horror is not what you see but what the system allows. Savides' desaturated greens and yellows, his commitment to practicals as key sources, and the patient wide framing that lets architecture oppress the figures. This documentary should feel like evidence, not spectacle.
+
+**Film 2: *Papillon* (1973, dir. Franklin J. Schaffner, DP Fred J. Koenekamp)**
+Why: The source material's own cinematic treatment — jungle rot rendered in overexposed tropical whites, stone cells in absolute shadow, the Atlantic as a grey-green void. We honor the visual grammar of the '73 film while subverting it: every iconic image the audience remembers (the cliff jump, the shark rescue) must be rendered with the cold clarity of documentary correction, not mythic warmth.
+
+## 3. Color Grade
+
+### Primary Palette
+- Dominant: Desaturated institutional olive, colonial off-white, oxidized iron brown
+- Accent: Dried-blood burgundy (courtroom), antiseptic pale green (hospital), Atlantic gunmetal blue (ocean sequences)
+- Skin tones: Warm but suppressed — mannequin surfaces rendered in matte ivory with amber undertones, never porcelain-white
+
+### Per-Location Grading Rules
+
+| Location | Grade |
+|----------|-------|
+| ANDRE_BOURON_HOSPITAL_WARD | Antiseptic green-white pushed toward yellow in shadows; highlights clipped to simulate overexposed tropical daylight through windows |
+| CARACAS_RESTAURANT | Warm amber-gold midtones, deep mahogany shadows; the only location permitted genuine warmth |
+| PALAIS_DE_JUSTICE_COURTROOM | Blood-red saturation in fabrics only; skin tones desaturated against the red; overall grade cool-neutral with crimson punctuation |
+| MARTINIERE_BELOW_DECK | Monochromatic sulfur-yellow crush; shadows collapse to pure black; no blue permitted |
+| SAINT_LAURENT_DOCK | Blown-out equatorial white in highlights; shadows olive-brown; sky a flat overexposed grey-white |
+| SAINT_LAURENT_PRISON_CELLS | Stone-grey desaturation; iron-oxide brown in metal elements; shadows absolute black |
+| ILE_SAINT_JOSEPH_SOLITARY | Near-monochrome: stone grey with trace amounts of sickly yellow; deepest blacks in the entire film |
+| CASCADES_FOREST_CAMP | Dark jungle green desaturated 40%; humidity rendered as diffused olive haze in midtones |
+| CARACAS_FRENCH_BOOKSHOP | Muted 1960s warmth: faded tangerine, cream, aged paper yellow |
+| COASTAL_ESCAPE_BOAT | Teal-grey ocean, bleached salt-white on surfaces, sunburnt amber on figures |
+| LEPER_COLONY | Washed-out coastal warmth; sand-white with decay-brown undertones; compassion rendered as faded golden hour without saturation |
+| LA_GUAJIRA_VILLAGE | Warm earth tones — terracotta, sand, dried grass amber — but desaturated 30% to prevent postcard aesthetics |
+| DEVIL_ISLAND_CLIFF | Volcanic black rock against Atlantic grey-green; sky flat overcast; no blue sky permitted |
+| QUICKSAND_SHORE | Brown-grey mudflat monochrome; water a silt-choked amber-brown; sky absent or overcast white |
+| COLONY_SHARK_CHANNEL | Deep cold teal-grey water; institutional stone in background; no warmth anywhere in frame |
+| DOMONT_RETIREMENT_HOME | Modern institutional: flat fluorescent white, linoleum grey-blue, washed-out pastels |
+| ILE_ROYALE_CELL_47 | Split grade: tourist-present golden daylight through stone ruins paired with cold shadow interiors; the contrast between vacation light and prison architecture is the point |
+| MONTMARTRE_MURDER_STREET | Wet cobblestone reflections; sodium-vapor amber on surfaces; deep charcoal shadows; 1930s Paris rendered as noir |
+| COLONY_WATERFRONT_DOCK | Tropical overexposure on dock timbers; shark-channel water cold teal beneath; split warm/cold at the waterline |
+| RIOHACHA_CAPTURE | Dusty Colombian heat: sand-white, khaki, dried earth; shadows warm but shallow |
+| DEVILS_ISLAND_OPEN_WATER | Night ocean: near-black teal with pale moonlight silver on wave crests; minimal visibility |
+| MADRID_DEATHBED | Clinical 1970s hospital: flat cool white, stainless steel grey, flesh tones drained toward grey-pink |
+| COLONY_CHURCH | Interior: dark wood brown and stone grey; single shaft of light permitted (window source); Prodigal Son painting rendered in faded colonial pigments |
+
+### Forbidden Colors
+- Saturated cyan or electric blue — nowhere in the film
+- Neon of any kind
+- Pure white (always off-white, cream, or grey-white)
+- Vivid green — all vegetation desaturated; jungle is olive, not emerald
+- Warm orange unless location-specific (Caracas restaurant, Montmartre sodium vapor)
+- Pink or magenta in any context
+
+## 4. Grain and Texture
+
+No film grain. Clean digital clarity throughout. The texture vocabulary is architectural and material:
+
+- **Stone surfaces**: Render with visible pore texture — laterite, volcanic basalt, colonial limestone. Every wall should feel like you could scrape your palm on it.
+- **Metal**: Oxidized iron, rusted shackle hardware, colonial-era hinges — surface corrosion visible at close range.
+- **Wood**: Tropical hardwood aged by humidity — warped planks, salt-bleached dock timbers, dark chapel pews with worn edges.
+- **Water**: Texture differentiated by location — flat muddy opacity (quicksand shore), deep teal transparency (shark channel), grey-green chop (Atlantic open water), calm amber reflection (river dock).
+- **Fabric**: Period-accurate weave visible in close framing — coarse prison linen, courtroom wool, 1960s cotton dress shirts.
+- **Paper**: Spiral notebook pages show ruled lines, pen indentations, ink spread on cheap pulp stock.
+
+Period accuracy: 1930s–1940s colonial French Guiana architecture must show tropical decay — peeling plaster revealing laterite brick, moss on stone, humidity stains on ceilings. 1960s Caracas must feel post-war prosperous but aging. 2005 Domont must feel institutional-modern and antiseptic. Present-day Île Royale must show preserved ruins — tourist-cleaned stone with visible age.
+
+## 5. Contrast
+
+- **Shadow depth**: Deep. Shadows in prison interiors (Saint-Laurent cells, Île Saint-Joseph solitary, Martinière below-deck) crush to near-black with minimal detail recovery. The system swallows people; the shadows should swallow the frame.
+- **Highlight control**: Tropical exteriors permit blown highlights in sky and direct sunlight zones — this is period-accurate to equatorial photography. Interior highlights remain controlled; no blown practicals.
+- **Contrast ratio by location type**:
+  - Prison interiors: 8:1 or higher. Punishing contrast. Faces half-lit, half-consumed.
+  - Hospital ward: 4:1. Even but flat. The comfort of the ward is rendered as visual monotony.
+  - Courtroom: 6:1. Dramatic but legible. The red must read clearly.
+  - Ocean/exteriors: 5:1. Natural but not gentle. The sun is an adversary.
+  - Caracas interiors: 3:1. Softest contrast in the film. Comfort and complicity.
+  - Domont retirement home: 2:1. Flattest contrast. Modern fluorescent mundanity. The real stories told under the worst light.
+  - Present-day ruins: 4:1. Tourist-accessible light meeting institutional shadow.
+
+## 6. Depth of Field
+
+- **Wide establishing shots** (exteriors, architecture): Deep focus, f/8–f/11 equivalent. Everything sharp from foreground rubble to background treeline. The environment is a character; it must be fully legible.
+- **Medium shots** (figures in space): Moderate depth, f/4–f/5.6 equivalent. Figures sharp, background architecture present but softening. The institution looms but doesn't compete with the human subject.
+- **Close-ups** (hands writing, objects, carved names): Shallow, f/2–f/2.8 equivalent. Notebook pages, shackle hardware, stone carvings isolated from surroundings. The detail is the evidence.
+- **Courtroom gallery and crowd shots**: f/5.6. Mid-depth. Faces in the gallery should be present but not individuated — they are audience, not characters.
+- **Ocean sequences**: Deep focus always. The water's scale and threat must be fully rendered — no soft-focus romanticism of the sea.
+- **Solitary confinement**: Ultra-shallow, f/1.4 equivalent, even on wides. Only the figure or a single architectural element in focus. Everything else dissolves into black. Isolation rendered optically.
+
+## 7. Aspect Ratio
+
+**Primary: 2.39:1 anamorphic** — used for all scenes depicting the penal colony, ocean escapes, courtroom drama, and any location where institutional or natural scale oppresses the figure. The horizontal frame emphasizes the vastness that traps.
+
+**Secondary: 16:9** — used exclusively for:
+- CARACAS_RESTAURANT — the domestic, comfortable scale of the con man at work
+- CARACAS_FRENCH_BOOKSHOP — intimate retail space
+- DOMONT_RETIREMENT_HOME — modern institutional banality; the narrower frame matches the shrunken world of a 104-year-old man
+- MADRID_DEATHBED — clinical intimacy of the death scene
+
+**Transition rule**: When cutting from 16:9 (Caracas comfort) to 2.39:1 (colony brutality), the aspect ratio shift itself is a visual argument — the world expands to show what Charrière stole from.
+
+| Location Type | Ratio |
+|---------------|-------|
+| Prison interiors | 2.39:1 |
+| Colony exteriors | 2.39:1 |
+| Ocean / coastal | 2.39:1 |
+| Courtroom | 2.39:1 |
+| Caracas interiors | 16:9 |
+| Domont retirement home | 16:9 |
+| Madrid hospital | 16:9 |
+| Present-day tourist ruins | 2.39:1 |
+| Church interior | 2.39:1 |
+
+## 8. Lighting Moods Table
+
+| Location Tag | Mood Tag | Key Source | Quality Description |
+|---|---|---|---|
+| ANDRE_BOURON_HOSPITAL_WARD | clinical_tropical | Overexposed daylight through tall louvered colonial windows with no glass, acting as a broad key from frame-right | Hard equatorial sun diffused through wooden louver slats creating striped shadow patterns across whitewashed walls and iron bed frames; no fill — shadow side of figures falls to olive-green ambient bounce off painted concrete floors; ceiling fans cast slow-moving shadow interruptions; practical source: glass kerosene lanterns on wooden side tables for night scenes adding warm amber point sources against the cool green-white daylight; color temperature split: 6500K daylight key vs. 2200K kerosene practicals; falloff steep — three feet from window, luminance drops 70% |
+| CARACAS_RESTAURANT | warm_complicit | Overhead wrought-iron chandeliers with exposed filament bulbs (2400K tungsten) casting warm pools of amber-gold light downward onto dark wood tables | Warm tungsten key from above creating defined circles of light on tabletops with deep mahogany shadows between tables; fill from indirect bounce off cream-colored plaster walls providing 2:1 fill ratio; practicals: votive candles in amber glass holders on each table adding localized warm flicker at face level; background: warm-white fluorescent tubes behind a wooden bar back-bar, slightly cooler than the dining room (3200K), creating subtle depth separation; shadow quality soft-edged from multiple overhead sources; falloff gradual — the room feels enveloping, conspiratorial, comfortable; the lighting of a man telling stories to friends |
+| PALAIS_DE_JUSTICE_COURTROOM | judicial_blood | Tall arched windows (north-facing, overcast Parisian daylight, 5800K) providing cool directional key from above-left, raking across blood-red judicial draperies | Hard overcast daylight streaming through arched courtroom windows creating defined shaft patterns across the chamber; no electric fill — shadow side drops to deep burgundy-black as red fabric absorbs all bounce light; the red draperies, rugs, and judicial robes act as giant negative fill, pulling warmth from shadows and replacing it with a blood-tinted darkness; practical sources: brass gas-converted-to-electric wall sconces with frosted glass providing minimal 2800K amber accents along stone walls; gallery lit only by spill — faces in the public seats are 3 stops under key; defendant's dock receives direct window shaft like a spotlight; falloff dramatic — from window shaft to gallery is a 5-stop drop |
+| MARTINIERE_BELOW_DECK | suffocation | Single overhead caged incandescent work lamp (2200K, bare filament behind wire cage) swinging with the ship's roll, casting moving shadows | Harsh single-point overhead source swinging on a chain, creating oscillating shadow patterns across stacked wooden cage partitions and human figures pressed shoulder to shoulder; no fill whatsoever — shadow side is absolute black; men appear and disappear as the lamp swings; practical sources: none — all other light blocked by deck above; occasional thin blade of daylight penetrating through plank gaps overhead, 6000K, creating razor-thin bright lines across bodies; color temperature: sick 2200K tungsten yellowed further by sulfur residue on the lamp housing; shadow quality hard-edged, moving, claustrophobic; steam from the hold creates volumetric haze catching the swing-lamp in visible shafts; falloff total within three feet of lamp center |
+| SAINT_LAURENT_DOCK | equatorial_arrival | Unobstructed equatorial sun directly overhead (12,000+ lux, 5600K midday tropical) acting as a top-down key with no directional angle | Brutal overhead noon sun creating deep black eye-socket shadows on figures (raccoon lighting), minimal shadow length on dock timbers; no fill except ground bounce off bleached wooden dock planks providing harsh upward fill that flattens facial planes; river surface acts as a secondary reflector throwing shimmering ripple patterns onto hull and dock pilings; practical sources: none — this is raw uncontrolled daylight; atmospheric haze from river humidity creates a 15% diffusion layer softening distant treeline while foreground remains hard-lit; color temperature: 5600K overhead shifting to 6500K in shadow (sky fill); falloff: none — the light is everywhere, inescapable, the opposite of the ship they just left |
+| SAINT_LAURENT_PRISON_CELLS | institutional_darkness | Single barred window opening high on stone wall (3 feet by 1 foot) providing a hard shaft of attenuated daylight as the only source | Narrow daylight shaft entering through high barred aperture, casting iron-bar shadow patterns across stone floor and opposite wall; no fill — cell walls are dark laterite stone that absorbs rather than bounces; figure illumination depends entirely on position relative to the window shaft: in the shaft, harsh crosslight revealing texture; outside the shaft, near-silhouette; practical sources: none in cells; corridor has wall-mounted kerosene flame lanterns (2000K) visible through door grating, adding faint amber backlight at floor level; shackle hardware catches specular highlights from window shaft; iron rod at floor level creates defined shadow line; falloff extreme — 90% luminance drop from window shaft to opposite wall |
+| ILE_SAINT_JOSEPH_SOLITARY | madness | Zero architectural light sources — complete darkness as designed by the system | Near-total darkness. The only illumination: a knife-edge of daylight (6000K) entering beneath a solid iron cell door, illuminating approximately eight inches of stone floor and nothing else; figure exists as a shape sensed rather than seen — rim light from door-gap catching the edge of a shoulder, a knee, the curve of a skull; no fill, no practicals, no bounce — the walls are close-set rough stone painted dark and absorbing everything; in rare moments when the door slot opens for food delivery, a brief harsh rectangle of corridor light (kerosene amber, 2200K) slashes across the figure and disappears; shadow quality: infinite — shadow IS the environment; color temperature: irrelevant in darkness; the psychological instruction is that light is a visitor, not a resident |
+| CASCADES_FOREST_CAMP | jungle_institutional | Filtered tropical daylight through triple-canopy jungle overhead creating dappled green-shifted illumination (5800K daylight filtered through chlorophyll to approximately 5200K with green color shift) | Diffused canopy-filtered daylight entering from above through gaps in corrugated tin roofing and surrounding tree cover, creating irregular patches of direct sun amid broad areas of green-shifted ambient; no artificial fill — ambient jungle light provides omnidirectional soft green wash at approximately 3 stops under direct sun patches; practical sources: kerosene hurricane lanterns on wooden posts providing warm amber (2200K) point sources at eye level, their light competing with but losing to the dominant green daylight; shadow quality: soft-edged from canopy diffusion but complex — overlapping leaf patterns create organic texture on every surface; humidity renders the air slightly volumetric; wooden structures show hard-edge shadows only where direct sun gaps penetrate; falloff moderate — the canopy creates a naturally compressed dynamic range |
+| CARACAS_FRENCH_BOOKSHOP | literary_warmth | Recessed ceiling-mounted fluorescent tubes (4100K cool white) behind translucent acrylic panels providing flat overhead key across the retail space | Even overhead fluorescent wash creating shadowless commercial illumination on book displays and shelving; fill provided by light bounce off cream-painted walls and polished wooden shelving; practical sources: brass desk lamp (2800K tungsten, green glass shade) at the cashier counter providing a localized warm accent; window display area backlit by afternoon Caracas daylight (5200K) filtering through window signage; books on shelves create their own micro-shadows — spines and edges catching overhead light while shelf interiors fall dark; color temperature: clinical 4100K overhead with 2800K desk-lamp warmth at counter creating a two-zone temperature split; falloff minimal — the space is designed to be evenly lit, commercially functional, unremarkable |
+| COASTAL_ESCAPE_BOAT | salt_exposure | Unobstructed ocean sun (5600K) reflecting off water surface below, creating dual-source lighting: direct overhead key plus reflected ocean fill from below | Hard overhead tropical sun with secondary ocean-bounce creating unusual under-fill that illuminates faces from below (water-reflected key), reducing normal shadow patterns and creating an unsettling flat brightness; no architectural fill — open ocean provides no surfaces except the boat hull; practical sources: none; reflected light off salt-crusted boat timbers adds specular micro-highlights; color temperature: 5600K direct sun plus 6200K sky-bounce from water surface; at dawn/dusk: 3200K golden light across flat water with long shadows from boat gunwales; salt spray in air creates natural diffusion softening distant horizon; falloff: none during day — total exposure with no shade; at night: moonlight only (7500K cool silver) with black water absorbing everything below the waterline |
+| LEPER_COLONY | compassionate_decay | Late-afternoon Caribbean sun (4800K, golden hour approach) entering at low angle through gaps in deteriorating palm-thatch roofing and open-sided shelter structures | Low-angle warm daylight penetrating weathered structures at 15–20 degrees above horizon, creating long amber shafts across packed-earth floors and catching airborne dust; fill provided by warm sky-bounce off sand and light-colored coral stone; practical sources: small cooking fires (1800K deep amber-orange) providing localized ground-level warmth; kerosene tin-can lanterns at head height; shadow quality: long, warm-edged, suggesting end-of-day respite; the lighting is the warmest in any colony-adjacent location — the compassion of the lepers rendered as golden light that the prison system never provides; color temperature: 4800K key shifting to 3200K in fire-lit areas; falloff gentle — the open-sided structures allow light to wrap around figures |
+| LA_GUAJIRA_VILLAGE | earth_refuge | Unfiltered coastal desert sun (5600K) reflecting off white sand and light-colored adobe/wattle structures providing extreme ambient bounce | High-contrast desert-coastal light: hard overhead sun with powerful ground-bounce off white sand creating 1:2 fill ratio from below; structures cast hard geometric shadows with sharp edges on packed sand; practical sources: small fire pits for cooking (1800K), visible at twilight; woven-grass shade structures create patterned shadow on figures beneath — geometric lattice shadows from woven materials; color temperature: 5600K shifted warm by sand reflection to approximately 5200K in ambient areas; wind-blown sand particles create subtle atmospheric diffusion; falloff moderate — shade structures provide 2-stop relief from direct sun |
+| DEVIL_ISLAND_CLIFF | terminal_exposure | Hard Atlantic overcast (6500K flat grey sky) providing directionless diffused key from above with no warmth | Flat overcast sky creating diffused but cold top-light on volcanic black rock; no fill — the dark basalt absorbs all bounce; ocean spray catching whatever light exists as bright particulate in the air; practical sources: none — this is raw exposed geology; the sky is the only source and it provides no modeling, no drama — just flat cold revelation of the cliff edge and the void below; color temperature: 6500K grey shifting colder toward the horizon; wave foam provides the only bright element in frame — white water against black rock against grey sky; shadow quality: soft from overcast but deep in rock crevices where no sky reaches; falloff: the cliff face itself creates total falloff — above the edge is grey light, below is black void |
+| QUICKSAND_SHORE | consumption | Pre-dawn or heavy overcast (6800K cool grey) — diffused flat light with no directional source, rendering the mudflat as a featureless tonal gradient | Flat cold ambient light from overcast or pre-dawn sky creating minimal shadow and minimal depth cues — the visual equivalent of the quicksand itself, where ground and water and sky merge into a continuous grey-brown field; no fill needed or possible — the environment is a single reflective surface of wet silt; practical sources: none; the only light differentiation comes from water surface reflections — standing water mirrors the grey sky while mud absorbs; color temperature: 6800K cool grey; wave foam provides occasional white accent; falloff: none perceptible — the flatness is the point; depth is the enemy; the frame should feel like it has no ground plane |
+| COLONY_SHARK_CHANNEL | ritual_disposal | Early morning tropical light (5400K) with low mist on water surface creating natural diffusion layer between dock and channel | Low morning sun (15 degrees above horizon) raking across water surface and catching mist layer hanging two feet above the channel, creating a visible atmospheric band between the dock and the water; dock timbers lit from the side with hard shadow; water surface alternates between specular sun-reflection (blinding highlights) and deep teal-black absorption; no fill on figures — dock structure provides overhead shade creating silhouette conditions; practical sources: none; the sharks' dorsal fins catch specular highlights when breaking surface; institutional stone walls in background lit flat by morning sun; color temperature: 5400K warming as sun climbs; falloff steep from sun-side of dock to shadow-side — figures loading wheelbarrows are half-lit, half-consumed |
+| DOMONT_RETIREMENT_HOME | fluorescent_truth | Recessed 2x4 fluorescent troffer panels behind frosted acrylic diffusers in a dropped acoustic-tile ceiling, providing flat 4100K cool-white wash across the common room | Even overhead fluorescent wash with no shadow modeling — the flattest, most truthful, most unflattering light in the entire film; fill: omnidirectional bounce off linoleum floors and light-colored walls creates a shadowless environment; practical sources: television screen in corner adding flicker and cool blue accent (6500K); window providing grey Parisian daylight (5800K overcast) as secondary side source; furniture and medical equipment cast minimal shadow under the overhead wash; color temperature: 4100K with slight green spike from fluorescent phosphors; the institutional flatness of this light is a deliberate contrast — the most extraordinary stories told under the most ordinary illumination; falloff: none — the room is engineered for even coverage, the visual vocabulary of managed end-of-life care |
+| ILE_ROYALE_CELL_47 | memorial_split | Combination of present-day tropical tourist daylight entering through ruined cell walls (gaps in masonry, collapsed roof sections) at 5600K, competing with deep architectural shadow in intact cell portions | Split lighting: direct Caribbean sun entering through collapsed sections of cell wall and ceiling creating hot patches of golden-white light (5600K) on stone floor where the carved name is visible, while intact cell walls and ceiling maintain deep cool shadow (open shade at 7000K); fill from sky-bounce through open roof sections provides moderate ambient in transition zones; practical sources: none — the ruin is unlit; tourists visible in background may carry phone screens providing cool point-source accents; the carved name on the stone floor sits precisely at the boundary between sunlight and shadow — half-illuminated, half-in-darkness; shadow quality: hard-edged where direct sun meets intact stone, soft where sky-fill wraps through open sections; falloff follows architectural decay — where the building is broken, light enters; where it holds, darkness remains |
+| MONTMARTRE_MURDER_STREET | noir_sodium | Sodium-vapor street lamps (2100K deep amber) mounted on cast-iron lamp posts providing hard overhead pools of amber light on wet cobblestones | Hard overhead sodium-vapor pools creating isolated circles of deep amber light on rain-wet cobblestone with near-black gaps between lamp posts; wet stone surface acts as specular reflector, doubling every light source as a reflected smear on the ground; no fill between lamp pools — figures crossing between lights appear and disappear; practical sources: interior light spilling through ground-floor windows and doorways (2800K warmer tungsten) providing occasional side-fill rectangles on the street; distant Sacré-Cœur visible as a faint cool shape against dark sky; shadow quality: hard-edged under lamps, dissolving to nothing between them; color temperature: 2100K sodium dominant with tungsten window-spill providing slightly warmer accent; this is 1930s Paris as noir — the murder happens between the pools of light |
+| COLONY_WATERFRONT_DOCK | institutional_waterfront | Mid-morning tropical sun (5500K) providing hard directional key from above-right across wooden dock structures and stone institutional buildings | Hard tropical sun casting defined shadows from dock posts, pier structures, and stone building facades across worn timber decking; water surface provides powerful reflected fill from below (approximately 1 stop under key); practical sources: none — open institutional waterfront; stone building walls provide neutral bounce fill on shadow side of dock structures; swimming area delineated by wooden posts — their shadows create a grid pattern on water surface; color temperature: 5500K direct sun, 6200K sky-fill in shadow areas; the water itself shifts from warm shallow turquoise near shore to deep cold teal at depth — the color temperature of the water tells you where the sharks are; falloff moderate — dock shade provides 2-stop relief |
+| RIOHACHA_CAPTURE | dust_authority | High afternoon Colombian sun (5600K) through atmospheric dust haze creating slightly diffused but still hard directional key from above | Hard tropical sun slightly softened by airborne dust creating a 15% natural diffusion; ground-bounce off pale dirt roads and whitewashed building walls provides strong 1:1.5 fill ratio; practical sources: none — exterior daylight scene; shadow quality: defined edges but slightly soft from atmospheric haze; building facades create shade zones with 2-stop drops; color temperature: 5600K shifted slightly warm (5400K) by dust; awnings and overhangs create horizontal shadow bands across building fronts; the light is administrative, functional, the light of capture and bureaucracy; falloff gradual through dust haze |
+| DEVILS_ISLAND_OPEN_WATER | nocturnal_drift | Moonlight (7500K cold silver-blue) reflecting off ocean surface as primary source, with no secondary fill | Cold moonlight providing minimal top-down illumination on ocean surface — wave crests catch silver-blue specular highlights while troughs fall to absolute black; figures on coconut rafts illuminated only by moon-bounce off surrounding water, creating cold under-fill with no overhead key; no practical sources; stars provide negligible but visible point-source pattern in sky; salt spray catches moonlight as brief bright particulate near the surface; color temperature: 7500K cold blue-silver; the water is black beneath the surface — only the skin of the ocean is visible; shadow quality: irrelevant — darkness is the default state and light is the exception; falloff immediate — a figure six feet from camera would lose definition |
+| MADRID_DEATHBED | clinical_terminus | Overhead recessed fluorescent fixture (4000K neutral white) behind frosted panel directly above hospital bed, supplemented by window-filtered Madrid daylight | Flat overhead fluorescent key directly above the bed creating even clinical illumination on the patient; Madrid daylight through curtained window providing soft directional fill from frame-left (5200K, diffused through white curtain fabric); practical sources: bedside medical monitor providing faint green-blue screen glow; IV drip stand chrome catching specular overhead reflection; color temperature: 4000K overhead merging with 5200K window-fill creating neutral clinical blend; shadow quality: minimal under overhead fluorescent but soft directional shadow from window source adding slight modeling; this is 1973 hospital lighting — less advanced than modern, slightly warmer fluorescent phosphors, slightly more human than contemporary ICU; falloff minimal — the room is small and surfaces are light-colored |
+| COLONY_CHURCH | false_redemption | Single source: daylight entering through a small arched window (unglazed or simple glass) above the altar, creating a shaft of warm light (5200K, late afternoon tropical sun filtered through dust) onto the altar area and the Prodigal Son painting | Narrow shaft of warm afternoon light entering through small arched window, illuminating the altar zone and the Prodigal Son painting while leaving pews and congregation area in deep shadow; dark tropical hardwood pews absorb all bounce — fill in the body of the church is nearly zero; practical sources: altar candles (1900K) providing minimal warm flicker accents that barely register against the window shaft; stone walls and columns remain in shadow, visible only as volumetric shapes; the Prodigal Son painting receives the only direct illumination — its faded colonial pigments visible in the shaft; color temperature: 5200K window shaft, 1900K candle accents; shadow quality: hard-edged shaft with volumetric dust, soft darkness everywhere else; falloff extreme — from illuminated painting to nearest pew is a 4-stop drop; the redemption promised by the painting is rendered as a narrow, unreliable shaft of light in an otherwise dark room |
+
+## 9. Figure Rules
+
+### Mannequin Standard
+All human figures are **white featureless 3D-rendered mannequins with smooth blank heads and no facial features** — no eyes, no nose, no mouth, no ears, no hair texture. Head surfaces are smooth, continuous, and matte. Mannequin material: matte off-white polymer with subtle warm ivory undertone matching the period's colonial aesthetic.
+
+### Hand Language
+- Hands are smooth mannequin appendages with defined finger separation but no fingerprints, no knuckles, no nail detail
+- Hands must always be attached to full figures — **no disembodied hands, no floating hands, no hands-only compositions**
+- Figures must be shown in full or from mid-thigh up minimum
+- Writing hands: show full figure seated at table with notebook, pen held in natural writing grip
+- Gripping hands (railings, ropes, coconut husks): show full arm and torso context
+
+### No-Facial-Feature Rules
+- No suggestion of expression through head tilt alone — expression is communicated through **body posture, hand position, and spatial relationship to environment**
+- No light modeling that implies facial features (no nose shadow, no cheekbone highlight, no eye-socket darkness)
+- Head surfaces remain uniformly smooth under all lighting conditions
+- Silhouette shots permitted — the blank head reads as a powerful graphic element against backlight
+
+### Wardrobe Era
+- **1930s–1940s penal colony**: Coarse linen prison uniforms — collarless tunic and drawstring trousers in faded off-white/grey; bare feet or crude leather sandals; horizontal-stripe uniforms for punishment detail; guards in khaki colonial uniforms with pith helmets
+- **1931 Paris courtroom**: Charrière in dark navy tailored three-piece suit with white dress shirt and pale-blue bow tie; lawyers in black robes; judges in blood-red robes with ermine trim; gallery women in cloche hats, silk dresses, pearls
+- **1930s Montmartre**: Dark overcoats, flat caps, collarless shirts — Parisian underclass
+- **1960s Caracas**: Short-sleeve cotton guayabera shirts, tan trousers, leather shoes — Latin American middle-class comfort
+- **1967 bookshop**: Same 1960s Caracas wardrobe
+- **1973 Madrid**: Hospital gown, white bedsheets
+- **2005 Domont**: Cardigan sweater over collared shirt, flannel trousers, slippers — elderly French civilian
+- **Hospital nursing assistant**: White cotton tunic and trousers, practical shoes — colonial medical orderly uniform
+- **Leper colony residents**: Ragged remnants of civilian clothing, bandaged extremities
+- **La Guajira indigenous**: Minimal period-appropriate garments — woven cotton wraps, no stereotyping, no costume
+
+## 10. Environment Consistency Rules
+
+### ANDRE_BOURON_HOSPITAL_WARD (Recurring — appears in opening, mid-section, and thematic returns)
+**Architecture phrase** (copy verbatim): "Whitewashed colonial hospital ward with tall louvered windows without glass, cast-iron bed frames in rows on polished concrete floors, wooden ceiling fans on long rods, kerosene lanterns on wooden side tables, tropical vegetation visible through open louvers"
+**Lighting phrase** (copy verbatim): "Hard equatorial sun diffused through wooden louver slats creating striped shadow patterns on whitewashed walls, kerosene lanterns providing warm amber point sources, ceiling fan shadows rotating slowly across beds"
+
+### CARACAS_RESTAURANT (Recurring — writing scenes, storytelling)
+**Architecture phrase**: "Dark wood Venezuelan restaurant with wrought-iron chandeliers, exposed filament bulbs, cream plaster walls, wooden bar with glass-bottle back-bar, small round tables with amber glass votive candle holders, tile floor in terracotta geometric pattern"
+**Lighting phrase**: "Warm tungsten chandeliers casting amber-gold pools on dark wood tables, votive candle flicker at face level, cream wall bounce providing soft fill, mahogany shadows between tables"
+
+### SAINT_LAURENT_PRISON_CELLS (Recurring — multiple prison sequences)
+**Architecture phrase**: "Narrow stone cell with laterite walls, single barred window aperture high on the wall (three feet by one foot), iron rod running the length of the floor for shackle attachment, heavy wooden door with iron-grate viewing slot, no furniture except stone sleeping shelf"
+**Lighting phrase**: "Single shaft of attenuated daylight through high barred aperture casting iron-bar shadow patterns across stone floor, no fill, kerosene corridor lanterns visible through door grating as faint amber backlight"
+
+### ILE_SAINT_JOSEPH_SOLITARY (Recurring — multiple solitary confinement references)
+**Architecture phrase**: "Cramped stone solitary cell with close-set rough walls painted dark, solid iron door with narrow slot at floor level, no window, no furniture, stone floor worn smooth by pacing"
+**Lighting phrase**: "Near-total darkness, knife-edge of daylight beneath solid iron door illuminating eight inches of stone floor, occasional rectangle of amber corridor light when door slot opens"
+
+### COLONY_SHARK_CHANNEL (Recurring — body disposal, shark references)
+**Architecture phrase**: "Narrow tidal channel between Salvation Islands with institutional stone dock walls, worn timber decking, wooden wheelbarrow ramps leading to water's edge, deep teal-black water with visible current, stone institutional buildings in background"
+**Lighting phrase**: "Low morning sun raking across water surface through mist layer, dock timbers hard-lit from side with deep shadow underneath, water alternating between specular sun-reflection and deep teal-black absorption"
+
+### DEVIL_ISLAND_CLIFF (Recurring — mythic escape sequence)
+**Architecture phrase**: "Raw volcanic basalt cliff edge overlooking Atlantic Ocean, no walls or fencing, jagged black rock surfaces with sparse scrub vegetation, sea spray visible as mist at cliff base, grey-green ocean extending to flat horizon"
+**Lighting phrase**: "Flat overcast sky providing directionless cold top-light on black volcanic rock, no bounce from dark basalt, wave foam as the only bright element against black rock and grey sky"
+
+### ILE_ROYALE_CELL_47 (Recurring — present-day memorial/tourist)
+**Architecture phrase**: "Partially collapsed stone prison cell with sections of wall and roof missing, tropical vegetation growing through cracks, carved name visible in stone floor, tourist-maintained pathway through ruins, Caribbean sky visible through collapsed ceiling"
+**Lighting phrase**: "Split lighting: direct Caribbean sun through collapsed wall sections creating hot golden-white patches on stone floor, deep cool shadow in intact cell portions, carved name at the boundary between light and shadow"
+
+### COASTAL_ESCAPE_BOAT (Recurring — multiple escape sequences)
+**Architecture phrase**: "Crude open wooden boat with salt-crusted timber gunwales, no deck — exposed hull ribs, rough-hewn oars, no sail or motor, Caribbean ocean extending in all directions, no land visible"
+**Lighting phrase**: "Unobstructed ocean sun reflecting off water creating dual-source lighting — overhead key plus reflected under-fill from ocean surface, salt spray creating natural diffusion on horizon"
+
+## 11. Style Lock Line
+
+
+Saturated vivid color — never muted, never desaturated, never washed out. Colors true to their light sources: amber reads rich amber, fluorescent reads green-white, daylight reads warm natural gold. Clean digital render — no film grain, no noise, no lens flare, no bloom, no chromatic aberration.
+
+## Universal Rendering Rules
+
+These rules are identical across ALL projects. Never modify per-project.
+
+### Style Lock Line
+Saturated vivid color — never muted, never desaturated, never washed out. Colors true to their light sources: amber reads rich amber, fluorescent reads green-white, daylight reads warm natural gold. Clean digital render — no film grain, no noise, no lens flare, no bloom, no chromatic aberration.
+
+### Surface Quality
+Smooth 3D surfaces on all figures and architecture.
+
+### Figure Rendering
+All figures are white featureless 3D rendered mannequins with smooth blank heads and no facial features. Full wardrobe on every figure. Anatomically correct proportions. Era-appropriate wardrobe rendered with material-accurate fabric texture.
+
+### Figure Motion (Video)
+Figures move with natural human body language — realistic weight, posture, and gesture. Heads remain solid blank white shapes throughout.

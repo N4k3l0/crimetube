@@ -1,0 +1,273 @@
+{
+  "locations": [
+    {
+      "tag": "ITALIAN_HIGHWAY_SHOULDER",
+      "name": "Italian Highway Shoulder — A14 motorway corridor, 2026",
+      "description": "A two-lane asphalt highway with faded white lane markings and a wide gravel shoulder bordered by a corrugated steel Armco barrier. The road surface is dark grey bitumen with shallow rain grooves. A refrigerated box truck (white cab, silver insulated trailer) sits on the shoulder with its engine off. Beyond the barrier, a shallow drainage ditch runs parallel, backed by a low scrub embankment of dry grass and sparse olive trees. A green highway sign on a galvanized steel post stands fifty metres ahead. The shoulder is flat compacted gravel and dirt, roughly three metres wide.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "refrigerated box truck",
+        "Armco steel barrier",
+        "green highway sign",
+        "gravel shoulder",
+        "zip ties"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Asphalt reads dark grey. Gravel shoulder reads pale tan-brown. Armco barrier reads silver galvanized steel. Truck cab reads white, trailer reads silver insulated panel. Olive trees read muted grey-green. Highway sign reads dark green with white text. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight": "Warm afternoon Mediterranean sun. Asphalt reads warm dark grey. Gravel catches golden highlights. Silver trailer reflects bright sky. Olive trees read warm grey-green. Long shadows from the truck across the shoulder.",
+          "sodium_night": "Harsh orange from highway sodium lamps pooling on asphalt. Silver trailer catches amber highlights. Gravel reads warm orange-tan in the pools, dark between."
+        }
+      }
+    },
+    {
+      "tag": "NAVCIS_OFFICE_COVENTRY",
+      "name": "NAVCIS Office — Dawber's windowless workspace, Coventry",
+      "description": "A small rectangular office with no windows, roughly four metres by five metres. Walls are off-white painted plasterboard with visible scuff marks near the door frame. The floor is grey industrial carpet tile, worn at the desk chair path. A heavy grey steel desk dominates the centre, stacked with manila folders, printed spreadsheets, and a dual-monitor desktop computer. A corkboard on the rear wall is pinned with incident photos, printed maps of European motorway networks, and coloured push-pins. A grey metal filing cabinet stands against the left wall, three drawers deep, top drawer slightly ajar. A single swivel office chair with frayed black fabric sits at the desk. The ceiling is drop-tile acoustic panels with recessed fittings.",
+      "time_of_day": "varies",
+      "props": [
+        "grey steel desk",
+        "dual monitors",
+        "manila case folders",
+        "corkboard with incident photos",
+        "motorway maps",
+        "metal filing cabinet",
+        "swivel chair",
+        "printed spreadsheets"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Walls read off-white with scuff marks. Carpet tile reads grey. Steel desk reads institutional grey. Manila folders read golden-tan. Monitor screens read dark with blue-white display glow. Corkboard reads warm brown with colored pins. Filing cabinet reads grey metal. Chair fabric reads faded black. Mannequin surfaces read cool pale ivory.",
+        "light_response": {
+          "fluorescent": "Dominant flat cool-white from recessed ceiling panels. Walls read flat pale. Grey desk reads neutral. Manila folders read washed-out tan. No warmth — institutional fluorescent throughout."
+        }
+      }
+    },
+    {
+      "tag": "EUROPEAN_ROADSIDE_LAYBY",
+      "name": "Roadside Lay-by — unmonitored European truck stop",
+      "description": "A wide asphalt pull-off strip adjacent to a two-lane highway, approximately eighty metres long and fifteen metres deep. The surface is cracked dark tarmac with oil stains and pooled rainwater in shallow depressions. Three to four curtain-sided lorries are parked nose-to-tail, their canvas side panels taut between aluminium rails, tensioning straps hanging at intervals. A single rusted litter bin stands at the far end near a weedy grass verge. No perimeter fence, no booth, no CCTV poles. Beyond the verge, flat agricultural fields extend to the horizon. A faded blue parking sign with a white P is bolted to a single steel post at the entrance.",
+      "time_of_day": "Night",
+      "props": [
+        "curtain-sided lorries",
+        "tensioning straps",
+        "rusted litter bin",
+        "faded parking sign",
+        "oil-stained tarmac"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Tarmac reads dark charcoal with oil stains. Curtain-side canvas reads off-white to cream. Aluminium rails read silver. Tensioning straps read dark webbing. Parking sign reads faded blue with white P. Grass verge reads dark green. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "night_ambient": "Weak ambient light only — no dedicated lighting. Truck bodies read dark silhouettes against slightly lighter sky. Canvas sides catch faint reflected light from passing vehicles. The darkness is the point — no CCTV, no lamps, no protection."
+        }
+      }
+    },
+    {
+      "tag": "GOVERNMENT_BRIEFING_ROOM",
+      "name": "Briefing Room — UK government committee chamber",
+      "description": "A rectangular conference room approximately ten metres by seven metres with pale oak-veneer panelled walls and a low coffered ceiling. A long rectangular table of dark polished wood seats twelve, with padded navy-blue fabric chairs pushed in around it. At the head of the table, a projection screen on a retractable ceiling mount hangs against the front wall. A small lectern of matching dark wood stands to the left of the screen. The floor is dark blue low-pile carpet. Name placards in acrylic holders sit at each seat. Water carafes and stacked glass tumblers are spaced along the centre of the table. A wall-mounted clock with a white face and black numerals sits above the door.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "long conference table",
+        "navy-blue chairs",
+        "projection screen",
+        "wooden lectern",
+        "name placards",
+        "water carafes",
+        "wall clock"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Oak-veneer panels read warm pale honey. Conference table reads dark polished wood. Chairs read navy-blue fabric. Carpet reads dark blue. Projection screen reads matte white. Lectern reads dark wood. Water carafes read clear glass. Name placards read white with black text. Wall clock reads white face, black numerals. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "fluorescent": "Dominant cool-white from recessed ceiling panels in coffered ceiling. Oak panels read washed pale honey. Dark table catches flat white reflections. Navy chairs read muted blue. Formal, neutral, institutional."
+        }
+      }
+    },
+    {
+      "tag": "DUGNY_LOGISTICS_WAREHOUSE",
+      "name": "Dugny Warehouse — electronics storage facility, north of Paris",
+      "description": "A large single-storey industrial warehouse approximately forty metres wide and sixty metres deep with corrugated steel cladding painted pale grey. The interior has a bare poured-concrete floor with painted yellow forklift lanes. Steel pallet racking runs in parallel rows six levels high, loaded with shrink-wrapped cardboard boxes on wooden pallets. Four rolling bay doors of ribbed galvanised steel line the front loading dock, each roughly four metres wide. The loading dock is a raised concrete platform, knee height, with black rubber bumper pads at each bay. The ceiling is exposed steel truss rafters with corrugated metal decking above. A small glass-fronted security booth with a plywood counter sits just inside the personnel door to the left of the bays. The exterior apron is flat asphalt with painted truck-width guide lines.",
+      "time_of_day": "Night",
+      "props": [
+        "steel pallet racking",
+        "shrink-wrapped pallets of electronics",
+        "rolling bay doors",
+        "rubber dock bumpers",
+        "forklift",
+        "glass security booth",
+        "yellow floor markings"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Concrete floor reads pale grey with yellow forklift lane markings. Steel pallet racking reads industrial dark grey. Shrink-wrapped pallets read translucent plastic over brown cardboard. Bay doors read ribbed galvanized silver. Security booth glass reads transparent with plywood counter inside. Steel truss rafters read dark structural grey. Mannequin surfaces read cool pale white.",
+        "light_response": {
+          "fluorescent": "Dominant cold white from overhead strip fixtures between truss rafters. Concrete reads flat pale grey. Steel racking reads cold silver-grey highlights. Shrink wrap catches sharp reflections. Deep shadows between racking rows.",
+          "night_ambient": "Facility unattended — only security lighting. Faint glow through booth glass. Racking reads as dark silhouettes. The absence of activity is visible in the stillness."
+        }
+      }
+    },
+    {
+      "tag": "FRENCH_HIGHWAY_AMBUSH",
+      "name": "French Highway — convoy hijacking road, rural France",
+      "description": "A straight two-lane asphalt road cutting through flat open farmland, bordered by shallow earth ditches and low hedgerow. The road surface is medium-grey asphalt with white dashed centre lines and solid white edge lines. No overhead signage or gantries in this stretch — only a single reflective chevron sign at a gentle curve two hundred metres ahead. The shoulders are narrow compacted dirt, roughly one metre wide, dropping into the drainage ditch. Wire-and-post agricultural fencing runs along both sides beyond the ditch. The terrain is flat and featureless, winter-bare crop fields extending in all directions.",
+      "time_of_day": "varies",
+      "props": [
+        "two cargo trucks in convoy",
+        "agricultural fencing",
+        "chevron road sign",
+        "earth drainage ditches"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Asphalt reads medium grey. White dashed lines read bright white. Earth ditches read dark brown. Hedgerow reads winter-bare brown branches. Agricultural fencing reads wire-and-post. Crop fields read flat brown winter-bare earth. Chevron sign reads reflective white-red. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight_overcast": "Flat diffused natural light from overcast sky. No harsh shadows. Asphalt reads flat neutral grey. Fields read uniform brown. Everything evenly lit — the flatness of the landscape mirrored in the flatness of the light.",
+          "night_ambient": "Headlights from trucks the only source. Asphalt reads dark with reflective lane markings catching the beams. Hedgerow and fields read black beyond the headlight reach."
+        }
+      }
+    },
+    {
+      "tag": "RURAL_TRANSHIPMENT_POINT",
+      "name": "Transhipment Point — pre-staged rural transfer site, France",
+      "description": "A flat compacted-earth clearing approximately thirty metres square, set back from a narrow rural lane behind a row of bare deciduous trees. The ground is packed brown dirt with tyre ruts and scattered gravel patches. A low corrugated-metal lean-to shelter, open on three sides, stands at one edge — rusted panels, steel pole supports, no walls. Two or three unmarked white box vans are backed up to the clearing edge. Wooden pallets are stacked in loose piles. A chain-link gate on a single steel post marks the entrance from the lane, hanging open. No signage, no structures beyond the lean-to. Beyond the tree line, flat agricultural fields.",
+      "time_of_day": "Night",
+      "props": [
+        "unmarked white box vans",
+        "wooden pallets",
+        "corrugated lean-to shelter",
+        "chain-link gate",
+        "tyre-rutted earth"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Packed earth reads brown with gravel patches. Corrugated lean-to reads rust-brown metal. Steel poles read dark grey. White box vans read pale white. Wooden pallets read rough pale wood. Chain-link gate reads silver wire. Bare trees read dark skeletal branches. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "night_ambient": "Weak ambient only — van headlights and distant glow from the lane. Packed earth reads dark brown. Van bodies read pale shapes in the darkness. Lean-to reads dark rust silhouette. The clearing is lit by what the vehicles bring."
+        }
+      }
+    },
+    {
+      "tag": "A14_MOTORWAY_BLOCKADE",
+      "name": "A14 Motorway — burning vehicle blockade, Italy",
+      "description": "A four-lane divided motorway with a central concrete Jersey barrier separating opposing traffic. The road surface is dark asphalt with reflective cat's-eye studs along lane divisions. Two burning vehicles — a saloon car and a small van — sit diagonally across both lanes, their metal frames blackened and paint blistered. A line of steel spike strips stretches across the remaining lane gap. The roadside barrier is galvanised steel W-beam on concrete posts. Beyond the barrier, a steep grassy embankment drops to flat terrain. An overhead green motorway sign on a steel gantry reads route numbers in white text. Debris — shattered glass, melted rubber fragments, scattered metal — covers the road surface around the burning vehicles.",
+      "time_of_day": "Night",
+      "props": [
+        "burning vehicles",
+        "spike strips",
+        "Jersey barrier",
+        "overhead motorway sign",
+        "shattered glass debris",
+        "armored cash transport van"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Asphalt reads dark charcoal. Jersey barrier reads pale concrete. Burning vehicles read blackened metal with orange flame. Spike strips read dark steel. Glass debris reads scattered reflective fragments. Overhead sign reads green with white text. Armored van reads heavy dark grey. Mannequin surfaces read warm amber-orange in firelight.",
+        "light_response": {
+          "fire": "Dominant warm amber-orange from burning vehicles. Asphalt reads wet amber in the fire light. Jersey barrier catches orange on the near face, dark on the far side. Glass debris reads scattered orange sparks. Everything beyond the fire circle reads black. Smoke reads grey-orange against dark sky."
+        }
+      }
+    },
+    {
+      "tag": "BRADFORD_WAREHOUSE",
+      "name": "Bradford Warehouse — grey-market stolen goods cache, 2021",
+      "description": "A mid-sized brick industrial unit approximately twenty metres wide and thirty metres deep with a single corrugated steel roller door at the front, painted dark green and now rolled fully open. The walls are exposed red-brown brick, aged and sooty, with no windows at ground level and two small fixed-pane windows high on the rear gable wall. The floor is bare poured concrete, cracked and dusty, with oil stains near the entrance. Inside, wooden pallets are stacked in rough rows — some shrink-wrapped, some with torn cardboard boxes revealing golf equipment, shoe boxes, and lawnmower packaging. Deeper in, the stacks are denser and less organised, boxes piled to varying heights. A single steel I-beam runs the length of the ceiling. Cobwebs hang from the upper corners of the walls. The air gap between the roller door and the ceiling header is visible — raw steel lintel, no insulation.",
+      "time_of_day": "Morning",
+      "props": [
+        "wooden pallets of stolen goods",
+        "golf equipment boxes",
+        "Asics shoe boxes",
+        "lawnmower cartons",
+        "eyelash technology pallet",
+        "green roller door",
+        "dust and cobwebs"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Brick walls read aged red-brown, sooty. Concrete floor reads cracked grey with dust. Green roller door reads dark green steel. Wooden pallets read rough pale wood. Cardboard boxes read brown with printed labels. Golf equipment reads mixed metallic. Shoe boxes read branded colors. Cobwebs read translucent grey. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight": "Morning daylight flooding through the open roller door. First half of warehouse reads warm golden — brick glows warm red-brown, dust particles visible in the light shafts. Deeper in, daylight falls off sharply — pallets read dark silhouettes, boxes read muted. The contrast between lit and unlit halves tells the story."
+        }
+      }
+    },
+    {
+      "tag": "US_SENATE_CHAMBER",
+      "name": "US Senate Chamber — Capitol Building, Washington DC",
+      "description": "Semicircular legislative chamber with tiered mahogany desks arranged in a horseshoe facing a raised marble dais. Tall Corinthian columns frame the presiding officer's platform. Walls clad in veined marble with gilded sconces between arched recesses. A visitors' gallery with brass railings runs above.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "microphone at desk",
+        "nameplate",
+        "printed bill document",
+        "water glass"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Mahogany desks read rich dark warm brown. Marble walls read veined cream-white. Columns read pale stone. Gilded sconces read warm gold. Brass gallery railings read polished gold. Leather seats read dark burgundy-brown. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "judicial": "Warm formal overhead from gilded sconces and recessed ceiling fixtures. Mahogany reads rich deep brown with golden highlights. Marble reads warm cream. Brass reads glowing gold. The chamber is warm and authoritative."
+        }
+      }
+    },
+    {
+      "tag": "UK_PARLIAMENT_COMMONS",
+      "name": "House of Commons Chamber — Palace of Westminster, London",
+      "description": "Rectangular debating chamber with opposing rows of green leather benches separated by a central aisle. Carved oak panelling lines the walls to shoulder height, with stone Gothic tracery above. A brass-mounted despatch box sits on the central table between the front benches. The Speaker's carved wooden chair anchors the far end beneath a canopy.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "despatch box",
+        "order paper",
+        "printed bill",
+        "microphone"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Green leather benches read rich deep green. Oak panelling reads warm medium brown. Stone tracery reads pale grey. Despatch box reads brass and dark wood. Speaker's chair reads carved dark oak. Carpet reads dark green. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "judicial": "Warm overhead from ornate ceiling fixtures. Green leather reads rich deep emerald. Oak reads warm golden-brown. Brass on the despatch box catches warm highlights. Stone tracery reads pale against dark wood."
+        }
+      }
+    },
+    {
+      "tag": "TESCO_SUPERMARKET_INTERIOR",
+      "name": "Tesco Supermarket — retail floor, UK",
+      "description": "Wide fluorescent-lit retail aisle with steel-frame shelving units on both sides stacked with boxed consumer goods. Polished linoleum floor with coloured aisle markers. End-cap displays with printed price cards. Overhead signage in Tesco's blue-and-red branding suspended from a flat drop ceiling with recessed strip lighting.",
+      "time_of_day": "varies",
+      "props": [
+        "boxed barbecue grills on shelf",
+        "price labels",
+        "shopping trolley",
+        "barcode scanner"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Steel shelving reads silver-grey. Linoleum floor reads pale with colored aisle markers. Price cards read white with red text. Tesco signage reads blue-and-red. Drop ceiling reads flat white. Boxed goods read brown cardboard with printed labels. Shopping trolley reads silver wire. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "fluorescent": "Dominant bright flat white from recessed strip lighting. Everything evenly lit — no shadows, no drama. Linoleum reads bright. Steel shelving reads flat silver. Price cards read crisp. The retail environment is aggressively neutral."
+        }
+      }
+    },
+    {
+      "tag": "DAWBER_HOME_KITCHEN",
+      "name": "Dawber's Flat — small domestic kitchen, Coventry",
+      "description": "Compact galley kitchen with laminate countertops and painted wood-front cabinets. A tiled splashback behind a stainless-steel sink. A narrow window above the counter. Open shelving holds mismatched crockery. A freestanding fridge-freezer stands at one end against a plaster wall.",
+      "time_of_day": "Evening",
+      "props": [
+        "toaster",
+        "microwave",
+        "slow cooker",
+        "kettle",
+        "mismatched mugs"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Laminate countertops read pale cream. Cabinet fronts read painted white or cream. Tile splashback reads white ceramic. Stainless steel sink reads silver. Fridge-freezer reads white. Mismatched crockery reads mixed colors. Toaster reads chrome. Mannequin surfaces read warm golden ivory.",
+        "light_response": {
+          "incandescent": "Warm amber from ceiling fixture and under-cabinet strip. Laminate reads warm cream. Cabinet fronts glow soft white. Stainless steel catches warm amber reflections. Chrome toaster reads warm gold. Domestic warmth — the one location in the project where the light is kind."
+        }
+      }
+    }
+  ]
+}

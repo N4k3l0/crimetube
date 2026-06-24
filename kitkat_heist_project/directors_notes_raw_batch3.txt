@@ -1,0 +1,238 @@
+{
+  "C15": {
+    "cluster_mood": "Absurdity weaponized — the most powerful legislative body in the world using stolen chocolate as a rhetorical prop, the gap between institutional gravitas and the triviality of what got their attention is the entire point.",
+    "location_overrides": {
+      "US_SENATE_CHAMBER": {
+        "visual_state": "The chamber in mid-session — not packed, not empty, the listless attendance of a routine afternoon. A senator at a mahogany desk with a printed document in hand, microphone live, water glass half-empty. The printed bill document visible on the desk surface, a highlighted passage catching overhead light. The vast semicircular architecture dwarfs the handful of occupied desks — the scale of the room versus the mundanity of the moment.",
+        "camera_philosophy": "Shoot wide and symmetric from the gallery level — the audience looks DOWN on the chamber the way C-SPAN does, formal and detached. Never handheld, never intimate. The architecture should dominate every frame. When cutting to the desk with the bill, use a long 135mm compression shot from across the chamber — the senator is small in the frame, the columns enormous behind them. The visual grammar says: this institution is vast, and what it's discussing is tiny.",
+        "ambient_population": {
+          "description": "Senators seated at scattered mahogany desks, some leaning back, some reading papers, one aide leaning down to whisper to a seated senator. A page in dark suit crossing the floor with documents. Gallery above has sparse visitors seated behind brass railings.",
+          "count_range": [12, 16],
+          "wardrobe": "Dark charcoal and navy suits, white or pale blue dress shirts, conservative ties. Page in matching dark suit. Gallery visitors in business casual — muted colors, no bright clothing.",
+          "placement": "Senators distributed across the horseshoe — clusters of 2-3 occupied desks with empty desks between them. Page mid-stride crossing the floor at right third of frame. Gallery visitors seated in the upper background, visible but not prominent."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide symmetric shot from the visitors' gallery looking down at the full semicircular chamber — mahogany desks arranged in their horseshoe, Corinthian columns framing the marble dais, scattered senators at their desks. The vastness of the architecture against the sparse attendance. Warm gold from gilded sconces catches the marble and brass. The printed bill document is a white rectangle on one desk in the mid-ground, too small to read but visible.",
+        "role": "establish_wide",
+        "narrative_function": "Establishes the absurd scale mismatch — the full weight of the US Senate chamber mobilized over chocolate bars. The architecture says power; the empty desks say nobody cares enough to show up."
+      },
+      {
+        "description": "Tight 100mm shot from across the chamber — a senator's desk surface fills the lower third of frame, microphone stem rising from the left edge, the printed bill document visible with highlighted text, a water glass beside it. Behind and above, out of focus, the massive Corinthian columns and marble walls dissolve into warm golden bokeh. The document is sharp; the institution is a blur.",
+        "role": "object_insert",
+        "narrative_function": "The bill that mentions 400,000 KitKats by name — a legislative document reduced to a marketing footnote. The shallow depth of field isolates the absurdity of the text against the blurred grandeur of the chamber."
+      },
+      {
+        "description": "Medium shot from low angle — a senator at their mahogany desk, microphone close, one hand resting on the printed document, the other gesturing mid-speech. Warm overhead light catches the gilded sconce on the marble wall behind them. The senator's expression is earnest, performative. The nameplate in its acrylic holder is visible at the desk edge.",
+        "role": "character_medium",
+        "narrative_function": "The moment the Senate uses stolen chocolate as a talking point — the earnest delivery against the ridiculous subject creates the dissonance the narrator is describing. This is political theatre, and it needs to look like it."
+      }
+    ],
+    "visual_callbacks": [
+      "C15's wide gallery shot of the Senate chamber — scattered attendance, institutional grandeur deployed for trivial subject matter — visually rhymes with C21's briefing room where Dawber presents to a committee. Same architectural formality, same sparse engagement, same man-versus-institution framing. The comparison: America's Senate and Dawber's committee room produce identical results — nothing."
+    ]
+  },
+  "C16": {
+    "cluster_mood": "The hangover after the party — the world has moved on to the next joke, and Dawber is still here, in the same chair, under the same fluorescent light, knowing exactly what comes next because it's the same thing that always comes next: nothing.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "The office at its most claustrophobic. Dawber's desk is buried under manila folders — more than previous clusters, visibly worse. The dual monitors show spreadsheets with climbing numbers. The corkboard behind him is dense with incident photos and motorway maps, push-pins clustered so tightly they overlap. A printed news article about the KitKat heist is pinned at the edge of the corkboard, slightly askew — the only new addition. The filing cabinet's top drawer is fully open now, folders crammed in. An empty coffee mug sits on a stack of printouts. The overhead fluorescent panel buzzes with flat cool-white light that makes everything look exhausted.",
+        "camera_philosophy": "Locked off, no movement. Shoot on a 50mm from the doorway — Dawber framed dead centre, the walls closing in from both sides. The room should feel like it's shrinking around him. Never go wide enough to give him breathing room. Never go tight enough to make it intimate. Hold him at the distance of institutional surveillance — observed but not helped. The fluorescent light should flatten everything. No shadows, no depth, no escape.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Medium shot from the doorway, 50mm — Dawber seated at his grey steel desk, facing camera, both monitors flanking him like blinders. Manila folders stacked high on both sides of the desk. His navy suit jacket hangs open, pale blue shirt slightly creased. NAVCIS lanyard visible against his chest. His hands are still on the desk surface, palms down on a printed spreadsheet. His expression is flat — not angry, not sad, just the absence of surprise. The corkboard behind him is a dense collage of incident photos and maps. Fluorescent light presses down on everything equally.",
+        "role": "character_medium",
+        "narrative_function": "This is Dawber's reaction to the entire media circus — he's not reacting. The stillness IS the reaction. While the world laughed, he sat here. While brands posted, he sat here. The shot must communicate that this man has watched this exact cycle before and knows exactly how it ends."
+      },
+      {
+        "description": "Tight insert — Dawber's hands resting flat on a printed spreadsheet, the numbers visible beneath his fingers. The spreadsheet shows rising figures in columns. His scuffed black shoes are just visible under the desk in the lower frame. The NAVCIS ID badge on his lanyard hangs forward, resting on the paper. The desk surface around the spreadsheet is cluttered with folder edges and a cold coffee mug. Overhead fluorescent reflected in the desk's grey steel surface.",
+        "role": "object_insert",
+        "narrative_function": "The data that nobody reads — Dawber's entire argument reduced to numbers on a page that his hands are pressing flat, as if holding the evidence down will make someone look at it. The insert grounds the audience in the physical weight of his futility."
+      },
+      {
+        "description": "Wide shot from the corner of the room — the full office visible. Dawber small in his chair, dwarfed by the filing cabinet to his left and the corkboard wall behind him. The door frame visible at the right edge, the corridor beyond it dark. The room is a box. He is inside it. The fluorescent light makes the off-white walls glow flat. Every surface is covered in paper.",
+        "role": "establish_wide",
+        "narrative_function": "The box shot — Dawber contained by his own office, surrounded by five thousand cases, the physical space a metaphor for the institutional trap. The dark corridor beyond the door suggests a world that has already moved on."
+      }
+    ],
+    "visual_callbacks": [
+      "C16's locked-off doorway shot of Dawber at his desk must visually match earlier NAVCIS office clusters — same angle, same flat fluorescent light, same desk — but the desk is MORE buried, the corkboard MORE dense, the man MORE still. The repetition is the point: nothing changes except the volume of paper.",
+      "C16's dark corridor beyond the door frame rhymes with C21's briefing room — both show Dawber trapped inside institutions that acknowledge him without acting."
+    ]
+  },
+  "C17": {
+    "cluster_mood": "A twist of clever hope — the joke object becomes a weapon. The supermarket aisle transforms from mundane retail space into an evidence grid, every chocolate bar on the shelf suddenly a potential tripwire. The audience should feel the thrill of an investigation finally getting creative.",
+    "location_overrides": {
+      "TESCO_SUPERMARKET_INTERIOR": {
+        "visual_state": "A confectionery aisle — steel shelving units stacked with chocolate bars in bright packaging on both sides. KitKat boxes prominent at eye level on the right shelf, the familiar red-and-white branding unmistakable. A shopper's hand holds a chocolate bar package, turning it to reveal the back where an eight-digit batch code is printed in small text. A smartphone screen nearby shows a batch code entry interface. The linoleum floor is bright under the relentless strip lighting. A shopping trolley sits mid-aisle. End-cap display with Tesco blue-and-red signage overhead.",
+        "camera_philosophy": "Two modes. Wide establishing shot: shoot straight down the aisle at eye level, symmetrical vanishing point, the endless retail perspective — Kubrickian in its flatness. The fluorescent strip lighting should make the aisle feel infinite and surveilled. Then SNAP to extreme macro for the batch code — 100mm tight, shallow depth of field, the eight digits sharp while the retail world dissolves behind them. The transition from wide retail mundanity to forensic close-up IS the narrative — the moment the ordinary becomes evidence.",
+        "ambient_population": {
+          "description": "Shoppers browsing in the aisle — a figure with a trolley examining products on a shelf, another figure walking past the far end of the aisle with a basket. A Tesco employee in branded polo shirt restocking shelves at the far end.",
+          "count_range": [3, 5],
+          "wardrobe": "Shoppers in casual everyday clothes — jackets, jumpers, jeans, muted practical colors. Tesco employee in navy polo shirt with red-and-blue Tesco logo, dark trousers.",
+          "placement": "One shopper mid-aisle on the left side examining a shelf, back to camera. Second shopper walking through the far background. Tesco employee at the far end of the aisle, partially obscured by the end-cap display, crouching to stock a low shelf."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide symmetric shot straight down the confectionery aisle — steel shelving on both sides converging to a vanishing point, fluorescent strip lighting running in parallel lines on the ceiling above. KitKat packaging visible in red-and-white at eye level on the right shelf. A shopping trolley sits mid-aisle. The linoleum floor is polished and bright. A shopper in the mid-ground reaches for a product. Tesco blue-and-red signage hangs overhead. The aisle is aggressively normal.",
+        "role": "establish_wide",
+        "narrative_function": "The retail environment as surveillance grid — every one of these bars is now a potential tracking device. The wide symmetry and flat lighting make the aisle feel like a diagram, a system to be searched. The mundane supermarket just became an evidence room."
+      },
+      {
+        "description": "Extreme macro insert — a chocolate bar package held between thumb and forefinger, rotated to show the back. The eight-digit batch code is tack-sharp in the centre of frame, printed in small dark text on the wrapper. The retail aisle dissolves into a bright blur of color and fluorescent glow behind. Shallow depth of field at 100mm. The code is the only thing in focus in the entire frame.",
+        "role": "object_insert",
+        "narrative_function": "The transformation moment — a marketing novelty becomes forensic evidence. This eight-digit code is the link between a stolen truck on an Italian highway and a chocolate bar on a British shelf. The macro isolation forces the audience to see what investigators see: data, not candy."
+      },
+      {
+        "description": "Medium shot — a smartphone screen filling the right third of frame showing a batch code entry interface, digits being typed. Behind the phone, out of focus, the KitKat shelf display stretches away in warm red-and-white bokeh. A figure's hand holds the phone steady, the chocolate bar package visible in their other hand at the bottom edge of frame. The fluorescent strip light creates a white line of reflection across the phone screen.",
+        "role": "character_medium",
+        "narrative_function": "The public becomes the investigator — every consumer with a phone and a chocolate bar is now part of the operation. The split focus between phone screen and shelf display shows the two worlds colliding: retail and criminal investigation."
+      }
+    ],
+    "visual_callbacks": [
+      "C17's macro batch code insert visually rhymes forward to C20's BARBECUE_LOOP — both show consumer products on Tesco shelves that are secretly stolen goods. C17's code is hope (tracking); C20's barcode is despair (the system buying back its own stolen property). Same store, same flat lighting, opposite meaning."
+    ]
+  },
+  "C18": {
+    "cluster_mood": "The door rolls up and the audience sees a decade of failure stacked on pallets — the visual proof that stolen cargo doesn't vanish, it just waits. Dawber stepping into this warehouse is a man walking through the physical archive of everything he's been trying to tell people.",
+    "location_overrides": {
+      "BRADFORD_WAREHOUSE": {
+        "visual_state": "The green roller door is fully open, morning daylight flooding the front half of the warehouse. Dust particles hang in the light shafts. Wooden pallets are stacked in rough rows — the front rows are shrink-wrapped and relatively organized, boxes of golf equipment visible through clear wrap. Deeper in, the organization breaks down: torn cardboard boxes revealing Asics shoe boxes stacked haphazardly, lawnmower cartons leaning against each other. At the very back, partially hidden by taller stacks, a single pallet with a label reading 'Eyelash technology' is wedged between boxes. The concrete floor is cracked and dusty with oil stains near the entrance. Cobwebs drape from the steel I-beam running the length of the ceiling. The rear half of the warehouse is dark — the daylight falls off sharply past the halfway point, making the deeper stacks into silhouettes.",
+        "camera_philosophy": "The warehouse is two zones: daylight and dark. Shoot the establishing shot from outside looking in — Dawber silhouetted against the bright interior, the golden morning light behind him. Then reverse: shoot FROM inside the dark rear of the warehouse looking TOWARD the open door and the light. Dawber walks deeper, moving from lit to unlit, the camera retreating before him into the shadows. Use a wide 24mm to show the scale of the stolen goods. The pallets should tower. The depth should seem infinite. When isolating specific stolen items, use a 85mm to compress the stacks — golf clubs, shoe boxes, lawnmowers all layered on top of each other, the absurdity of the inventory visible in a single compressed frame.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide shot from outside the warehouse — the dark green roller door fully open, morning daylight flooding inside. Dawber stands at the threshold, his stocky silhouette framed by the bright rectangular opening, navy suit jacket catching the light on one shoulder. Inside, rows of wooden pallets stretch into the darkness. Dust motes swirl in the light shaft between him and the first row of shrink-wrapped goods. The aged red-brown brick walls frame the scene on both sides. The scale is immediately clear — this is not a closet, this is years of cargo.",
+        "role": "establish_wide",
+        "narrative_function": "The reveal — the door opens and the audience sees what Dawber has been trying to tell everyone. The silhouette-to-lit-interior contrast creates the visual shock. Dawber is small against the volume of stolen goods, and that proportion IS the story."
+      },
+      {
+        "description": "Tracking wide from inside the dark rear of the warehouse — camera slowly retreating as Dawber walks deeper in, moving from the bright daylight zone into the shadow zone. Pallets of golf equipment pass on his left, Asics shoe boxes stacked head-high on his right. The daylight behind him becomes a bright rectangle shrinking in the background. His face transitions from lit to half-shadow. His NAVCIS lanyard catches the last of the light.",
+        "role": "action_wide",
+        "narrative_function": "Dawber walking into the darkness is Dawber walking through the evidence of systemic failure. Each pallet he passes is another case, another year, another theft that was classified as trivial. The retreating camera pulls the audience deeper into the warehouse and deeper into the problem."
+      },
+      {
+        "description": "Tight 85mm compressed insert — layers of stolen goods stacked in a single frame. In the foreground, golf club heads protruding from a torn cardboard box. Behind them, the Asics logo on stacked shoe boxes. Behind those, the edge of a lawnmower carton. And just visible at the top of frame, the corner of a pallet label reading 'Eyelash technology.' Morning daylight from the open door catches the foreground items; the rear items fall into shadow. The compression makes them look like geological strata — layers of theft deposited over years.",
+        "role": "object_insert",
+        "narrative_function": "The absurdist inventory in a single frame — golf clubs, trainers, lawnmowers, and eyelash technology, all stolen, all warehoused, all patiently waiting for grey-market distribution. The telephoto compression turns years of cargo crime into a cross-section, a core sample of the problem."
+      }
+    ],
+    "visual_callbacks": [
+      "C18's establishing wide — Dawber silhouetted in the warehouse doorway, light behind him, stolen goods ahead — must be the visual inverse of C16's office shot. In C16, Dawber is trapped inside a box of paper (reports about theft). In C18, he's standing at the mouth of a box of stolen goods (the theft itself). Same man, same posture, opposite containers.",
+      "C18's deep-warehouse darkness rhymes with the Dugny warehouse in earlier Act III clusters — both are storage spaces where stolen goods wait in darkness. But Dugny was the criminals' precision; Bradford is the aftermath Dawber finds years later. Same visual vocabulary, different owner."
+    ]
+  },
+  "C19": {
+    "cluster_mood": "Gallows humor curdling into exhaustion — the stolen goods list is so absurd it should be comedy, but Dawber's face turns each punchline into a verdict. Guinness kegs, premium cheddar, baby formula — the catalog gets funnier and the man presenting it gets deader.",
+    "location_overrides": {
+      "NAVCIS_OFFICE_COVENTRY": {
+        "visual_state": "Dawber's desk is a disaster of case files — more folders than C16, some open, revealing photographs of stolen goods. One folder shows a photo of stacked Guinness kegs. Another has a printout about baby formula pricing. The dual monitors display different case databases. The corkboard is completely saturated — no bare cork visible, every inch covered in photos, maps, and notes layered on top of each other. The filing cabinet drawer is now fully open, folders jammed at angles. A second coffee mug has appeared, both empty. The overhead fluorescent is the same merciless flat white. The room feels like it's being consumed by paper.",
+        "camera_philosophy": "Tighter than C16 — push the 50mm to a 65mm, crop the walls out, make the frame about Dawber and the paper closing in. Shoot slightly below eye level so the stacked folders on his desk create a wall between him and the camera. The audience should feel like they're peering over a barricade of cases to see him. When cutting to case file inserts, use a direct overhead — the files laid flat, photographed like evidence, clinical and absurd simultaneously. The fluorescent light should be even more oppressive than C16 — no variation, no mercy.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Medium shot at 65mm, slightly below eye level — Dawber behind his desk, but the desk is a barricade of open manila folders and printouts stacked so high they partially obscure his torso. His navy jacket is off now, draped over the back of his swivel chair, pale blue shirt with sleeves pushed to the forearms. His face is visible above the paper wall, expression flat — the look of a man reciting a list he's memorized against his will. The NAVCIS lanyard hangs forward. Behind him, the corkboard is so dense with pinned material it reads as a solid wall of evidence. Fluorescent light presses everything flat.",
+        "role": "character_medium",
+        "narrative_function": "Dawber buried in the absurdist catalog — the paper wall between him and the camera is the wall between him and the institutions that should be helping. The jacket off, sleeves up, says this isn't a presentation anymore. This is a man drowning in his own caseload."
+      },
+      {
+        "description": "Direct overhead insert — the desk surface as seen from above. An open case folder shows a photograph of stacked Guinness kegs in a warehouse. Next to it, another folder with a printout showing baby formula pricing charts. A third folder edge shows the words 'premium cheddar' in a police report header. Dawber's hands are visible at the bottom of frame, one holding a folder open, the other resting flat. The desk surface is barely visible between the layers of paper. The overhead fluorescent creates no shadows — everything is equally lit, equally damning.",
+        "role": "object_insert",
+        "narrative_function": "The absurdist catalog rendered as evidence photography — Guinness, cheese, baby formula, all laid out with forensic detachment. The overhead angle turns Dawber's desk into a crime scene, which is exactly what it is. The audience reads the absurd inventory and realizes these are all real cases on one man's desk."
+      },
+      {
+        "description": "Tight character shot — Dawber's face in profile, 85mm, the saturated corkboard behind him filling the entire background. Incident photos, motorway maps, and colored push-pins create a mosaic of overlapping evidence. His expression is weary, jaw set, eyes directed at something off-frame — another file, another case. The fluorescent light catches the sheen on his forehead. The NAVCIS ID badge is visible at his collar. The corkboard behind him reads like a conspiracy wall, except every connection on it is real.",
+        "role": "character_reaction",
+        "narrative_function": "The human cost — Dawber's face against the wall of everything he carries. The profile angle shows the weight literally behind him. This is the shot that makes the audience feel the exhaustion, not just understand it."
+      }
+    ],
+    "visual_callbacks": [
+      "C19's desk-as-barricade shot must be a direct escalation from C16's desk shot — same office, same angle, but MORE paper, jacket OFF, the physical environment measurably worse. The audience should feel the accumulation between clusters like sediment layers.",
+      "C19's overhead desk insert — case files as evidence photography — rhymes with C18's compressed telephoto of stacked stolen goods. Both shots say 'look at how much has been stolen.' C18 shows the goods; C19 shows the paperwork. Same problem, different form."
+    ]
+  },
+  "C20": {
+    "cluster_mood": "The ouroboros — a system so broken it eats its own tail. The audience should feel a slow dawning horror as they realize the barbecues completed a perfect loop: stolen from Tesco, fenced through intermediaries, sold back to Tesco. The punchline that isn't funny.",
+    "location_overrides": {
+      "TESCO_SUPERMARKET_INTERIOR": {
+        "visual_state": "A home and garden aisle — steel shelving units on both sides, but now the shelves hold boxed barbecue grills in branded cardboard packaging. The boxes are stacked neatly, price labels visible on the shelf edge — red Tesco price cards with white text. A barcode on the nearest box is prominent. A shopping trolley sits nearby with a boxed barbecue already placed inside it. The fluorescent strip lighting is identical to C17 — same flat, shadowless, relentless retail illumination. The linoleum floor is the same bright polished surface. The aisle feels like the exact same store, because it is. Tesco blue-and-red signage overhead.",
+        "camera_philosophy": "Mirror C17's camera language exactly — same symmetric aisle vanishing point for the wide, same eye-level approach. The audience should feel déjà vu before they understand why. But where C17 went to macro on the batch code with hope, C20 stays at medium distance. The barbecue boxes are just... on the shelf. No forensic close-up, no investigative energy. The camera doesn't investigate because the system didn't investigate. Shoot flat, shoot neutral, let the fluorescent lighting do the deadening work. The horror is in the normalcy.",
+        "ambient_population": {
+          "description": "A shopper casually placing a boxed barbecue grill into a trolley. Another shopper examining a price label further down the aisle. A Tesco employee walking past the far end with a handheld scanner.",
+          "count_range": [3, 4],
+          "wardrobe": "Shoppers in casual everyday clothes — light jackets, jeans, trainers, muted practical colors. Tesco employee in navy polo shirt with Tesco branding, dark trousers, lanyard with staff badge.",
+          "placement": "Primary shopper with trolley in the mid-ground right side, loading a barbecue box. Second shopper further down the aisle on the left, back to camera. Tesco employee passing through the far background, small in frame."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide symmetric shot straight down the home and garden aisle — identical framing to C17's confectionery aisle. Steel shelving converging to vanishing point, fluorescent strips overhead, polished linoleum floor. But the shelves hold boxed barbecue grills instead of chocolate. A shopper mid-aisle loads a boxed barbecue into a trolley. Everything is normal. Everything is stolen. The Tesco signage hangs overhead. The lighting is flat and indifferent.",
+        "role": "establish_wide",
+        "narrative_function": "The visual mirror of C17 — same store, same camera, same flat lighting, different product, completely different meaning. In C17, the supermarket was an evidence grid full of hope. Here, it's the endpoint of a loop the system couldn't break. The audience recognizes the framing and feels the sickening repetition."
+      },
+      {
+        "description": "Medium shot — a boxed barbecue grill on the steel shelf, price label visible on the shelf edge in red and white. The barcode on the box faces camera. The box sits among identical boxes, neatly stacked, indistinguishable from any legitimate product. A shopper's hand enters frame reaching for the box — casual, unhurried, a normal purchase. The fluorescent light makes the cardboard read flat brown, the price card crisp white-and-red. No drama. No clue that this product was stolen, fenced, and resold back to the store that originally ordered it.",
+        "role": "object_insert",
+        "narrative_function": "The barbecue that completed the loop — stolen from Tesco's supply chain, bounced through grey-market intermediaries, and placed back on Tesco's shelf for Tesco to repurchase. The normalcy of the shot IS the horror. There is no visual evidence that anything is wrong, and that's the point."
+      }
+    ],
+    "visual_callbacks": [
+      "C20's wide aisle shot MUST match C17's wide aisle shot exactly — same symmetric framing, same vanishing point, same eye-level camera height, same flat fluorescent strip lighting. The only differences are the product on the shelves (barbecues vs. chocolate) and the emotional register (despair vs. hope). The visual echo forces the audience to feel the system's circular failure.",
+      "C20's barbecue price label on the Tesco shelf rhymes backward with C17's batch code insert — both are close-ups of retail products with identifying information. C17's code could catch criminals; C20's barcode couldn't even catch the loop. Same visual grammar, opposite outcomes."
+    ]
+  },
+  "C21": {
+    "cluster_mood": "The final institutional betrayal — Dawber standing at a lectern delivering the same numbers to the same polite, attentive, utterly inert committee for the third consecutive year. The audience should feel the specific suffocation of being heard and ignored simultaneously.",
+    "location_overrides": {
+      "GOVERNMENT_BRIEFING_ROOM": {
+        "visual_state": "The briefing room in afternoon session — Dawber standing at the wooden lectern to the left of the projection screen, which displays a bar chart showing cargo theft numbers climbing year over year. The long conference table is occupied but not full — perhaps eight of twelve seats taken, navy-blue chairs pushed in. Name placards in acrylic holders at each seat. Water carafes are half-empty — the meeting has been going on for a while. Printed briefing documents sit at each place, some unopened. The wall clock above the door reads mid-afternoon. The oak-veneer panels glow warm under the formal lighting. Everything is proper, ordered, and completely futile.",
+        "camera_philosophy": "Shoot formal and static — this is an institutional room and the camera should behave institutionally. The establishing shot is from the foot of the table looking toward Dawber at the lectern, the full length of the table and its occupants between camera and speaker. This distance is the point — Dawber is far away, separated from the camera by a barrier of committee members who will thank him and do nothing. For Dawber at the lectern, use a 85mm from the side — compress him against the projection screen so the climbing bar chart looms behind his shoulder. For the committee, shoot from Dawber's POV looking down the table — attentive faces, polite postures, closed briefing documents. The formality of the room should feel like a cage.",
+        "ambient_population": {
+          "description": "Committee members seated at the conference table — some making notes, one leaning back with arms crossed, one with reading glasses pushed up on their forehead. A civil servant aide sits against the wall behind the committee, notepad in lap. Another aide stands near the door.",
+          "count_range": [8, 10],
+          "wardrobe": "Committee members in dark charcoal or navy suits, white or pale shirts, conservative ties. One woman in a dark grey blazer and white blouse. Aides in slightly less formal attire — dark jumpers, open collars, lanyards with civil service IDs.",
+          "placement": "Eight figures seated around the conference table — five on the far side facing camera, three on the near side with backs or profiles to camera. One aide seated against the left wall in a straight-backed chair. One aide standing near the door at the right edge of frame."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide shot from the foot of the conference table — the full length of the dark polished table stretches away from camera toward Dawber at the lectern. Committee members in navy and charcoal suits line both sides. Water carafes and name placards punctuate the table surface. At the far end, Dawber stands at the wooden lectern, small in the frame, the projection screen behind him showing a bar chart with numbers climbing. The oak-veneer walls and coffered ceiling press in from above and both sides. The wall clock is visible above the door. The room is formal, warm, suffocating.",
+        "role": "establish_wide",
+        "narrative_function": "The distance shot — Dawber separated from the audience by twelve feet of conference table and eight committee members who will listen politely and change nothing. The formal architecture dwarfs him. The climbing bar chart behind him tells the story the committee won't act on. This is the third year he's stood here."
+      },
+      {
+        "description": "Side-angle 85mm — Dawber at the lectern, compressed against the projection screen. The bar chart is visible over his left shoulder, the bars climbing year after year. His navy suit jacket is buttoned, pale blue shirt formal, NAVCIS lanyard at his chest — he dressed for this, he prepared for this. His hands grip the lectern edges. His jaw is set. His eyes look down the table at the committee. The warm overhead light from the coffered ceiling catches the oak panels and makes the room glow with false warmth. Dawber's face reads cool under the same light — the institutional warmth doesn't reach him.",
+        "role": "character_medium",
+        "narrative_function": "Dawber delivering the same data for the third year — the chart climbing behind him is the visual proof that his warnings have been correct and ignored. His grip on the lectern edges says he's holding himself together. The formal posture is armor. The warm room reads cold because of what's happening inside it."
+      },
+      {
+        "description": "Reverse shot from Dawber's position — looking down the length of the conference table at the committee members. Attentive faces, polite postures, water glasses untouched, briefing documents in front of some members still closed. One member leans back with arms crossed. Another has reading glasses pushed up on their forehead. The name placards are visible. The navy-blue chairs are evenly spaced. The dark blue carpet stretches to the door, where the wall clock reads the same mid-afternoon. Everything is orderly. Everything is the same as last year.",
+        "role": "character_reaction",
+        "narrative_function": "The committee's polite inaction from Dawber's POV — this is what he sees every year. Attentive faces that will produce no action. The closed briefing documents are the tell: some of them aren't even reading along. The audience sees through Dawber's eyes and understands the specific frustration of being technically heard and functionally invisible."
+      },
+      {
+        "description": "Tight insert — a briefing document on the table surface, the cover page visible with printed text and the cargo theft statistics. The document is closed — whoever it was placed in front of hasn't opened it. A water glass sits beside it, full. The acrylic name placard is just visible at the edge of frame. The overhead light catches the polished dark wood surface of the table around the document. The document is pristine, untouched, useless.",
+        "role": "object_insert",
+        "narrative_function": "The unopened briefing document — Dawber's entire case, printed, bound, distributed, and ignored. The full water glass and closed cover page say everything about how this committee engages with cargo crime data. This is the paper version of the system's indifference."
+      }
+    ],
+    "visual_callbacks": [
+      "C21's wide shot from the foot of the table — Dawber small at the far lectern, committee between camera and speaker — must visually rhyme with C15's Senate gallery shot. Both are institutions viewed from a distance, both show a lone figure making a case to a room that won't act. The US Senate discusses chocolate for political theatre; the UK committee hears real data and produces the same result. The framing links them as twins of institutional failure.",
+      "C21's closed briefing document insert directly rhymes with C19's overhead desk insert of open case files — Dawber's desk is drowning in OPEN cases because the committee's copies stay CLOSED. The open-versus-closed paper contrast is the entire relationship between the man doing the work and the institution ignoring it.",
+      "C21's Dawber at the lectern — formal, buttoned, gripping the edges — contrasts with C19's Dawber at his desk — jacket off, sleeves up, buried in paper. The wardrobe shift shows the performance required: he puts the armor back on to face the committee, knowing it won't matter."
+    ]
+  }
+}

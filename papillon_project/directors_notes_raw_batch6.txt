@@ -1,0 +1,74 @@
+{
+  "C36": {
+    "cluster_mood": "The final insult crystallizing — a man who earned every medal France could give, who bled for the country that imprisoned him, reduced to telling true stories that sound like lies to nursing staff who smile and nod. The audience should feel the specific cruelty of being right and being irrelevant.",
+    "location_overrides": {
+      "DOMONT_RETIREMENT_HOME": {
+        "visual_state": "Late afternoon, the common room half-emptied after activity hour. Two armchairs pushed close together near the window — one occupied, one recently vacated. A copy of Papillon sits spine-up on the laminate coffee table, its red-and-white cover the most saturated object in the room. The cork notice board has a faded Bastille Day flyer still pinned. The medication cart is parked near the door, half its slots empty. The television is off — a dark rectangle reflecting the room back at itself. One curtain panel pulled aside, letting a wedge of warm afternoon light cut across the linoleum. Everything else is fluorescent-flat.",
+        "camera_philosophy": "Locked tripod, no movement whatsoever — the camera does not care. 50mm lens, eye-level seated position matching the wheelchair height. Frame the common room as a waiting room for death — wide enough to feel the emptiness, tight enough that the institutional details press in. Never tilt up, never crane — this is the POV of someone sitting across from Brunier, listening politely, not believing. The stillness of the camera IS the indifference.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide shot from across the common room: Brunier alone in his wheelchair near the window, the wedge of warm afternoon light falling across his lap and the left arm where the butterfly tattoo sits. The rest of the room stretches away in flat fluorescent grey — empty armchairs, the dark television, the medication cart. The copy of Papillon on the coffee table is visible in the mid-ground, its red cover the only point of colour saturation. Brunier is small in the frame — a centenarian swallowed by institutional space. 35mm, locked, eye-level from seated height.",
+        "role": "establish_wide",
+        "narrative_function": "The final framing of erasure — Brunier surrounded by the machinery of institutional forgetting, the book that stole his story sitting casually on a table within arm's reach, unread by anyone who would connect it to the man in the wheelchair."
+      },
+      {
+        "description": "Tight medium on Brunier's left forearm resting on the wheelchair arm — the butterfly tattoo visible on aged skin, faded blue-green ink stretched over tendons and liver spots. His fingers curl loosely around the armrest. The cardigan sleeve is pushed up just enough. Shallow depth of field — the background dissolves to pale institutional nothing. 85mm macro, locked tripod, the fluorescent light rendering the tattoo flat and clinical.",
+        "role": "object_insert",
+        "narrative_function": "The butterfly tattoo — the same symbol Charrière made famous — on the arm of the man who actually lived the escapes. The tattoo is real, faded, forgotten. On Charrière's chest it became an icon. On Brunier's arm it is a footnote no one reads."
+      },
+      {
+        "description": "Medium shot from directly in front: Brunier's face — 104 years mapped in deep creases, jaw still hard beneath paper-thin skin, eyes sharp and focused, looking directly into camera. Behind him the window curtain glows warm white. The fluorescent overhead flattens everything except his eyes, which catch a point of light. His mouth is slightly open — mid-sentence, telling a story. Cardigan over collared shirt, the fabric hanging loose on a frame that was once a fighter pilot's. 50mm, locked, the patience of the frame demanding the viewer sit with this face.",
+        "role": "character_medium",
+        "narrative_function": "The face of the real story — a man still telling the truth at 104, still sharp enough to know he was robbed, still alive in a world that forgot him. The direct gaze implicates the viewer: you bought the other man's book."
+      }
+    ],
+    "visual_callbacks": [
+      "Brunier's butterfly tattoo on his left forearm (C36) must visually rhyme with any earlier cluster showing Charrière's butterfly tattoo on his chest — same tight insert framing, same shallow depth of field, but where Charrière's tattoo was rendered in warm golden Caracas light or dramatic colony shadow, Brunier's is lit by flat fluorescent institutional nothing. The comparison is the theft made visible on skin."
+    ]
+  },
+  "C37": {
+    "cluster_mood": "The documentary's final image burning itself into memory — beauty grown over horror, tourists walking on graves, the gift shop selling the lie in paperback. Not anger anymore but something colder: the permanent, sun-drenched indifference of a world that turned suffering into a day trip. The audience should leave with the carved name seared behind their eyes.",
+    "location_overrides": {
+      "ILE_ROYALE_CELL_47": {
+        "visual_state": "Bright tropical afternoon — the roofless cell is a garden now. Vivid green vines crawl across the grey granite, moss fills the mortar joints, a single thick root has cracked one of the flagstones. The carved name in the stone floor is worn smooth and pale, legible only when the overhead sun casts shadow into the incised letters. The rusted iron door frame stands open to the corridor of identical ruins stretching away. Through the collapsed wall: dense jungle, saturated green. Down the packed-earth path, the wooden gift shop is visible — its window displaying a neat stack of Papillon copies, red-and-white spines facing out. A hand-painted sign. Afternoon sun pours into the cell from directly above, turning the ruin into something almost beautiful — which is the final cruelty.",
+        "camera_philosophy": "Start locked and overhead — God's-eye straight down into the roofless cell, the carved name filling the centre of frame. Then shift to ground-level 24mm wide for the corridor of ruins, letting the vanishing point pull the eye through identical cells to the jungle beyond. Final shots use a slow, almost imperceptible push-in on the carved name — the only camera movement in the entire cluster. Aspect ratio 2.39:1 maximizes the horizontal expanse of the ruined corridor and creates letterbox black bars that frame the final image like a headstone. Every shot should feel like a photograph you'd find in a history book — composed, permanent, still.",
+        "ambient_population": {
+          "description": "Three to five tourists moving through the corridor and cell — a couple photographing the carved name with a phone held low, a solo traveller reading a guidebook in the corridor, one or two figures browsing in the gift shop doorway. They are casual, unhurried, wearing vacation clothes. They do not understand where they are standing.",
+          "count_range": [3, 5],
+          "wardrobe": "Modern casual tourist clothing — lightweight shorts, T-shirts, sun hats, sandals, small daypacks. One figure wears a faded linen shirt. Bright colours permitted — these people are on holiday.",
+          "placement": "Scattered through mid-ground and background — never blocking the carved name or the gift shop window. One couple crouched near the floor in the cell. Others visible in the corridor beyond the iron door frame. Gift shop browsers at the far end of the packed-earth path."
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Aerial straight down — God's-eye directly into the roofless cell from above. The four granite walls form a grey rectangle. Inside: the stone floor with the carved name dead centre, vines creeping in from the collapsed wall, the rusted door frame at the bottom of frame. A tourist couple crouches near the carved letters, phone out, casting long afternoon shadows across the flagstones. The jungle presses green against the grey on all sides. 24mm equivalent, locked, no movement — a surveillance shot from seventy years too late.",
+        "role": "aerial_wide",
+        "narrative_function": "The prison reduced to a photograph — walls that held men now hold tourists and vegetation. The overhead angle strips the cell of any remaining menace and reveals it as what it has become: a garden with a name in the floor. The geometry is a grave marker shot from above."
+      },
+      {
+        "description": "Ground-level extreme low angle — camera on the stone floor, 24mm wide, looking across the surface of the flagstone at the carved name filling the foreground in sharp focus. The incised letters cast thin shadows in the overhead sun. Beyond the name, through the rusted iron door frame, the corridor of identical ruined cells stretches away in a vanishing point of grey stone and green overgrowth. A tourist figure is visible in soft focus in the corridor, small against the repetition of cells. The 2.39:1 ratio stretches the corridor into infinity.",
+        "role": "object_insert",
+        "narrative_function": "The name is the monument — not the book, not the film, not the poster. This shot puts the viewer on the floor of the cell, face-to-face with the only permanent record. The corridor behind says: there were thousands of these. The name says: this one."
+      },
+      {
+        "description": "Medium wide from the packed-earth path looking back at the gift shop window — stacked copies of Papillon visible through the glass, red-and-white spines in neat rows, the hand-painted sign above. A tourist browses in the doorway. Behind the shop, through a gap between buildings, the stone corridor of cells is visible — grey granite and green vines. The contrast is the shot: the book in the window, the cells behind it. 50mm, locked, afternoon light warm on the wooden building.",
+        "role": "reality_wide",
+        "narrative_function": "The stolen stories for sale in the shadow of the cells where men died. The gift shop is the final conversion — suffering into product, erasure into commerce. The book that contains no mention of Steffen sold twenty metres from where Steffen's peers were shackled."
+      },
+      {
+        "description": "Slow push-in on the carved name in the stone floor — starting from a medium shot showing the full flagstone with tourist shoes visible at the edge of frame, pushing in over eight seconds until only the carved letters fill the frame. The incised name sharpens as the lens moves closer. The shadows in the letter grooves deepen. The tourist shoes disappear from frame. The final frame is just stone and a name — no context, no decoration, no book cover. 85mm on a macro slider, the only camera movement in the cluster. Hold on the tight frame for three full seconds of stillness.",
+        "role": "object_insert",
+        "narrative_function": "The documentary's last image. Everything else has been stripped away — the bestseller, the film, the myth, the tourists, the gift shop. What remains is a name cut into stone by a man who had nothing else. The push-in is the documentary itself arriving at its conclusion: the real names, carved where no one reads them."
+      }
+    ],
+    "visual_callbacks": [
+      "The aerial God's-eye shot into the roofless cell (C37) must visually rhyme with any earlier overhead shot of the prison cells at Saint-Laurent — same locked overhead angle, same stone geometry, but where the earlier shot showed occupied horror (shackled figures, iron rods, absolute darkness), this shot shows sunlit beauty (vines, tourists, open sky). The transformation from prison to garden is the colony's final erasure — the horror made picturesque.",
+      "The stacked copies of Papillon in the gift shop window (C37) must callback to the spiral notebooks in the Caracas restaurant writing scene — same object-insert framing of written pages, but the handwritten notebooks have become mass-produced paperbacks. The personal theft has become industrial reproduction.",
+      "The carved name in stone (C37 final shot) must rhyme with C36's butterfly tattoo insert — both are marks made on surfaces by men who lived the real stories, both shot in tight macro framing, both are the documentary's answer to the bestseller's erasure. The tattoo faded on living skin; the name carved in dead stone. Together they are the memorial the book never provided."
+    ]
+  }
+}

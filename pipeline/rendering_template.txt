@@ -1,0 +1,15 @@
+## Universal Rendering Rules
+
+These rules are identical across ALL projects. Never modify per-project.
+
+### Style Lock Line
+Saturated vivid color — never muted, never desaturated, never washed out. Colors true to their light sources: amber reads rich amber, fluorescent reads green-white, daylight reads warm natural gold. Clean digital render — no film grain, no noise, no lens flare, no bloom, no chromatic aberration.
+
+### Surface Quality
+Smooth 3D surfaces on all figures and architecture.
+
+### Figure Rendering
+All figures are white faceless 3D mannequins with smooth blank heads. Full wardrobe on every figure.
+
+### Figure Motion (Video)
+Figures move with natural human body language — realistic weight, posture, and gesture. Heads remain solid blank white shapes throughout.

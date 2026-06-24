@@ -1,0 +1,246 @@
+{
+  "C15": {
+    "cluster_mood": "Mythic forward momentum — the bestseller's version of escape rendered as breathless adventure, the audience swept into the story before they remember to doubt it",
+    "location_overrides": {
+      "COASTAL_ESCAPE_BOAT": {
+        "visual_state": "Small grey wooden dinghy loaded past safe capacity — three figures crammed between bench seats, salt crust on every surface, the torn canvas sail catching wind at an awkward angle. Frayed rope tangled underfoot, rusted bailing tin rolling in ankle-deep bilge water. The gunwales sit dangerously close to the waterline. Horizon is a flat unbroken line of deep greenish-blue in every direction. No land. Spray hitting the figures from the port side.",
+        "camera_philosophy": "Shoot from water level — camera bobs with the swells, never stable, never comfortable. 35mm wide for establishing the smallness of the boat against infinite ocean, then 85mm tight on faces and hands gripping wood. Never shoot from above — the audience must feel trapped at sea level with no god's-eye reassurance. The horizon line cuts through every frame at the same height, oppressive and unchanging.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Low water-level wide shot: the tiny grey dinghy centered in frame, three figures hunched inside, the torn canvas sail a dirty white triangle against flat grey-blue horizon. The boat occupies maybe 15% of the frame — the rest is ocean and sky merging into a single oppressive plane. Salt spray catches the light in the foreground like static.",
+        "role": "establish_wide",
+        "narrative_function": "Establishes the mythic scale of the open-water escape — the absurd smallness of human effort against the Atlantic, selling the bestseller's adventure before the documentary dismantles it"
+      },
+      {
+        "description": "Tight 85mm on Charrière's hands gripping the grey weathered gunwale — knuckles white, salt crust visible on skin and wood alike. The ocean surface rushes past just below his fingers, green-blue water blurred with speed. His butterfly tattoo just visible at the edge of his rolled sleeve.",
+        "role": "object_insert",
+        "narrative_function": "The hands that will later write these stories gripping the boat that may not be his — a detail that reads as adventure now but will recontextualize as theft later"
+      },
+      {
+        "description": "Medium shot from inside the boat looking forward past Charrière at the bow: his back fills the left third of frame in dirty white cotton, salt-stiff hair blown sideways, and beyond him nothing but flat empty ocean stretching to a hazy vanishing point. The bamboo spar of the mast crosses the frame diagonally. No land. No ships. No rescue.",
+        "role": "character_medium",
+        "narrative_function": "Charrière positioned as the man leading the escape — the hero framing the bestseller depends on — with the emptiness ahead representing both danger and the narrative void he is filling with borrowed stories"
+      }
+    ],
+    "visual_callbacks": [
+      "C15 open-water wide of the tiny boat must visually rhyme with C21's night ocean drift — same framing ratio of boat-to-water, same horizon line height, but C21 strips all color and warmth. The comparison between daylight adventure and moonlit terror is the point."
+    ]
+  },
+  "C16": {
+    "cluster_mood": "Brief pastoral respite that feels borrowed — Charrière among indigenous people, a stolen interlude from someone else's escape rendered in warm earth tones that feel too comfortable to be his",
+    "location_overrides": {
+      "LA_GUAJIRA_VILLAGE": {
+        "visual_state": "Late afternoon in the coastal settlement — long warm shadows stretching from the wattle-and-daub huts across hard-packed sandy earth. The fire ring smolders with low orange coals, thin smoke drifting. The wooden drying rack hung with split fish catches the golden-hour light. Woven grass mats spread around the fire with clay pots and baskets nearby. The hazy coastline visible in the background, pale blue-grey. Charrière seated cross-legged on a woven mat, looking rested and fed — a fugitive who has found temporary peace.",
+        "camera_philosophy": "Warm, still, unhurried — the only cluster permitted genuine visual comfort. Shoot with 50mm at eye level, seated perspective. No handheld. Tripod-locked frames that breathe. Let the warm afternoon light do the work. But always keep the coastline visible in the background of at least one shot — the escape route, the reminder that this peace is temporary and possibly fictional.",
+        "ambient_population": {
+          "description": "Indigenous villagers going about late-afternoon routines — two figures tending the fire ring, one figure hanging fish on the drying rack, two figures seated on mats near hut entrances working with woven materials. A child visible near one of the huts.",
+          "count_range": [5, 7],
+          "wardrobe": "Simple woven cotton wraps in natural undyed cream and earth tones, bare feet, some figures bare-chested with woven arm bands",
+          "placement": "Distributed across the semicircle of huts in the middle and background planes — never crowding Charrière, giving him space as a guest among them"
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide 35mm shot from outside the semicircle of huts looking in: Charrière seated on a woven mat near the fire ring, small against the arrangement of low reddish-brown huts with golden-tan palm roofs. Villagers in background engaged in daily tasks — tending fish on the drying rack, working near hut entrances. Long afternoon shadows stretching toward camera. The hazy blue-grey coastline visible between huts in the background.",
+        "role": "establish_wide",
+        "narrative_function": "The only genuinely warm wide shot in the entire documentary — a pastoral moment that the audience will later understand was almost certainly borrowed from another man's escape, making the warmth itself feel stolen"
+      },
+      {
+        "description": "Medium shot of Charrière seated cross-legged on a woven grass mat, clay pot of food beside him, firelight playing warm amber across his face. His white cotton uniform is dirty and sun-faded but his posture is relaxed — shoulders down, hands resting on knees. Behind him, out of focus, a villager crouches by the fire ring feeding dry grass into the coals.",
+        "role": "character_medium",
+        "narrative_function": "Charrière at ease — the memoirist inhabiting another man's refuge, his comfort in the stolen story already rehearsed for the page"
+      },
+      {
+        "description": "Object insert: a rough clay bowl of water on the sandy earth, Charrière's reflection visible in the still surface — his face fragmented by slight ripples. The terracotta rim of the bowl warm against the pale tan ground.",
+        "role": "object_insert",
+        "narrative_function": "A man looking at his own reflection in borrowed surroundings — the identity question at the heart of the documentary rendered as a simple visual"
+      }
+    ],
+    "visual_callbacks": [
+      "C16's warm pastoral palette must contrast sharply with every prison cluster — particularly C17's immediate cut to solitary darkness. The warmth here is the setup; the black void of Saint-Joseph is the punchline."
+    ]
+  },
+  "C17": {
+    "cluster_mood": "Crushing compression — the man-eater swallowing another body, darkness so total the audience feels their own screen shrinking around them",
+    "location_overrides": {
+      "ILE_SAINT_JOSEPH_SOLITARY": {
+        "visual_state": "Total darkness save for the razor-thin horizontal line of amber light under the iron door's food slot. Damp basalt walls invisible but implied by the claustrophobic framing. Charrière's figure barely distinguishable — a warm shape hunched against stone in near-blackness. Scratched tally marks on the walls exist but cannot be seen. The flagstone floor is wet — a faint glisten where the food-slot light reaches.",
+        "camera_philosophy": "Let the darkness do the violence. Shoot at the widest aperture possible — f/1.4 — with the food slot as the only light source. The camera sits at floor level, looking across the flagstone toward the door. Charrière is a shape in the periphery, never centered, never fully visible. 35mm lens but the effective frame is tiny — only the strip of light and what it touches. The audience should feel the walls they cannot see. No camera movement. Lock the tripod. The stillness is the punishment.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Near-black frame: the thin horizontal amber line of the food slot cuts across the lower third of the image. Above it, darkness. Below it, a faint wet glisten on flagstone. In the far right of frame, barely visible, the warm ivory curve of Charrière's shoulder and cheek catching the faintest reflected amber. The rest is void. The frame is 90% black.",
+        "role": "character_medium",
+        "narrative_function": "La mangeuse d'hommes rendered as visual experience — the audience trapped in the same darkness, understanding solitary confinement not as a concept but as a sensory fact"
+      },
+      {
+        "description": "Extreme close-up: Charrière's fingers touching the damp basalt wall, feeling scratched tally marks he cannot see. The fingers are lit only by the faintest corridor glow — warm ivory skin against charcoal-black wet stone. The tally marks are shallow scratches, lighter grey lines visible only because the camera is inches away.",
+        "role": "object_insert",
+        "narrative_function": "The tactile evidence of previous inmates — men who counted days in darkness before Charrière arrived, men whose stories he will later absorb and publish. The tally marks are their only testimony."
+      },
+      {
+        "description": "Wide shot from inside the cell looking at the iron door: the door fills the frame as a massive dark rectangle, the food slot a thin bright amber line across it. The door is indistinguishable from the walls except for that line. Charrière is not visible — he is behind the camera, in the darkness with the audience. The door is the entire world.",
+        "role": "establish_wide",
+        "narrative_function": "The architecture of erasure — the door that separates the prisoner from existence, shot so the audience occupies the prisoner's position and understands the door as the only proof that an outside world still exists"
+      }
+    ],
+    "visual_callbacks": [
+      "C17's food-slot light line must visually rhyme with C16's warm fire — both are horizontal amber light sources, but C16's fills the frame with warmth while C17's is a razor-thin sliver in total darkness. The contrast between pastoral freedom and absolute confinement."
+    ]
+  },
+  "C18": {
+    "cluster_mood": "Compulsive repetition — a body that keeps throwing itself against stone walls, feet breaking, years disappearing, the futility becoming its own kind of madness",
+    "location_overrides": {
+      "SAINT_LAURENT_PRISON_CELLS": {
+        "visual_state": "The cell shows years of occupation — the wooden sleeping plank worn smooth and dark where a body has lain thousands of times. The iron shackle rod bolted to the floor with ankle rings showing bright wear marks where metal has ground against metal. A single rectangle of daylight from the high barred opening falls across the packed-earth floor at a steep angle. The drainage channel along the wall is dark with old staining. The heavy wooden door is scarred with marks. Everything reads as endured.",
+        "camera_philosophy": "Shoot through the barred wall opening from outside — the audience sees into the cell the way a guard sees, detached and clinical. 85mm compresses the tiny space further. When inside, shoot low from floor level looking up at the bars — Charrière's figure looming against the small bright opening. The iron shackle rod should anchor the bottom of every interior frame. Never let the audience forget the chains.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Shot through the small barred wall opening from outside: the bars cross the frame as dark iron verticals, and through them the cell interior is visible — Charrière standing in the narrow space, his figure fragmented by the bars into vertical slices. The rectangle of daylight from this same opening falls on the far wall behind him. He grips the bars with both hands, his face pressed between two of them, the butterfly tattoo visible on his chest through the open white uniform.",
+        "role": "character_medium",
+        "narrative_function": "The iconic image of imprisonment — but shot from outside looking in, not inside looking out. The audience is positioned as observers of Charrière's captivity, which mirrors their relationship to his claims: watching a man perform suffering that may belong to others."
+      },
+      {
+        "description": "Low-angle floor-level shot: the iron shackle rod runs across the full width of the frame in sharp focus, ankle rings at regular intervals catching hard edge-light from the high opening. Beyond the rod, out of focus, Charrière's bare feet on packed earth — one foot visibly flatter, arches broken. The packed-earth floor reads dark warm brown with a bright patch where the daylight rectangle falls.",
+        "role": "object_insert",
+        "narrative_function": "The broken arches — physical evidence the script specifically mentions. The shackle rod in foreground, damaged feet behind it: the system and its damage in a single frame."
+      },
+      {
+        "description": "Tight 85mm on the wooden sleeping plank: the surface worn to a dark smooth shine where a body has pressed against it for years. Scratches and gouges in the wood visible in raking daylight from the barred opening. The plank is empty — the body that made these marks is elsewhere, but its impression remains.",
+        "role": "object_insert",
+        "narrative_function": "The plank as body-memory — years of occupation compressed into a worn surface, the kind of physical detail that makes the colony's duration tangible and sets up the repeated escape attempts as desperate responses to this grinding permanence"
+      }
+    ],
+    "visual_callbacks": [
+      "C18's cell interior must read as more worn and degraded than any earlier prison cluster — the same architectural language but with visible years of use layered into every surface. The cell has consumed time."
+    ]
+  },
+  "C19": {
+    "cluster_mood": "The con within the con — the audience watching a heroic rescue play out while the narration simultaneously tells them it never happened to this man, a queasy double-vision where admiration and disgust coexist in the same frame",
+    "location_overrides": {
+      "COLONY_WATERFRONT_DOCK": {
+        "visual_state": "Bright tropical afternoon — the timber dock extends from volcanic rock into murky green-brown water. Warm golden light on every surface. The water beside the dock is opaque and sinister despite the cheerful light — dark shapes suggested beneath the surface. Mooring ropes coiled on cleats. The stone seawall warm honey-tan. This should look deceptively safe — a place where a child might play near water, not understanding what swims below.",
+        "camera_philosophy": "Start wide and warm — an establishing shot that reads almost as pleasant colonial tropics. Then as the rescue plays out, tighten aggressively: 135mm on the water surface, on hands reaching, on the dock edge where dry wood meets wet. The camera should feel like it is being pulled toward the water against its will. Final shots: pull back to wide again but now the same dock reads differently because the audience knows what is under the surface. The warmth becomes a lie.",
+        "ambient_population": {
+          "description": "Colonial figures on and near the dock — two guards in khaki uniforms standing at the far end of the dock, one figure coiling rope near a piling, a small child figure (Lisette) near the dock edge. On the stone seawall behind, three figures watching — mixed prison staff in light tropical uniforms.",
+          "count_range": [5, 7],
+          "wardrobe": "Guards in khaki colonial uniforms with pith helmets; dock worker in rough cotton shirt and trousers; child in simple white cotton dress; seawall observers in light tropical linen",
+          "placement": "Guards at far end of dock, child near the edge in the midground, rope worker on the dock surface, observers on the seawall in the background — creating depth layers"
+        }
+      }
+    },
+    "figure_coverage": {
+      "total_group": 7,
+      "establish_shot": "Wide 35mm from the stone seawall looking along the full length of the timber dock — all figures distributed along its length, the child near the edge, guards at the far end, Charrière visible on the dock, water stretching beyond. The dock reads as a narrow bridge between safety and danger.",
+      "action_shots": "1-2 figures maximum per action shot — Charrière alone in the dive, Charrière and the child in the rescue, never more than two active figures per frame",
+      "group_presence": "Background figures implied by shadows on the dock surface, out-of-focus shapes on the seawall, the sense of witnesses watching without intervening"
+    },
+    "key_shots": [
+      {
+        "description": "Wide shot from the seawall: the timber dock stretches into frame from the left, the child's small white-dressed figure near the edge in the midground, the opaque green-brown water below catching golden afternoon reflections. Guards stand at the far end of the dock, distant and unaware. The water surface is calm but wrong — too opaque, too still. A dark shape moves beneath the surface near the pilings.",
+        "role": "establish_wide",
+        "narrative_function": "The setup for the rescue that belongs to Steffen — framed as Charrière's story in the book, presented here so the audience experiences the narrative power before the correction. The child near the edge is the ticking clock."
+      },
+      {
+        "description": "Charrière mid-dive from the dock edge — his body stretched horizontal over the green-brown water, arms extended toward the splash where the child fell. Shot from below at water level: his figure is silhouetted against bright tropical sky, the dock's timber edge above him, the water rushing up to meet him. His white uniform billows with the motion.",
+        "role": "action_wide",
+        "narrative_function": "The heroic moment — rendered with full cinematic power because the audience needs to feel why five million readers believed it. This is the image that will be directly contradicted when Steffen's name is revealed."
+      },
+      {
+        "description": "Tight insert on the opaque water surface: dark shapes moving just below, the green-brown murk disturbed by ripples from the dive. No figures visible — just water and what lurks in it. A mooring rope trails into the water from the dock above. The afternoon light makes the surface shimmer gold while the depths stay dark and impenetrable.",
+        "role": "object_insert",
+        "narrative_function": "The sharks — never shown directly, only implied by dark movement under golden water. The threat that cost Steffen his legs, rendered as a visual that the audience must fill in with their own fear."
+      },
+      {
+        "description": "Medium shot from behind Charrière standing dripping on the dock, the child held against his chest, his white uniform transparent with water clinging to his body. His back fills the left half of frame. Beyond him, the opaque water he just emerged from. The guards are approaching from the far end of the dock, out of focus. His butterfly tattoo visible through the wet fabric.",
+        "role": "character_medium",
+        "narrative_function": "The aftermath of heroism — Charrière positioned as savior holding the rescued child. This specific image is the lie at the center of the book. When the documentary reveals Steffen, this shot should haunt the audience."
+      }
+    ],
+    "visual_callbacks": [
+      "C19's dock rescue must be visually referenced when Steffen is named later — the same dock, the same water, but the figure diving in should be understood as Steffen, not Charrière. The audience should mentally replace the figure in C19's dive shot.",
+      "C19's golden-warm dock light must contrast with C21's black moonlit ocean — both are water scenes, but one is deceptively warm and heroic, the other is cold and real."
+    ]
+  },
+  "C20": {
+    "cluster_mood": "Calculated defiance against geological indifference — a man studying waves with the patience of a scientist and the desperation of a prisoner, the cliff as both death sentence and escape hatch, the audience holding their breath before the jump",
+    "location_overrides": {
+      "DEVIL_ISLAND_CLIFF": {
+        "visual_state": "Jagged black volcanic basalt under flat grey overcast — the cliff edge raw and unprotected, no railing, no path, just fractured columnar rock dropping fifteen meters to churning white foam below. Burlap sacks stuffed with coconuts stacked near the edge, rough tan-brown against black rock. Stunted wind-bent trees cling to the rock behind the cliff edge, leaning permanently away from the Atlantic wind. The ocean beyond is dark blue-grey with heavy swells rolling in sequence. Spray hangs in the air as a fine mist. Low stone ruins of the island's structures visible in the far background.",
+        "camera_philosophy": "Two distinct phases. OBSERVATION phase: locked tripod, 85mm compression, Charrière watching the ocean from the cliff edge — patient, still, clinical. The camera mimics his patience. Shoot the waves in sequence to make the audience count with him. JUMP phase: sudden shift to wide 24mm, the full scale of cliff-to-ocean revealed, vertigo-inducing downward angles over the edge. The transition from tight observation to wide action is the visual pivot. Never shoot the jump from a safe angle — the camera must feel the height.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide 24mm from behind Charrière at the cliff edge: his figure stands at the very lip of black volcanic basalt, wind pressing his white uniform against his body, the Atlantic stretching to the horizon as a dark blue-grey mass. Below, fifteen meters of jagged black cliff face dropping to white churning foam. The scale is devastating — man against geology. Burlap sacks of coconuts stacked to his left. A stunted wind-bent tree leans away from the ocean to his right.",
+        "role": "establish_wide",
+        "narrative_function": "The most iconic image in the Papillon mythology — the man on the cliff — rendered here as documentary reality check. This exact framing is what Steve McQueen performed. The audience sees the image they know from the poster, but now with the knowledge that Charrière was never here."
+      },
+      {
+        "description": "Locked tripod 85mm: the ocean surface fills the frame — six sequential waves rolling in, each one similar, the swells dark blue-grey with white caps. Then the seventh wave, visibly larger, its crest higher, its pull stronger, the foam pattern different. The camera does not move. The audience counts.",
+        "role": "object_insert",
+        "narrative_function": "Lisette — the seventh wave. The escape plan rendered as pure observation. The audience participates in the counting, feels the logic, understands the plan. This patience is what makes the bestseller work — and what makes the lie so effective."
+      },
+      {
+        "description": "Burlap sack tumbling off the black cliff edge — shot from above looking straight down. The tan-brown sack falls against the jagged black basalt face, shrinking as it drops toward the churning white foam fifteen meters below. The foam fills the bottom of the frame. The sack hits water and bobs — it floats. The current grabs it and pulls it sideways, away from the rocks.",
+        "role": "action_wide",
+        "narrative_function": "The test — coconuts as proof of concept. This practical moment sells the escape plan's logic and builds the tension before the human jump. The audience watches the sack survive and understands what comes next."
+      },
+      {
+        "description": "Charrière at the cliff edge, knees bent, body coiled forward over the drop — the instant before the jump. Shot from a low angle to his right: his profile against grey overcast sky, the Atlantic wind pulling at his hair and uniform, the void of air and then ocean visible beyond the rock edge beneath his feet. His hands grip a burlap sack of coconuts. His jaw is set. The butterfly tattoo visible at his open collar.",
+        "role": "character_medium",
+        "narrative_function": "The last frame before free fall — the moment the bestseller burns into every reader's memory. Held for a beat longer than comfortable. The audience knows this jump never happened, but the image still works on them. That tension between knowledge and feeling is the documentary's thesis."
+      }
+    ],
+    "visual_callbacks": [
+      "C20's cliff-edge wide shot is THE signature image of Papillon mythology — when the documentary later reveals Charrière was never on Devil's Island, the audience should mentally return to this frame and feel its emptiness. The same cliff, no figure.",
+      "C20's coconut sack test must visually connect to C21's coconut raft on open water — same burlap, same tan-brown material, but the context shifts from controlled experiment to survival."
+    ]
+  },
+  "C21": {
+    "cluster_mood": "Cold Atlantic terror — two men on makeshift rafts in moonlit darkness, the mythology stripped to its most primal image, the companion's death by quicksand landing like a physical blow",
+    "location_overrides": {
+      "DEVILS_ISLAND_OPEN_WATER": {
+        "visual_state": "Near-total darkness — black Atlantic water stretching in every direction, no land visible except the receding dark silhouette of Devil's Island's volcanic rocks behind. Cool blue-white moonlight creates a single silver reflection path on the water surface. Swells rise and fall as dark masses with silver crests. Two burlap sacks of coconuts bob on the water — dark tan shapes barely distinguishable from the black sea. Reef breaks visible as faint grey-white foam lines in the distance. No other light source. The sky is dark with scattered stars.",
+        "camera_philosophy": "Water-level only — the camera sits on the ocean surface with the figures. 35mm wide to establish the terrifying scale of dark water around tiny makeshift rafts. Then 85mm tight on faces, hands gripping wet burlap, moonlit water rushing past at eye level. The horizon is gone — sea and sky merge into a single dark mass. Shoot everything with the cold blue-white moonlight as the only source — no fill, no warmth. When Sylvain sinks, the camera stays at water level and watches from Charrière's raft — does not follow him down. The surface closes. The camera holds on where he was.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Wide 35mm at water level: two dark shapes on burlap coconut rafts — tiny warm figures on dark water, separated by three meters of black ocean. Moonlight catches the silver-white reflection path between them. Devil's Island recedes as a black jagged silhouette against a marginally lighter sky behind them. The swells lift and drop the rafts — one figure crests a swell while the other disappears into a trough. The scale is immense and the figures are nothing.",
+        "role": "establish_wide",
+        "narrative_function": "The aftermath of the cliff jump — two men adrift in the Atlantic night. This wide shot establishes the vulnerability that the bestseller's adventure prose can only describe but the visual makes visceral. The receding island silhouette confirms there is no going back."
+      },
+      {
+        "description": "Tight 85mm on Charrière's hands gripping wet burlap sacking — fingers white against dark tan-brown fabric, salt water streaming over his knuckles, coconut husk fibers rough and dark between his fingers. The ocean surface rushes past at hand level, black water with faint silver moonlight ripples. His grip is desperate — tendons visible, skin puckered from hours of salt water.",
+        "role": "object_insert",
+        "narrative_function": "The physical reality of the coconut raft — not adventure-story heroism but a man clinging to wet sacking in black water. The hands that will later write this story as autobiography, gripping material that barely floats."
+      },
+      {
+        "description": "Medium shot from Charrière's raft looking toward Sylvain: Sylvain's figure stands upright on what looks like shallow water — three hundred yards from shore, the brown murky shallows replacing the black Atlantic. His legs are already sinking. The water is at his knees. His arms reach sideways for balance. Behind him, the faintest grey-brown line of the mainland shore. He is looking down at his own disappearing legs. The quicksand pulls evenly — no splash, no violence, just steady downward.",
+        "role": "character_medium",
+        "narrative_function": "Sylvain's death — the most devastating moment in the bestseller, rendered from Charrière's helpless POV. The audience watches a man sink into what looked like safety. The stillness of the quicksand — no dramatic struggle, just quiet disappearance — is worse than any violence."
+      },
+      {
+        "description": "Wide shot from water level: the surface of brown murky water where Sylvain stood — now flat, undisturbed, small waves washing over the spot as if nothing happened. In the left third of frame, Charrière on his raft, gripping wet coconut husks, salt burning his eyes, staring at the empty water. In the background, the dark line of mainland shore. The gap between him and where Sylvain was is the center of the frame — empty water, the real subject of the shot.",
+        "role": "action_wide",
+        "narrative_function": "The absence — the frame holds on empty water where a man just was. This is the image five million readers carry from the book. The empty center of the frame is the documentary's visual thesis: the hole where the real stories should be, filled with nothing."
+      }
+    ],
+    "visual_callbacks": [
+      "C21's water-level wide must mirror C15's open-ocean wide — same framing ratio, same horizon placement, but C15 is daylight blue-green adventure and C21 is moonlit black terror. The mythology's tone shifts from adventure to death.",
+      "C21's final empty-water shot — the flat surface where Sylvain vanished — must visually rhyme with the documentary's later revelation that this story may belong to someone else entirely. The empty water becomes a metaphor for erasure that callbacks to every absent name in the film."
+    ]
+  }
+}

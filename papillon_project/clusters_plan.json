@@ -1,0 +1,662 @@
+{
+  "clusters": [
+    {
+      "cluster_id": "C01",
+      "name": "HOSPITAL_OPENING",
+      "act": "I",
+      "script_blocks": [
+        "0:00",
+        "0:17",
+        "0:22",
+        "0:38",
+        "0:40"
+      ],
+      "location_tag": "ANDRE_BOURON_HOSPITAL_WARD",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "establishment",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "calculating",
+      "state_field_1": "alert",
+      "state_field_2": "disciplined",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C02",
+      "name": "CARACAS_NOTEBOOK",
+      "act": "I",
+      "script_blocks": [
+        "0:54",
+        "1:03",
+        "1:05",
+        "1:12"
+      ],
+      "location_tag": "CARACAS_RESTAURANT",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "reveal",
+      "lighting_mood": "professional_warm",
+      "character_state": "calculating",
+      "state_field_1": "relaxed",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C03",
+      "name": "STEFFEN_REVEAL",
+      "act": "I",
+      "script_blocks": [
+        "1:15",
+        "1:26",
+        "1:28"
+      ],
+      "location_tag": "ANDRE_BOURON_HOSPITAL_WARD",
+      "cast_tags": "CHARRIERE,STEFFEN",
+      "cluster_type": "reveal",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "defeated",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C04",
+      "name": "PARIS_TRIAL",
+      "act": "II",
+      "script_blocks": [
+        "1:32",
+        "1:38",
+        "1:58",
+        "2:15",
+        "2:20",
+        "2:38",
+        "2:44"
+      ],
+      "location_tag": "PALAIS_DE_JUSTICE_COURTROOM",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "collapse",
+      "lighting_mood": "judicial_overhead",
+      "character_state": "defiant",
+      "state_field_1": "cornered",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C05",
+      "name": "PRISON_SHIP",
+      "act": "II",
+      "script_blocks": [
+        "2:51"
+      ],
+      "location_tag": "MARTINIERE_BELOW_DECK",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "process",
+      "lighting_mood": "bare_bulb",
+      "character_state": "cornered",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C06",
+      "name": "DOCK_ARRIVAL",
+      "act": "II",
+      "script_blocks": [
+        "3:07"
+      ],
+      "location_tag": "SAINT_LAURENT_DOCK",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "establishment",
+      "lighting_mood": "civic_bright",
+      "character_state": "alert",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C07",
+      "name": "DEATH_SYSTEM",
+      "act": "II",
+      "script_blocks": [
+        "3:18"
+      ],
+      "location_tag": "COLONY_SHARK_CHANNEL",
+      "cast_tags": "",
+      "cluster_type": "threat",
+      "lighting_mood": "surveillance_fixed",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C08",
+      "name": "PRISON_CELLS",
+      "act": "II",
+      "script_blocks": [
+        "3:33"
+      ],
+      "location_tag": "SAINT_LAURENT_PRISON_CELLS",
+      "cast_tags": "",
+      "cluster_type": "threat",
+      "lighting_mood": "bare_bulb",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C09",
+      "name": "HOSPITAL_COLLECTOR",
+      "act": "III",
+      "script_blocks": [
+        "3:45",
+        "3:58",
+        "4:02",
+        "4:12",
+        "4:29",
+        "4:30",
+        "4:56",
+        "5:08"
+      ],
+      "location_tag": "ANDRE_BOURON_HOSPITAL_WARD",
+      "cast_tags": "CHARRIERE,STEFFEN",
+      "cluster_type": "process",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "calculating",
+      "state_field_1": "alert",
+      "state_field_2": "disciplined",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C10",
+      "name": "FIRST_ESCAPE_SOLITARY",
+      "act": "III",
+      "script_blocks": [
+        "5:25"
+      ],
+      "location_tag": "ILE_SAINT_JOSEPH_SOLITARY",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "collapse",
+      "lighting_mood": "bare_bulb",
+      "character_state": "cornered",
+      "state_field_1": "defiant",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C11",
+      "name": "CASCADES_ESCAPE",
+      "act": "III",
+      "script_blocks": [
+        "5:45"
+      ],
+      "location_tag": "CASCADES_FOREST_CAMP",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "decision",
+      "lighting_mood": "bare_bulb",
+      "character_state": "urgent",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C12",
+      "name": "CARACAS_EXILE",
+      "act": "III",
+      "script_blocks": [
+        "6:05"
+      ],
+      "location_tag": "CARACAS_RESTAURANT",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "establishment",
+      "lighting_mood": "professional_warm",
+      "character_state": "relaxed",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C13",
+      "name": "BOOKSHOP_INSPIRATION",
+      "act": "III",
+      "script_blocks": [
+        "6:10"
+      ],
+      "location_tag": "CARACAS_FRENCH_BOOKSHOP",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "decision",
+      "lighting_mood": "office_neutral",
+      "character_state": "alert",
+      "state_field_1": "calculating",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C14",
+      "name": "WRITING_NOTEBOOKS",
+      "act": "III",
+      "script_blocks": [
+        "6:30",
+        "6:34",
+        "6:52",
+        "6:58",
+        "6:59",
+        "7:07"
+      ],
+      "location_tag": "CARACAS_RESTAURANT",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "process",
+      "lighting_mood": "professional_warm",
+      "character_state": "urgent",
+      "state_field_1": "calculating",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C15",
+      "name": "BOOK_OPEN_WATER_ESCAPE",
+      "act": "IV",
+      "script_blocks": [
+        "7:22"
+      ],
+      "location_tag": "COASTAL_ESCAPE_BOAT",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "process",
+      "lighting_mood": "civic_bright",
+      "character_state": "urgent",
+      "state_field_1": "defiant",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C16",
+      "name": "BOOK_LA_GUAJIRA",
+      "act": "IV",
+      "script_blocks": [
+        "7:51"
+      ],
+      "location_tag": "LA_GUAJIRA_VILLAGE",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "process",
+      "lighting_mood": "civic_bright",
+      "character_state": "cornered",
+      "state_field_1": "alert",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C17",
+      "name": "BOOK_SOLITARY_RETURN",
+      "act": "IV",
+      "script_blocks": [
+        "8:02"
+      ],
+      "location_tag": "ILE_SAINT_JOSEPH_SOLITARY",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "collapse",
+      "lighting_mood": "bare_bulb",
+      "character_state": "defeated",
+      "state_field_1": "cornered",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C18",
+      "name": "BOOK_ESCAPE_ATTEMPTS",
+      "act": "IV",
+      "script_blocks": [
+        "8:11"
+      ],
+      "location_tag": "SAINT_LAURENT_PRISON_CELLS",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "process",
+      "lighting_mood": "bare_bulb",
+      "character_state": "defiant",
+      "state_field_1": "cornered",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C19",
+      "name": "BOOK_SHARK_RESCUE",
+      "act": "IV",
+      "script_blocks": [
+        "8:26",
+        "8:29",
+        "8:38"
+      ],
+      "location_tag": "COLONY_WATERFRONT_DOCK",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "reveal",
+      "lighting_mood": "civic_bright",
+      "character_state": "urgent",
+      "state_field_1": "defiant",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C20",
+      "name": "BOOK_DEVIL_ISLAND_JUMP",
+      "act": "IV",
+      "script_blocks": [
+        "8:50",
+        "9:06",
+        "9:26",
+        "9:27",
+        "9:42",
+        "9:44"
+      ],
+      "location_tag": "DEVIL_ISLAND_CLIFF",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "decision",
+      "lighting_mood": "civic_bright",
+      "character_state": "calculating",
+      "state_field_1": "defiant",
+      "state_field_2": "alert",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C21",
+      "name": "BOOK_OPEN_WATER_DRIFT",
+      "act": "IV",
+      "script_blocks": [
+        "9:45",
+        "10:02",
+        "10:04"
+      ],
+      "location_tag": "DEVILS_ISLAND_OPEN_WATER",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "threat",
+      "lighting_mood": "sodium_night",
+      "character_state": "urgent",
+      "state_field_1": "cornered",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C22",
+      "name": "BOOK_QUICKSAND",
+      "act": "IV",
+      "script_blocks": [
+        "10:14",
+        "10:21",
+        "10:22",
+        "10:36"
+      ],
+      "location_tag": "QUICKSAND_SHORE",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "collapse",
+      "lighting_mood": "civic_bright",
+      "character_state": "cornered",
+      "state_field_1": "urgent",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C23",
+      "name": "MYTH_DECONSTRUCTED",
+      "act": "V",
+      "script_blocks": [
+        "10:42"
+      ],
+      "location_tag": "DEVIL_ISLAND_CLIFF",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "reveal",
+      "lighting_mood": "civic_bright",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C24",
+      "name": "PUBLICATION_SUCCESS",
+      "act": "V",
+      "script_blocks": [
+        "11:04"
+      ],
+      "location_tag": "CARACAS_FRENCH_BOOKSHOP",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "process",
+      "lighting_mood": "office_neutral",
+      "character_state": "relaxed",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C25",
+      "name": "PARDON_RETURN",
+      "act": "V",
+      "script_blocks": [
+        "11:20",
+        "11:24"
+      ],
+      "location_tag": "PALAIS_DE_JUSTICE_COURTROOM",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "reveal",
+      "lighting_mood": "judicial_overhead",
+      "character_state": "relaxed",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C26",
+      "name": "TRUTH_REVEALED",
+      "act": "V",
+      "script_blocks": [
+        "11:28",
+        "11:32",
+        "11:35",
+        "12:00"
+      ],
+      "location_tag": "ANDRE_BOURON_HOSPITAL_WARD",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "reveal",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C27",
+      "name": "OFFICIAL_RESPONSE",
+      "act": "V",
+      "script_blocks": [
+        "12:06",
+        "12:18"
+      ],
+      "location_tag": "PALAIS_DE_JUSTICE_COURTROOM",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "collapse",
+      "lighting_mood": "judicial_overhead",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C28",
+      "name": "STEFFEN_TRUTH",
+      "act": "V",
+      "script_blocks": [
+        "12:34",
+        "12:36",
+        "12:44",
+        "12:46",
+        "12:56",
+        "13:06"
+      ],
+      "location_tag": "COLONY_WATERFRONT_DOCK",
+      "cast_tags": "STEFFEN",
+      "cluster_type": "reveal",
+      "lighting_mood": "civic_bright",
+      "character_state": "defiant",
+      "state_field_1": "urgent",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C29",
+      "name": "CHARRIERE_CONFRONTED",
+      "act": "V",
+      "script_blocks": [
+        "13:07",
+        "13:14",
+        "13:18",
+        "13:23"
+      ],
+      "location_tag": "CARACAS_RESTAURANT",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "collapse",
+      "lighting_mood": "professional_warm",
+      "character_state": "careless",
+      "state_field_1": "relaxed",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C30",
+      "name": "CHARLES_BRUNIER",
+      "act": "VI",
+      "script_blocks": [
+        "13:30",
+        "13:33",
+        "14:12",
+        "14:22",
+        "14:23",
+        "14:35",
+        "14:40"
+      ],
+      "location_tag": "DOMONT_RETIREMENT_HOME",
+      "cast_tags": "",
+      "cluster_type": "reveal",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "defeated",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C31",
+      "name": "CHARRIERE_DEATH",
+      "act": "VI",
+      "script_blocks": [
+        "14:50",
+        "15:00"
+      ],
+      "location_tag": "CARACAS_RESTAURANT",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "collapse",
+      "lighting_mood": "professional_warm",
+      "character_state": "defeated",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C32",
+      "name": "COLONY_LEGACY",
+      "act": "VII",
+      "script_blocks": [
+        "15:06",
+        "15:29",
+        "15:34"
+      ],
+      "location_tag": "COLONY_SHARK_CHANNEL",
+      "cast_tags": "",
+      "cluster_type": "process",
+      "lighting_mood": "surveillance_fixed",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C33",
+      "name": "NOTEBOOK_MEMORIAL",
+      "act": "VII",
+      "script_blocks": [
+        "15:51"
+      ],
+      "location_tag": "CARACAS_RESTAURANT",
+      "cast_tags": "CHARRIERE",
+      "cluster_type": "reveal",
+      "lighting_mood": "professional_warm",
+      "character_state": "calculating",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C34",
+      "name": "TOURIST_MEMORIAL",
+      "act": "VII",
+      "script_blocks": [
+        "16:00",
+        "16:24"
+      ],
+      "location_tag": "ILE_ROYALE_CELL_47",
+      "cast_tags": "",
+      "cluster_type": "reveal",
+      "lighting_mood": "civic_bright",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C35",
+      "name": "STEFFEN_ELEGY",
+      "act": "VII",
+      "script_blocks": [
+        "16:27"
+      ],
+      "location_tag": "COLONY_WATERFRONT_DOCK",
+      "cast_tags": "STEFFEN",
+      "cluster_type": "collapse",
+      "lighting_mood": "civic_bright",
+      "character_state": "defiant",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    },
+    {
+      "cluster_id": "C36",
+      "name": "BRUNIER_ELEGY",
+      "act": "VII",
+      "script_blocks": [
+        "16:33",
+        "16:40"
+      ],
+      "location_tag": "DOMONT_RETIREMENT_HOME",
+      "cast_tags": "",
+      "cluster_type": "collapse",
+      "lighting_mood": "fluorescent_institutional",
+      "character_state": "defeated",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "cluster_id": "C37",
+      "name": "CELL_47_ENDING",
+      "act": "VII",
+      "script_blocks": [
+        "16:45",
+        "17:02",
+        "17:06",
+        "17:08"
+      ],
+      "location_tag": "ILE_ROYALE_CELL_47",
+      "cast_tags": "",
+      "cluster_type": "reveal",
+      "lighting_mood": "civic_bright",
+      "character_state": "n/a",
+      "state_field_1": "n/a",
+      "state_field_2": "n/a",
+      "aspect_ratio": "2.39:1"
+    }
+  ]
+}

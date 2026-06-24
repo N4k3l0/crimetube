@@ -1,0 +1,134 @@
+{
+  "shot_type": [
+    "narrative",
+    "expository",
+    "atmospheric",
+    "transitional"
+  ],
+  "shot_role": {
+    "values": [
+      "establish_wide",
+      "action_wide",
+      "reality_wide",
+      "character_medium",
+      "character_reaction",
+      "aerial_wide"
+    ]
+  },
+  "shot_priority": {
+    "values": [
+      "anchor",
+      "supporting",
+      "accent"
+    ]
+  },
+  "cluster_type": {
+    "values": [
+      "establishment",
+      "reveal",
+      "process",
+      "collapse",
+      "decision",
+      "threat"
+    ]
+  },
+  "lens_type": [
+    "anamorphic",
+    "spherical",
+    "macro"
+  ],
+  "focal_length_mm": [
+    24,
+    35,
+    50,
+    85,
+    null
+  ],
+  "camera_move": [
+    "static",
+    "slow_push",
+    "slow_pull",
+    "slow_pan",
+    "slow_tilt",
+    "tracking",
+    "crane_down",
+    "crane_up",
+    "handheld_drift",
+    "dolly_in",
+    "dolly_out",
+    "orbit"
+  ],
+  "motion_intensity": {
+    "values": [
+      "still",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "camera_relationship": {
+    "values": [
+      "objective",
+      "subjective",
+      "surveillance",
+      "documentary",
+      "intimate"
+    ]
+  },
+  "video_mode": [
+    "image_to_video",
+    "prompt_to_video"
+  ],
+  "beat_type": [
+    "scene",
+    "exposition",
+    "transition",
+    "montage",
+    "beat",
+    "climax",
+    "denouement"
+  ],
+  "lighting_mood": {
+    "values": [
+      "fluorescent_institutional",
+      "sodium_night",
+      "office_neutral",
+      "bare_bulb",
+      "professional_warm",
+      "surveillance_fixed",
+      "interrogation_flat",
+      "judicial_overhead",
+      "monitor_glow",
+      "suburban_incandescent",
+      "civic_bright"
+    ],
+    "notes": {
+      "fluorescent_institutional": "Flat institutional white with slight green cast",
+      "sodium_night": "Harsh orange pool on asphalt, deep shadow in alcoves",
+      "office_neutral": "Neutral commercial white — ordinary, unremarkable",
+      "bare_bulb": "Harsh downward yellow cone, deep shadows on walls",
+      "professional_warm": "Professional clean warmth on dark wood surfaces",
+      "surveillance_fixed": "Cold flat white from directly above — no shadow",
+      "interrogation_flat": "Harsh flat directly overhead white — no fill",
+      "judicial_overhead": "Warm formal overhead from brass ceiling fixtures",
+      "monitor_glow": "Cool blue phosphor glow on faces against dark walls",
+      "suburban_incandescent": "Warm suburban normalcy",
+      "civic_bright": "Bright flat institutional white — public, official"
+    }
+  },
+  "character_state": {
+    "values": [
+      "calculating",
+      "urgent",
+      "disciplined",
+      "relaxed",
+      "careless",
+      "cornered",
+      "cooperating",
+      "defiant",
+      "defeated",
+      "alert",
+      "formal"
+    ]
+  }
+}

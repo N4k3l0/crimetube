@@ -1,0 +1,17 @@
+[
+  {"show": "Historical", "title": "Bangladesh Bank SWIFT Heist", "case": "North Korean hackers Lazarus Group stole $81 million from Bangladesh Bank via SWIFT 2016 attempted $1 billion typo saved $850 million", "category": "heist"},
+  {"show": "Historical", "title": "Albert Gonzalez TJX Hack", "case": "Albert Gonzalez stole 170 million credit card numbers TJX Heartland largest data breach in history Secret Service informant double agent", "category": "fraud"},
+  {"show": "Historical", "title": "Silk Road Ross Ulbricht", "case": "Ross Ulbricht Dread Pirate Roberts built Silk Road dark web drug marketplace $1.2 billion in Bitcoin FBI agent corruption", "category": "fraud"},
+  {"show": "Historical", "title": "Vladimir Levin Citibank Hack", "case": "Vladimir Levin Russian hacker stole $10 million from Citibank 1994 first major online bank robbery", "category": "heist"},
+  {"show": "Historical", "title": "Kevin Mitnick", "case": "Kevin Mitnick most wanted computer criminal FBI manhunt 1990s hacked into dozens of networks social engineering pioneer", "category": "fraud"},
+  {"show": "Historical", "title": "Max Butler Iceman", "case": "Max Butler Iceman hacker stole 2 million credit card numbers ran underground carder forum FBI double agent", "category": "fraud"},
+  {"show": "Historical", "title": "Carbanak Bank Heist", "case": "Carbanak gang stole $1 billion from 100 banks worldwide 2013-2015 made ATMs spit cash remotely malware", "category": "heist"},
+  {"show": "Historical", "title": "2020 Twitter Bitcoin Hack", "case": "17-year-old Graham Ivan Clark hacked 130 celebrity Twitter accounts Obama Elon Musk Bitcoin giveaway scam $110,000", "category": "fraud"},
+  {"show": "Historical", "title": "SolarWinds Supply Chain Attack", "case": "Russian hackers compromised SolarWinds software update infiltrated US government agencies and Fortune 500 companies 2020", "category": "other"},
+  {"show": "Historical", "title": "WannaCry Ransomware", "case": "WannaCry ransomware attacked 200,000 computers 150 countries 2017 North Korea NHS hospitals shut down used stolen NSA exploit", "category": "other"},
+  {"show": "Historical", "title": "Sony Pictures Hack", "case": "North Korea Guardians of Peace hacked Sony Pictures 2014 leaked emails movies The Interview Kim Jong-un retaliation", "category": "other"},
+  {"show": "Historical", "title": "Stuxnet Iran Nuclear", "case": "Stuxnet US-Israel cyberweapon destroyed Iran nuclear centrifuges 2010 first digital weapon to cause physical destruction", "category": "other"},
+  {"show": "Historical", "title": "Ellis Pinsky SIM Swap", "case": "15-year-old Ellis Pinsky SIM swapped crypto investor Michael Terpin stole $24 million from his bedroom 2018", "category": "fraud"},
+  {"show": "Historical", "title": "Hushpuppi Email Fraud", "case": "Ramon Abbas Hushpuppi Nigerian Instagram influencer $300 million business email compromise fraud luxury lifestyle Dubai arrest", "category": "fraud"},
+  {"show": "Historical", "title": "Evaldas Rimasauskas Google Facebook Scam", "case": "Lithuanian man Evaldas Rimasauskas tricked Google and Facebook into wiring $123 million via fake invoices impersonated Quanta Computer", "category": "fraud"}
+]

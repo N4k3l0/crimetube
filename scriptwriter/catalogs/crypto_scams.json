@@ -1,0 +1,17 @@
+[
+  {"show": "Historical", "title": "Bybit $1.5 Billion Heist", "case": "Lazarus Group North Korea stole $1.5 billion from Bybit exchange February 2025 largest crypto heist in history", "category": "heist"},
+  {"show": "Historical", "title": "Ronin Network Axie Infinity Hack", "case": "Lazarus Group stole $625 million from Ronin Network Axie Infinity game 2022 social engineering fake job offer", "category": "heist"},
+  {"show": "Historical", "title": "Mt. Gox Collapse", "case": "Mt Gox Bitcoin exchange lost $350 million in Bitcoin 2014 handled 70% of all Bitcoin transactions CEO Mark Karpeles arrested", "category": "fraud"},
+  {"show": "Historical", "title": "OneCoin Cryptoqueen", "case": "Ruja Ignatova OneCoin $4 billion crypto Ponzi scheme Cryptoqueen vanished 2017 FBI Most Wanted still missing", "category": "fraud"},
+  {"show": "Historical", "title": "Bitfinex Crypto Couple", "case": "Ilya Lichtenstein Heather Morgan Razzlekhan $4.5 billion Bitfinex Bitcoin hack 2016 rapper couple arrested with $3.6 billion seized", "category": "heist"},
+  {"show": "Historical", "title": "FTX Sam Bankman-Fried", "case": "Sam Bankman-Fried FTX crypto exchange $8 billion fraud customer funds used for Alameda Research political donations 25 years prison", "category": "fraud"},
+  {"show": "Historical", "title": "BitConnect Ponzi", "case": "BitConnect $3.4 billion crypto Ponzi scheme promised returns via trading bot Satish Kumbhani founder disappeared", "category": "fraud"},
+  {"show": "Historical", "title": "QuadrigaCX Mystery Death", "case": "Gerald Cotten QuadrigaCX founder died in India with sole passwords to $190 million in crypto wallets were empty all along", "category": "fraud"},
+  {"show": "Historical", "title": "Poly Network DeFi Hack", "case": "Hacker stole $611 million from Poly Network 2021 then returned all funds called it a security lesson Mr White Hat", "category": "heist"},
+  {"show": "Historical", "title": "Africrypt Brothers Vanish", "case": "Ameer and Raees Cajee Africrypt South Africa brothers vanished with $3.6 billion in Bitcoin 2021", "category": "fraud"},
+  {"show": "Historical", "title": "Do Kwon Terra Luna Collapse", "case": "Do Kwon Terra Luna stablecoin collapse wiped $40 billion in days 2022 fled South Korea arrested Montenegro Interpol", "category": "fraud"},
+  {"show": "Historical", "title": "Coincheck NEM Hack", "case": "Coincheck Japanese exchange hacked $400 million in NEM stolen 2018 kept crypto in hot wallet", "category": "heist"},
+  {"show": "Historical", "title": "3AC Three Arrows Capital", "case": "Su Zhu Kyle Davies Three Arrows Capital $3 billion crypto hedge fund collapse 2022 fled on yacht arrested", "category": "fraud"},
+  {"show": "Historical", "title": "Celsius Network Fraud", "case": "Alex Mashinsky Celsius Network crypto lending platform $4.7 billion customer deposits used funds for trading losses lied about safety", "category": "fraud"},
+  {"show": "Historical", "title": "DAO Hack Ethereum Fork", "case": "The DAO hack 2016 $60 million in Ether stolen through smart contract exploit forced Ethereum to hard fork splitting the blockchain", "category": "heist"}
+]

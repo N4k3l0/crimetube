@@ -1,0 +1,24 @@
+{
+  "_comment": "Base enum fields are universal. Project-specific fields (lighting_mood, character_state, etc.) are added by extract_project_data.py",
+  "shot_type": ["narrative", "expository", "atmospheric", "transitional"],
+  "shot_role": {
+    "values": ["establish_wide", "action_wide", "reality_wide", "character_medium", "character_reaction", "aerial_wide"]
+  },
+  "shot_priority": {
+    "values": ["anchor", "supporting", "accent"]
+  },
+  "cluster_type": {
+    "values": ["establishment", "reveal", "process", "collapse", "decision", "threat"]
+  },
+  "lens_type": ["anamorphic", "spherical", "macro"],
+  "focal_length_mm": [24, 35, 50, 85, null],
+  "camera_move": ["static", "slow_push", "slow_pull", "slow_pan", "slow_tilt", "tracking", "crane_down", "crane_up", "handheld_drift", "dolly_in", "dolly_out", "orbit"],
+  "motion_intensity": {
+    "values": ["still", "low", "medium", "high"]
+  },
+  "camera_relationship": {
+    "values": ["objective", "subjective", "surveillance", "documentary", "intimate"]
+  },
+  "video_mode": ["image_to_video", "prompt_to_video"],
+  "beat_type": ["scene", "exposition", "transition", "montage", "beat", "climax", "denouement"]
+}

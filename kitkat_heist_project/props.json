@@ -1,0 +1,309 @@
+{
+  "props": [
+    {
+      "tag": "CHOCOLATE_RACE_CAR",
+      "name": "KitKat Formula One chocolate bar",
+      "description": "A miniature Formula One race car shaped chocolate bar, part of a limited KitKat production run. Small enough to hold in one hand, wrapped in branded packaging with an eight-digit batch code printed on the back. 413,000 of them totaling twelve tonnes.",
+      "significance": "The central object of the heist that transforms from marketing novelty to criminal evidence to symbol of systemic indifference toward cargo crime.",
+      "associated_characters": [
+        "MIKE_DAWBER",
+        "TRUCK_DRIVER"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "tag": "REFRIGERATED_TRUCK",
+      "name": "Refrigerated curtain-sided lorry",
+      "description": "A twelve-tonne refrigerated truck with canvas curtain sides held taut by tensioning straps, openable from any point along the trailer's length. Large commercial vehicle with a cab up front and a long trailer behind.",
+      "significance": "The vulnerable vessel whose very design — optimized for efficiency over security — embodies the systemic failure at the heart of the story.",
+      "associated_characters": [
+        "TRUCK_DRIVER"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II"
+      ]
+    },
+    {
+      "tag": "FAKE_UNIFORMS",
+      "name": "Fake police uniforms",
+      "description": "Convincing replicas of Italian police uniforms worn by the hijackers, complete with visible badges, authoritative enough to fool a professional truck driver on a highway shoulder.",
+      "significance": "The primary tool of deception that makes the heist possible — the con works because the uniforms invoke unquestioned institutional authority.",
+      "associated_characters": [
+        "TRUCK_DRIVER"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II"
+      ]
+    },
+    {
+      "tag": "FAKE_BADGES",
+      "name": "Counterfeit police badges",
+      "description": "Badges displayed by the fake officers, visible to the truck driver as they approach the cab. Small metallic or laminated credentials designed to pass a brief visual inspection.",
+      "significance": "A detail that reinforces the sophistication of the impersonation and the driver's inability to distinguish real authority from manufactured authority.",
+      "associated_characters": [
+        "TRUCK_DRIVER"
+      ],
+      "appears_in_acts": [
+        "I"
+      ]
+    },
+    {
+      "tag": "ZIP_TIES",
+      "name": "Zip ties",
+      "description": "Thin plastic cable ties used to bind the driver's wrists, cinched tight before he can process what is happening. Small, disposable, cheap restraints.",
+      "significance": "A recurring motif — cheap, disposable restraints that appear in heist after heist, linking the KitKat job to a continent-wide pattern of cargo crime.",
+      "associated_characters": [
+        "TRUCK_DRIVER"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II",
+        "V"
+      ]
+    },
+    {
+      "tag": "DAWBER_CASE_FILES",
+      "name": "Dawber's case files",
+      "description": "Stacks of paper reports and digital files accumulating on a desk in a windowless office in Coventry, representing five thousand cases a year of cargo crime across the UK and Europe.",
+      "significance": "The physical manifestation of Dawber's impossible workload — one detective, five thousand cases, and a number that only climbs.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "II",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "tag": "SLASHED_CURTAIN_SIDE",
+      "name": "Slashed truck curtain",
+      "description": "Canvas trailer sides bearing distinctive knife cuts — a number-seven incision for whisky hunters, a clean horizontal 'letterbox' slit for laptop hunters — each pattern readable like a criminal signature to a trained eye.",
+      "significance": "Dawber's forensic alphabet — the cuts reveal which gang struck, what they wanted, and where the goods will be fenced.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "II"
+      ]
+    },
+    {
+      "tag": "DAWBER_SPREADSHEET",
+      "name": "Dawber's loss spreadsheet",
+      "description": "A detailed digital spreadsheet documenting seven hundred million pounds in annual UK cargo theft losses, with data showing a four-hundred-thirty-eight percent rise in EU cargo theft reports between 2022 and 2023.",
+      "significance": "The weapon Dawber brings to committee briefings year after year — irrefutable numbers that are acknowledged and then ignored.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "II",
+        "IV"
+      ]
+    },
+    {
+      "tag": "NESTLE_PRESS_RELEASE",
+      "name": "Nestlé press release",
+      "description": "A corporate press statement titled 'Thieves Make a Break For It as 12 Tonnes of KITKAT Go Missing,' distributed via paid wire service, blending brand humor with crime reporting.",
+      "significance": "The moment the heist becomes a global media event — a carefully controlled corporate narrative that turns a crime into content.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "BATCH_CODE_TRACKER",
+      "name": "KitKat batch code tracker",
+      "description": "An online tool launched April 1st, 2026, where consumers enter the eight-digit code printed on the back of their KitKat bar to check if it matches the stolen shipment.",
+      "significance": "Transforms every stolen chocolate bar into a potential tracking device, turning consumers across Europe into unwitting investigators.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "GOLFING_EQUIPMENT_PALLETS",
+      "name": "Stolen golfing equipment pallets",
+      "description": "Seventeen pallets of golfing gear worth a million pounds, stacked in a dusty Bradford warehouse, stolen three weeks prior from a motorway service station.",
+      "significance": "Part of the Bradford warehouse haul that demonstrates how stolen cargo is patiently warehoused and slowly laundered into grey-market channels.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "ASICS_TRAINERS_PALLETS",
+      "name": "Stolen Asics trainers pallets",
+      "description": "Eighteen pallets of Asics running shoes stacked behind the golfing equipment in the Bradford warehouse, taken three years earlier from Warwick services.",
+      "significance": "Evidence of the long shelf-life of stolen cargo — goods warehoused for years, proving an organized, patient criminal supply chain.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "LAWNMOWER_PALLETS",
+      "name": "Stolen lawnmower pallets",
+      "description": "Fourteen pallets of lawnmowers found deeper in the Bradford warehouse, stolen five years earlier from the A1 motorway.",
+      "significance": "The oldest goods in the warehouse — five years stolen and still unsold — illustrating the glacial pace of grey-market fencing operations.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "EYELASH_TECHNOLOGY_PALLET",
+      "name": "Eyelash technology pallet",
+      "description": "A single pallet labelled 'Eyelash technology,' worth five hundred thousand pounds, tucked among years of stolen goods in the Bradford warehouse.",
+      "significance": "The absurdist capstone of the Bradford haul — half a million pounds of cosmetic tech hidden among lawnmowers and trainers, illustrating the bizarre breadth of cargo crime.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "GUINNESS_KEGS",
+      "name": "Stolen Guinness kegs",
+      "description": "Four hundred metal beer kegs containing thirty-five thousand pints of Guinness, stolen from Northamptonshire, contributing to a measurable nationwide shortage.",
+      "significance": "A case from Dawber's absurdist catalog that shows cargo theft's real-world ripple effects — enough stolen beer to create a national supply gap.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "CHEDDAR_WHEELS",
+      "name": "Stolen premium cheddar wheels",
+      "description": "Nine hundred fifty wheels of premium cheddar cheese, taken in London — large wax-coated rounds heavy enough to require palletized transport.",
+      "significance": "A headline-grabbing theft that prompted Jamie Oliver to publicly appeal for help finding 'lorryloads of posh cheese,' yet resulted in no arrests.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "BABY_FORMULA_PALLETS",
+      "name": "Stolen baby formula",
+      "description": "Pallets of infant formula powder in branded canisters, vanishing repeatedly from cargo shipments, later discovered selling at eight times retail price in China.",
+      "significance": "Reveals the global sophistication of cargo theft — thieves running their own international supply chain for a product that exploits desperate parents.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "STOLEN_BARBECUES",
+      "name": "Tesco barbecues",
+      "description": "Boxed barbecue grills stolen from a truck in Staffordshire, originally destined for Tesco retail shelves, packaged in standard retail boxing.",
+      "significance": "The perfect closed-loop parable of the broken system — stolen from Tesco's supply chain, laundered through grey markets, and repurchased by Tesco for its own shelves.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "AXES",
+      "name": "Hijackers' axes",
+      "description": "Hand axes wielded by over a dozen masked men during the January 2026 French highway hijacking, visible enough to force two truck drivers out of their cabs within seconds.",
+      "significance": "Mark the escalation from deception to overt violence — the French highway crew didn't bother with fake uniforms, they used raw intimidation.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "SPIKE_STRIPS",
+      "name": "Spike strips",
+      "description": "Metal spike strips laid across both lanes of Italy's A14 motorway, combined with burning vehicles to create an impassable blockade for an armored cash transport.",
+      "significance": "Professional-grade interdiction hardware that demonstrates the military-level planning behind European cargo hijacking operations.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "BURNING_VEHICLES",
+      "name": "Burning roadblock vehicles",
+      "description": "Vehicles set ablaze on Italy's A14 motorway, producing the smell of diesel and melting rubber, used as a physical barricade to halt an armored cash transport.",
+      "significance": "A dramatic escalation tactic on the same highway corridor the KitKat truck would travel weeks later, linking the chocolate heist to a pattern of violent organized crime.",
+      "associated_characters": [],
+      "appears_in_acts": [
+        "III"
+      ]
+    },
+    {
+      "tag": "RECON_DRONES",
+      "name": "Reconnaissance drones",
+      "description": "Small unmanned aerial vehicles documented entering warehouses through open bay doors, conducting thirty minutes of silent aerial surveillance before detection.",
+      "significance": "Represents the technological evolution of cargo crime — criminals adopting surveillance tech faster than the industry can defend against it.",
+      "associated_characters": [
+        "THORSTEN_NEUMANN"
+      ],
+      "appears_in_acts": [
+        "II"
+      ]
+    },
+    {
+      "tag": "GOMORRA_BOOK",
+      "name": "Gomorra by Roberto Saviano",
+      "description": "A published book exposing the Camorra — the Neapolitan Mafia — written by Roberto Saviano, who has lived under police protection since its publication.",
+      "significance": "Provides the investigative framework connecting the KitKat heist's method — police impersonation on Italian highways — to the Camorra's established logistics crime playbook.",
+      "associated_characters": [
+        "ROBERTO_SAVIANO"
+      ],
+      "appears_in_acts": [
+        "V"
+      ]
+    },
+    {
+      "tag": "DAWBER_KITCHEN_APPLIANCES",
+      "name": "Dawber's toaster, microwave, and slow cooker",
+      "description": "Three basic kitchen appliances — a toaster, a microwave, and a slow cooker — purchased secondhand from Louise after Dawber lost his cooking equipment in a divorce settlement.",
+      "significance": "A humanizing domestic detail that anchors Dawber's personal cost — the job took everything, and rebuilding started with three appliances bought from the woman who would become his partner.",
+      "associated_characters": [
+        "MIKE_DAWBER",
+        "LOUISE"
+      ],
+      "appears_in_acts": [
+        "IV"
+      ]
+    },
+    {
+      "tag": "CHARGE_SHEET",
+      "name": "Theft from motor vehicle charge sheet",
+      "description": "An official legal document classifying the theft of twelve tonnes of chocolate from a moving truck under the same category as stealing sunglasses from a glovebox.",
+      "significance": "The bureaucratic heart of the systemic failure — the legal classification that ensures cargo crime is never prioritized for resources or serious sentencing.",
+      "associated_characters": [
+        "MIKE_DAWBER"
+      ],
+      "appears_in_acts": [
+        "II",
+        "V"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "_comment": "Template schema for props.json. LLM fills in props array with story-specific physical objects.",
+  "_schema": {
+    "tag": "UPPERCASE_TAG",
+    "name": "Human-readable prop name",
+    "description": "Physical description — material, size, color, condition",
+    "appears_with": ["CAST_TAG or LOCATION_TAG"],
+    "narrative_role": "what this object represents in the story"
+  },
+  "props": []
+}

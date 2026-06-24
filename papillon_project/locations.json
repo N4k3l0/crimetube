@@ -1,0 +1,514 @@
+{
+  "locations": [
+    {
+      "tag": "ANDRE_BOURON_HOSPITAL_WARD",
+      "name": "André-Bouron Hospital — colonial ward, French Guiana, 1930s–1940s",
+      "description": "Long rectangular ward with whitewashed plaster walls showing tropical moisture stains and hairline cracks. Polished concrete floor with a faint green-grey patina. Two rows of narrow iron-frame hospital beds with thin cotton mattresses and folded linen sheets, spaced a meter apart along the walls. Wooden straight-back chairs beside each bed. Large louvred wooden shutters along both long walls, hinged open. Overhead, four-blade wooden ceiling fans mounted on long steel downrods from a corrugated metal ceiling. A rolling metal cart with enamel trays and glass bottles at the far end. A simple wooden desk near the entrance with a logbook and an enamel water pitcher.",
+      "time_of_day": "varies",
+      "props": [
+        "iron-frame hospital beds",
+        "thin cotton mattresses",
+        "wooden straight-back chairs",
+        "louvred wooden shutters",
+        "wooden ceiling fans",
+        "rolling metal cart",
+        "enamel trays",
+        "glass medicine bottles",
+        "wooden desk",
+        "logbook",
+        "enamel water pitcher",
+        "clean nursing uniform"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Whitewashed plaster walls read chalky off-white with irregular amber-edged moisture stains and grey hairline cracks. Polished concrete floor reads cool green-grey with a faint waxy sheen. Iron bed frames read matte charcoal-black with rust-brown spots at joints. Thin cotton mattresses read flat cream-white. Folded linen sheets read warm ivory. Wooden straight-back chairs read medium honey-brown with visible grain. Louvred wooden shutters read sun-bleached tawny gold. Wooden ceiling fan blades read dark walnut-brown. Steel downrods read dull gunmetal. Corrugated metal ceiling reads pale silver-grey with oxidation streaks. Rolling metal cart reads institutional pale grey. Enamel trays read glossy off-white with chipped dark edges. Glass medicine bottles read pale green-clear. Wooden desk reads warm medium brown. Enamel water pitcher reads glossy cream-white. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight_tropical": "Dominant light is intense warm white pouring through open louvred shutters, casting sharp horizontal slat shadows across beds and floor. Whitewashed walls bounce light hard, filling the ward with bright diffuse glow. Concrete floor picks up a warm reflected tint near windows, stays cool green-grey in centre aisle. Iron bed frames absorb light, reading as dark silhouettes against bright walls. Cotton and linen glow warm white. Wooden surfaces warm to golden honey. Enamel surfaces throw small hard specular highlights. Overall: high-key, airy, bleached tropical daylight with strong horizontal shadow lines.",
+          "overcast_tropical": "Dominant light is flat cool grey-white entering evenly through shutters. No hard shadows. Whitewashed walls read true off-white, moisture stains more visible as warm amber patches. Concrete floor reads its native cool green-grey without warm modulation. Iron frames stay matte charcoal. Wood reads its honest medium brown, no golden shift. Enamel surfaces have soft diffuse reflections. Overall: even, clinical, muted — the ward reads institutional and slightly melancholy.",
+          "night_kerosene": "Dominant light is warm amber-orange from kerosene lamps pooling at bedside level. Whitewashed walls glow deep warm cream in lamp radius, fall to blue-grey shadow beyond. Concrete floor catches orange near lamps, reads near-black in the aisle. Iron bed frames gain subtle orange edge highlights against deep shadow. Cotton linens read warm gold in lamplight, grey in distance. Wooden surfaces deepen to rich amber-brown. Corrugated ceiling catches faint orange ripples. Enamel surfaces throw small hot amber specular points. Overall: intimate warm pools separated by deep cool shadow, strong contrast between lit bedside zones and dark ward depth.",
+          "dawn_golden": "Dominant light is low-angle warm golden light raking through east-facing shutters. Long shadows of shutter slats stretch across the entire floor. Whitewashed walls on the lit side glow warm peach-gold, opposite wall stays cool blue-grey. Concrete floor shows dramatic alternating gold stripes and cool grey shadow. Iron frames catch golden edge light on one side. Linens glow warm gold where lit. Wooden surfaces read rich warm amber. Overall: cinematic dawn rake with strong directional warmth and long geometric shadows."
+        }
+      }
+    },
+    {
+      "tag": "CARACAS_RESTAURANT",
+      "name": "Caracas Restaurant — Venezuelan dining room, late 1960s",
+      "description": "Intimate ground-floor restaurant with cream stucco walls and dark tropical hardwood wainscoting to waist height. Terra-cotta tile floor in a herringbone pattern. Small square tables covered in white cotton tablecloths, each with a glass ashtray and a wax-dripped wine bottle used as a candle holder. Bentwood café chairs with woven cane seats. A long zinc-topped bar along the back wall with shelves of bottles behind it. Framed black-and-white photographs on the walls. A single ceiling fan with brass fittings above the center of the room. A beaded curtain separating the dining area from the kitchen.",
+      "time_of_day": "Evening",
+      "props": [
+        "spiral notebooks",
+        "ballpoint pen",
+        "white tablecloths",
+        "glass ashtrays",
+        "wine-bottle candle holders",
+        "bentwood chairs",
+        "zinc-topped bar",
+        "framed photographs",
+        "beaded curtain"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Cream stucco walls read warm off-white to pale butter. Dark tropical hardwood wainscoting reads deep reddish-brown with a semi-gloss finish. Terra-cotta tile floor reads warm burnt orange-red in herringbone. White cotton tablecloths read clean warm white. Glass ashtrays read clear with slight grey tint. Wax-dripped wine bottles read dark olive-green to brown with irregular cream-white wax drips. Bentwood café chairs read warm chestnut-brown. Woven cane seats read pale golden tan. Zinc bar top reads cool blue-grey metallic with a soft matte patina. Bottle shelves behind bar read as colourful array — amber whiskeys, clear gins, dark wines. Framed black-and-white photographs read cool grey tones against cream wall. Brass ceiling fan fittings read warm polished gold. Beaded curtain reads translucent amber and wood-brown. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "evening_candlelight": "Dominant light is warm flickering amber-gold from wine-bottle candles at each table, supplemented by dim incandescent bulbs. Cream stucco walls glow soft warm gold in upper register, deeper amber near candle level. Dark hardwood wainscoting absorbs light, reading as rich near-black brown with subtle warm reflections on its semi-gloss surface. Terra-cotta floor deepens to warm brick-red, catching small orange candle reflections. White tablecloths read warm golden cream, each table a distinct pool of light. Glass ashtrays throw small sharp amber highlights. Zinc bar top reads warm pewter with scattered orange candle reflections. Brass fittings glow rich gold. Beaded curtain catches points of amber light. Overall: intimate, warm, romantic — pools of golden candlelight on white cloth islands separated by rich dark wood and warm shadow. Warm colour temperature throughout, low contrast within lit zones, high contrast between tables and room edges."
+        }
+      }
+    },
+    {
+      "tag": "PALAIS_DE_JUSTICE_COURTROOM",
+      "name": "Palais de Justice — Paris criminal courtroom, 1931",
+      "description": "Grand high-ceilinged courtroom with dark wood-paneled walls rising to an ornate plaster cornice. Deep blood-red wool rugs covering a stone floor. Blood-red velvet draperies flanking tall arched windows with iron mullions. A raised judicial bench of carved dark oak with three high-backed chairs. A wooden dock railing with turned balusters where the accused stands. A public gallery above with a wrought-iron balustrade, accessed by stone stairs. Rows of wooden pews for spectators on the ground floor. The judges' heavy crimson robes draped over their chairs. A large wooden crucifix mounted on the wall behind the bench.",
+      "time_of_day": "Night",
+      "props": [
+        "blood-red rugs",
+        "blood-red draperies",
+        "carved oak judicial bench",
+        "wooden dock railing",
+        "wrought-iron gallery balustrade",
+        "wooden spectator pews",
+        "judges' crimson robes",
+        "wooden crucifix",
+        "tailored suit",
+        "pale-blue bow tie"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Dark wood-paneled walls read deep espresso-brown to near-black with subtle warm grain. Ornate plaster cornice reads aged cream-white with grey shadow in recesses. Blood-red wool rugs read deep saturated crimson with slight nap texture. Stone floor reads cool pale grey where visible at edges. Blood-red velvet draperies read rich saturated crimson with deep burgundy in folds. Tall arched windows with iron mullions read black iron against exterior. Carved dark oak judicial bench reads dark umber-brown with warm highlights on carved edges. High-backed chairs read dark brown with burgundy upholstery. Wooden dock railing with turned balusters reads medium dark brown. Wrought-iron gallery balustrade reads matte black. Stone stairs read cold pale grey. Wooden spectator pews read warm medium brown. Judges' crimson robes read deep rich red with dark folds. Wooden crucifix reads dark brown against dark wall. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "night_electric_formal": "Dominant light is warm incandescent from overhead chandeliers and wall-mounted fixtures, casting downward pools. Dark wood panels absorb most light, reading as deep chocolate walls with subtle warm sheen on raised moulding edges. Blood-red rugs and draperies read their full saturated crimson under warm incandescent, deepening to near-black burgundy in shadow folds. Plaster cornice catches warm highlights, reading cream-gold. Stone floor at edges reads cold grey contrasting with the warm rug. Oak judicial bench catches warm overhead light on its top surface, carved details create small sharp shadows. Wrought-iron balustrade reads true black. Spectator pews read warm brown on seat tops, dark in the rows. Overall: sombre, authoritative — warm overhead light sinks into dark wood and deep red fabric, creating a heavy enclosed atmosphere. Colour palette compresses to dark brown and crimson with small cream-gold accents. Strong vertical contrast — lit surfaces above, darkness pooling below."
+        }
+      }
+    },
+    {
+      "tag": "MARTINIERE_BELOW_DECK",
+      "name": "Prison Ship Martinière — below-deck hold, 1933",
+      "description": "Cramped below-deck cargo hold converted into prisoner transport. Riveted steel hull walls coated in flaking grey paint, beaded with condensation. Steel deck plates underfoot, slippery with moisture. Rows of narrow steel-bar cages subdividing the hold, each cage packed shoulder-to-shoulder with standing men. Low overhead clearance — heavy steel I-beams and pipe runs along the ceiling barely above head height. A single steel ladder leading up to a bolted hatch. Ventilation grates in the hull sides, too small to pass a fist through. Anchor chain locker visible at the forward bulkhead. Rust streaks down every vertical surface.",
+      "time_of_day": "varies",
+      "props": [
+        "steel-bar cages",
+        "riveted hull walls",
+        "steel deck plates",
+        "overhead pipe runs",
+        "steel ladder",
+        "bolted hatch",
+        "ventilation grates"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Riveted steel hull walls read cold blue-grey with patches of flaking pale grey paint exposing darker rust-brown and raw steel beneath. Condensation beads read as tiny silver-white points on grey surfaces. Steel deck plates read dark gunmetal grey with a slick wet sheen. Steel-bar cages read matte dark grey-black. Heavy steel I-beams read dark industrial grey. Overhead pipe runs read dull grey to rust-brown where corroded. Steel ladder reads worn silver-grey on treads, dark grey on rails. Bolted hatch reads heavy dark grey. Ventilation grates read dark grey with faint daylight behind. Rust streaks read orange-brown to dark red-brown against grey surfaces. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "below_deck_sparse_electric": "Dominant light is harsh cool-white from a few bare incandescent or early fluorescent bulbs caged in wire housings, mounted at intervals along the ceiling. Light falls in isolated cones with hard fall-off. Steel hull walls read cold blue-grey in lit zones, near-black in shadow between lights. Flaking paint and rust become highly visible where lit — grey, orange-brown, raw metal. Wet steel deck plates catch sharp small reflections of overhead bulbs, reading as bright points in dark gunmetal. Steel cage bars create rhythmic shadow patterns across figures inside. I-beams and pipes create overhead shadow bands. Condensation beads glitter silver in direct light. Rust streaks read vivid orange-brown under direct light, invisible in shadow. Overall: harsh, cold, industrial — isolated pools of unflattering light in oppressive darkness, steel surfaces dominating, colour palette restricted to greys, rust-brown, and the warm ivory of skin.",
+          "daylight_through_grates": "Dominant light is thin shafts of warm daylight entering through small ventilation grates, creating narrow bright rectangles on hull walls and floor. Most of the hold remains in deep shadow lit only by reflected scatter. Where daylight hits, steel reads brighter grey with warm tint. Rust streaks glow orange where sun catches them. Cage bars near grates throw sharp thin shadows. The contrast between daylight shafts and surrounding darkness is extreme. Overall: near-darkness punctuated by small bright warm rectangles — visual metaphor of confinement.",
+          "night_total": "Near-total darkness. Only the faintest ambient glow from ventilation grates — moonlight or distant port light reading as cold blue-grey. Steel surfaces barely distinguishable as dark shapes. Condensation catches faint glints. Mannequin surfaces read as dim warm shapes in the black. Overall: almost monochrome dark blue-black, forms suggested rather than seen."
+        }
+      }
+    },
+    {
+      "tag": "SAINT_LAURENT_DOCK",
+      "name": "Saint-Laurent-du-Maroni — river dock arrival, 1933",
+      "description": "Wide timber-plank dock extending into a brown silty river, supported on thick hardwood pilings sunk into mud. Rough-hewn wooden bollards along the dock edge. Beyond the dock, a flat cleared area of packed red laterite earth leading to a row of low whitewashed concrete buildings with corrugated tin roofs. A stone archway with iron gates marks the entrance to the camp compound. Tropical vegetation — dense green canopy of palms and broadleaf trees — presses in from both sides. A wooden signboard mounted on two posts near the archway.",
+      "time_of_day": "Morning",
+      "props": [
+        "timber-plank dock",
+        "hardwood pilings",
+        "wooden bollards",
+        "packed laterite earth",
+        "whitewashed buildings",
+        "corrugated tin roofs",
+        "stone archway",
+        "iron gates",
+        "wooden signboard"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Timber-plank dock reads weathered grey-brown with exposed wood grain, some planks lighter tan where recently replaced. Thick hardwood pilings read dark brown to near-black where submerged, grey-brown above waterline with barnacle and algae staining. Wooden bollards read rough grey-tan. Brown silty river reads opaque coffee-brown to khaki. Packed red laterite earth reads vivid warm terracotta-red to orange-red. Whitewashed concrete buildings read chalky off-white with grey water-stain streaks. Corrugated tin roofs read silver-grey with rust-brown streaks. Stone archway reads warm grey-tan natural stone. Iron gates read dark oxide-black. Dense tropical canopy reads deep saturated green with yellow-green highlights on sun-facing leaves. Palm trunks read grey-brown. Wooden signboard reads weathered grey-tan. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_tropical": "Dominant light is warm golden morning sun from low east angle, raking across the dock and laterite clearing. Timber planks read warm golden-brown on sun-facing surfaces, cool grey-brown in shadow. Red laterite earth glows vivid warm orange-red in direct sun — the dominant colour note of the scene. River reads warm brown with golden sun reflections. Whitewashed buildings catch warm light on facades, reading pale peach-gold, cool blue-white on shadowed sides. Corrugated tin roofs throw sharp glare reflections of morning sun — bright silver-white hotspots. Stone archway reads warm honey-gold on lit faces. Iron gates stay dark, catching only edge highlights. Tropical canopy reads bright yellow-green where backlit by morning sun, deep saturated green in shadow mass. Long shadows stretch westward across the laterite. Overall: warm, vivid — golden light on red earth and green jungle creating a saturated tropical colour triad. High contrast between sun and shade."
+        }
+      }
+    },
+    {
+      "tag": "SAINT_LAURENT_PRISON_CELLS",
+      "name": "Saint-Laurent — prison cell block, French Guiana",
+      "description": "Narrow stone-walled cell measuring roughly 1.8 meters by 2 meters. Rough-cut granite block walls, unpainted, with deep mortar joints. A packed-earth floor worn smooth. A single iron rod bolted to the floor running the length of the cell, with ankle shackle rings welded at intervals. A low wooden plank fixed to the wall serves as a sleeping shelf — no mattress. A small barred opening high on the back wall, roughly 30 centimeters square, with no glass. A heavy wooden door with iron strap hinges and an exterior bolt. A shallow drainage channel cut into the floor along one wall.",
+      "time_of_day": "varies",
+      "props": [
+        "iron shackle rod",
+        "ankle shackle rings",
+        "wooden sleeping plank",
+        "barred wall opening",
+        "heavy wooden door",
+        "iron strap hinges",
+        "drainage channel"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Rough-cut granite block walls read cool medium grey with slight warm brown variation in individual stones. Deep mortar joints read dark grey to near-black shadow lines. Packed-earth floor read dark warm brown, smooth and slightly glossy from compression. Iron shackle rod reads dark oxide-black with rust-brown patches. Ankle shackle rings read dark iron-grey with rust-orange wear marks. Wooden sleeping plank reads rough grey-brown, unfinished. Barred wall opening reads dark iron bars against bright exterior. Heavy wooden door reads dark brown with black iron strap hinges. Shallow drainage channel reads dark grey stone with damp dark staining. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight_cell": "Dominant light enters through the small high barred opening — a single rectangle of warm daylight hitting the opposite wall and floor at an angle. Where the light falls, granite reads warm grey with visible mineral flecks. The rest of the cell stays in deep cool shadow. Packed-earth floor shows a bright warm patch and dark surround. Iron shackle rod catches a bright edge where light grazes it. Wooden plank reads its honest grey-brown only in reflected scatter. The door stays in deep shadow. Overall: extreme contrast — one bright rectangle of hope against encompassing stone darkness. Limited colour: grey, brown, iron-black.",
+          "night_ambient": "Minimal light — faint blue-grey moonlight or starlight through the barred opening creating the dimmest rectangle on the wall. All surfaces read as near-black with the faintest cool grey differentiation between stone wall and dark floor. Iron is invisible in the dark, known only by touch. Overall: near-total darkness, the cell as sensory deprivation.",
+          "torch_exterior": "Warm orange-amber torchlight or lantern light entering under the door gap and through the barred opening if carried past outside. Granite walls closest to light source glow warm amber on textured faces, deep shadow in mortar joints. Packed earth reads warm brown-orange. Iron catches vivid amber-orange edge highlights. Effect is temporary and moving — shadows shift as the light source passes. Overall: brief dramatic warm intrusion into cold darkness."
+        }
+      }
+    },
+    {
+      "tag": "ILE_SAINT_JOSEPH_SOLITARY",
+      "name": "Île Saint-Joseph — solitary confinement, 'la mangeuse d'hommes'",
+      "description": "Tiny pitch-dark stone cell roughly 1.5 meters by 2.5 meters with walls of massive rough-cut basalt blocks, damp to the touch. A heavy flagstone floor with uneven joints. Ceiling of the same stone, very low — an adult cannot fully extend arms overhead. A thick iron door with no window, only a narrow slot at the bottom for a food tray. No furniture whatsoever — bare stone on all six surfaces. A small iron grate in the floor serving as a drain. The stone walls are scarred with scratched tally marks and illegible carvings from previous occupants.",
+      "time_of_day": "varies",
+      "props": [
+        "iron door with food slot",
+        "iron floor grate",
+        "scratched tally marks on walls"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Massive rough-cut basalt block walls read very dark charcoal-grey to near-black, damp surfaces slightly reflective. Heavy flagstone floor reads dark grey with uneven joints collecting dark moisture. Stone ceiling reads same dark charcoal as walls. Thick iron door reads matte black with rust-brown surface corrosion. Narrow food slot reads as a thin dark horizontal line. Iron floor grate reads dark oxide-brown to black. Scratched tally marks in stone read as slightly lighter grey lines against dark stone where fresh mineral is exposed. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "near_total_darkness": "Effectively no light. The food slot admits a razor-thin line of whatever light exists in the corridor — warm amber if lantern-lit, cool grey if daylight reaches the hall. This thin line is the only visual reference. All basalt surfaces read as uniform black. The iron door is indistinguishable from the stone by sight. Tally marks invisible. Floor grate invisible. Mannequin surfaces read as vague warm shapes in black void. Overall: visual near-nothingness — the cell is experienced as darkness itself.",
+          "food_slot_open": "When the food slot opens, a narrow horizontal beam of corridor light enters — warm amber (lantern) or flat grey-white (indirect daylight). The beam cuts across the lower portion of the cell, illuminating a strip of flagstone floor and the base of the far wall. In this strip: basalt reads dark grey with damp sheen, flagstone joints read as dark lines, the iron floor grate becomes visible as dark brown. Above and below the beam strip, darkness. Mannequin skin catches the strip of light where it falls. Overall: a single horizontal cut of light in total darkness — stark, minimal, devastating.",
+          "corridor_lantern_glow": "Faint warm amber glow seeping under the door and through the food slot from a distant corridor lantern. Basalt walls nearest the door catch the faintest warm amber suggestion — more felt than seen. Floor near the door shows a dim warm patch. The far wall stays black. Overall: barely-there warm glow establishing spatial depth in near-darkness."
+        }
+      }
+    },
+    {
+      "tag": "CASCADES_FOREST_CAMP",
+      "name": "Cascades — mainland forest camp, French Guiana, 1940s",
+      "description": "Small clearing hacked from dense tropical jungle. Three long open-sided wooden barracks with palm-thatch roofs supported on rough timber posts, raised on stilts half a meter above the muddy ground. Plank walkways connecting the structures, slippery with moss. A central yard of packed red mud with a stone-lined fire pit and a wooden flagpole. A small enclosed wooden hut with a corrugated-metal roof serving as the guard station, with a Dutch door and a wooden shelf-desk visible inside. Dense jungle wall of vines, buttress-root trees, and ferns encircling the camp on all sides. A narrow dirt trail disappearing into the undergrowth.",
+      "time_of_day": "Night",
+      "props": [
+        "palm-thatch barracks",
+        "timber posts",
+        "plank walkways",
+        "stone fire pit",
+        "wooden flagpole",
+        "guard station hut",
+        "dirt trail"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Palm-thatch roofs read warm golden-brown to dark straw-tan, layered and textured. Rough timber posts read irregular warm brown with bark patches. Plank walkways read weathered grey-brown with green moss patches. Packed red mud yard reads dark terracotta-red to brown-red. Stone-lined fire pit reads dark grey-brown stones with black char staining. Wooden flagpole reads pale grey-brown. Guard station hut reads weathered dark brown wood with corrugated-metal roof in dull silver-grey. Dense jungle wall reads deep saturated dark green — vines, buttress roots in grey-brown, ferns in bright green. Dirt trail reads dark brown disappearing into green-black jungle. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "night_firelit": "Dominant light is warm orange-amber from the central fire pit, radiating outward in a diminishing circle. Red mud yard glows vivid warm orange-red nearest the fire, fading to dark brown-black at edges. Palm-thatch roofs catch orange-amber undersides where facing fire, upper surfaces dark against sky. Timber posts read warm amber on fire-facing side, black silhouette on opposite. Plank walkways catch orange glints on wet mossy surfaces. Guard station hut reads as a dark shape with small warm reflections on corrugated metal. Jungle wall reads as an impenetrable black-green mass, with nearest leaves catching faint orange edges — the jungle is a wall of darkness pressing in on the small warm circle. Flagpole catches a thin amber edge highlight. Overall: a small warm amber circle of firelight besieged by vast dark jungle — warm core vs. cold dark perimeter. Colour palette: amber-orange, red-brown mud, black-green jungle.",
+          "night_moonlit": "Cool blue-white moonlight filtering through jungle canopy creates dappled cool patches on the clearing. Red mud reads muted grey-brown under moonlight. Thatch roofs read grey-silver on top surfaces. Timber reads cool grey. Jungle canopy reads silver-edged dark masses. Fire pit cold — dark stones with grey ash. Overall: cool, silvery, quiet — the camp reduced to grey and blue tones.",
+          "overcast_day": "Flat grey-white tropical overcast. Diffuse shadowless light. Red mud reads its true terracotta-red. Thatch reads warm golden-brown. Jungle reads saturated deep green. All surfaces read their honest material colours without dramatic light modulation. Humidity visible as slight atmospheric haze. Overall: muted, honest, green-dominant with red-mud accent."
+        }
+      }
+    },
+    {
+      "tag": "CARACAS_FRENCH_BOOKSHOP",
+      "name": "French Bookshop — Caracas, Venezuela, 1967",
+      "description": "Small single-room bookshop with pale yellow plaster walls and a dark hardwood floor worn smooth by foot traffic. Floor-to-ceiling wooden bookshelves lining three walls, packed with French-language paperbacks and hardcovers, spines outward. A glass-topped wooden display counter near the entrance with featured titles laid flat. A brass-railed wooden ladder on a track for reaching high shelves. A narrow aisle between freestanding wooden display tables stacked with books. A small wooden cash register on the counter. A ceiling fan with wooden blades. A single glass-paned front door with a brass bell mounted above it.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "floor-to-ceiling bookshelves",
+        "French-language books",
+        "glass-topped display counter",
+        "brass-railed ladder",
+        "wooden display tables",
+        "wooden cash register",
+        "brass door bell"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Pale yellow plaster walls read warm light butter-yellow. Dark hardwood floor reads deep warm espresso-brown, worn smooth with lighter tan wear paths. Wooden bookshelves read warm medium brown. French-language paperback spines read a dense mosaic of cream, white, pale yellow, and muted colour bands. Hardcover spines add darker tones — navy, burgundy, forest green. Glass-topped display counter reads clear glass over warm brown wood. Brass-railed ladder reads warm polished gold rail on medium brown wood. Freestanding wooden display tables read warm honey-brown. Wooden cash register reads warm brown. Wooden ceiling fan blades read dark brown. Glass-paned front door reads clear glass in dark brown wood frame. Brass door bell reads bright gold. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "afternoon_daylight": "Dominant light is warm afternoon daylight entering through the glass front door and any front windows, strongest at the entrance, diminishing toward the back. Pale yellow walls amplify the warmth — the entire room reads warm golden-cream. Dark hardwood floor catches a bright warm pool near the door, reads deep brown in the back. Book spines near the front glow with warm light, colours readable; back shelves read as darker tonal mass. Glass counter top catches a broad soft reflection of the door and ceiling. Brass rail and bell throw warm golden highlights. Ceiling fan creates gentle moving shadow patterns. Overall: warm, inviting, golden-amber afternoon light in a small intimate space. Colour palette: warm yellows, browns, brass gold, and the multicolour mosaic of book spines. The warmth of the light matches the warmth of the intellectual refuge."
+        }
+      }
+    },
+    {
+      "tag": "COASTAL_ESCAPE_BOAT",
+      "name": "Open Escape Boat — Caribbean coastal waters, 1930s",
+      "description": "Small weathered wooden dinghy roughly four meters long with a shallow hull, unpainted planks grey with salt and sun exposure. Two rough-hewn bench seats spanning the beam. A single short wooden mast with a torn canvas sail lashed to a bamboo spar. Low wooden gunwales — barely a handspan above the waterline when loaded. The surrounding ocean is deep greenish-blue with long rolling swells, no land visible. Salt crust on every surface. Frayed rope coiled in the bilge. A rusted tin can used for bailing.",
+      "time_of_day": "varies",
+      "props": [
+        "weathered wooden dinghy",
+        "bench seats",
+        "wooden mast",
+        "torn canvas sail",
+        "bamboo spar",
+        "frayed rope",
+        "rusted bailing can"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Weathered wooden dinghy hull reads pale silver-grey with dried salt-white crust and faint tan undertones of original wood. Bench seats read same silver-grey weathered wood. Short wooden mast reads grey-tan. Torn canvas sail reads dirty off-white to grey with darker staining. Bamboo spar reads pale golden-tan. Low gunwales read silver-grey. Frayed rope reads grey-tan hemp. Rusted bailing tin reads orange-brown rust with dull metal glints. Surrounding ocean reads deep greenish-blue with white foam on swells. Salt crust on surfaces reads flat white mineral. Mannequin surfaces read warm ivory, weathered and sun-darkened.",
+        "light_response": {
+          "daylight_open_ocean": "Dominant light is intense overhead tropical sun with strong reflected light bouncing off ocean surface from all directions. The boat and figures are lit from above and below — fill light from water reflections eliminates deep shadows. Weathered wood reads bright silver-grey, almost white in direct sun. Salt crust glows flat white. Canvas sail reads bleached bright off-white. Ocean reads vivid deep greenish-blue with turquoise in shallows, dark navy in swells. White foam reads brilliant pure white. Rust on bailing tin reads vivid warm orange-brown — the only warm colour besides skin. Bamboo reads bright pale gold. Overall: high-key, harsh, bleached — the colour palette compresses to silver-grey, white, and ocean blue-green, with skin and rust as the only warm notes. Punishing equatorial light.",
+          "overcast_open_ocean": "Dominant light is flat grey-white overcast. Ocean reads darker grey-green, less saturated. Foam reads grey-white. Boat reads muted grey, salt crust less visible. No shadows. Canvas reads flat grey. Overall: monochrome grey-green hopelessness. The boat and ocean merge in tone.",
+          "dawn_open_ocean": "Low-angle warm golden light from one direction. Boat surfaces facing dawn read warm gold on silver-grey wood. Ocean surface reads dark with a bright gold reflection path toward the sun. Canvas sail reads warm cream where lit. Long shadows across the boat interior. Overall: dramatic directional warmth on one side, cool blue-grey on the other — split warm/cool.",
+          "night_open_ocean": "Moonlight or starlight only. Ocean reads near-black with silver-grey moonlight ripples. Boat reads dark grey shape on dark water. Figures are barely distinguishable warm shapes. Overall: near-monochrome dark blue-silver."
+        }
+      }
+    },
+    {
+      "tag": "LEPER_COLONY",
+      "name": "Leper Colony — Caribbean coastal settlement, 1930s",
+      "description": "Cluster of crude wooden shacks with palm-frond roofs on a flat sandy shore, spaced well apart from each other. Weathered grey driftwood walls with gaps between planks. Sandy ground throughout — no paved surfaces. A shared open-air cooking area with a stone hearth and a blackened iron pot on a tripod. A rough timber jetty extending a few meters into calm turquoise water, with a small wooden boat tied to it. Coconut palms leaning over the settlement. A few overturned dugout canoes on the sand. No fences, no gates — the settlement is open to the sea on one side and scrubby vegetation on the other.",
+      "time_of_day": "Morning",
+      "props": [
+        "wooden shacks",
+        "palm-frond roofs",
+        "stone hearth",
+        "blackened iron pot",
+        "timber jetty",
+        "small wooden boat",
+        "coconut palms",
+        "dugout canoes"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Crude wooden shacks read weathered silver-grey driftwood with gaps showing dark interior shadow. Palm-frond roofs read dried golden-brown to dark straw. Sandy ground reads warm pale tan to cream. Stone hearth reads dark grey-brown blackened stones. Blackened iron pot reads dark charcoal-black. Timber jetty reads weathered grey-brown planks. Small wooden boat reads grey-brown weathered wood. Turquoise water reads bright clear blue-green. Coconut palm trunks read grey-brown with rough texture. Palm fronds read bright yellow-green to deep green. Overturned dugout canoes read weathered dark grey-brown. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_tropical_coastal": "Dominant light is warm golden morning sun from low east angle over the water. Turquoise water reads vivid bright blue-green with golden sparkle reflections — the dominant colour note. Sandy ground glows warm pale gold. Driftwood shack walls read warm silver-gold on sun-facing sides, cool grey in shadow. Palm-frond roofs read warm golden-brown, almost glowing. Coconut palms cast long cool shadow patterns across the sand. Stone hearth reads warm grey. Iron pot stays dark, catching a small warm edge highlight. Jetty planks read warm grey-brown with bright water reflections beneath. Palm fronds read bright translucent yellow-green where backlit by morning sun. Overall: warm golden light on pale sand and turquoise water — a beautiful, deceptively idyllic tropical morning. The beauty of the setting contrasts with its purpose. Colour triad: gold light, turquoise water, green palms."
+        }
+      }
+    },
+    {
+      "tag": "LA_GUAJIRA_VILLAGE",
+      "name": "La Guajira — indigenous coastal village, Colombia, 1930s",
+      "description": "Small settlement of low rectangular huts built from wattle-and-daub with flat roofs of woven palm leaves, arranged in a loose semicircle on hard-packed sandy earth. Walls of interwoven sticks plastered with reddish-brown clay. A central open area with a fire ring of blackened stones and a wooden drying rack hung with fish and gourds. Woven grass mats on the ground around the fire. Low scrub desert vegetation — cactus, thorny bushes, dry grass — stretching to a hazy coastline. No trees taller than head height. Handmade clay pots and woven baskets stacked near hut entrances.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "wattle-and-daub huts",
+        "woven palm roofs",
+        "fire ring",
+        "wooden drying rack",
+        "woven grass mats",
+        "clay pots",
+        "woven baskets"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Wattle-and-daub hut walls read warm reddish-brown clay over visible stick texture. Flat woven palm-leaf roofs read dried golden-tan to grey-brown. Hard-packed sandy earth reads pale warm tan with pink-red undertones. Fire ring of blackened stones reads dark charcoal-black. Wooden drying rack reads weathered grey-brown with dried fish reading pale tan-grey and gourds reading warm yellow-brown. Woven grass mats read pale golden-straw. Scrub desert vegetation reads muted sage-green, grey-green, and dry golden-tan. Cactus reads grey-green. Dry grass reads pale golden-yellow. Handmade clay pots read warm terracotta-orange to brown. Woven baskets read warm tan to golden-brown. Hazy coastline reads pale blue-grey in distance. Mannequin surfaces read warm bronze-brown to dark brown.",
+        "light_response": {
+          "afternoon_desert_coastal": "Dominant light is strong overhead-to-west afternoon sun, harsh and warm. Sandy earth reads bright pale warm tan, slightly washed out in direct overhead light. Reddish-brown clay walls read vivid warm terracotta on sun-facing surfaces, deep cool shadow on opposite sides — strong directional modelling. Woven palm roofs read bright golden-tan. Short midday-to-afternoon shadows. Desert vegetation reads muted sage-green, slightly yellowed by warm light. Clay pots and baskets read warm, saturated. Fire ring stones read flat black. Hazy coastline reads pale washed-out blue-grey. Overall: warm, dry, harsh — the palette is earthy warm tones (tan, terracotta, golden-straw) with muted grey-green scrub accents. The light is unforgiving and direct. Heat visible in slight atmospheric shimmer."
+        }
+      }
+    },
+    {
+      "tag": "DEVIL_ISLAND_CLIFF",
+      "name": "Devil's Island — volcanic cliff edge, Atlantic Ocean",
+      "description": "Jagged black volcanic rock cliff dropping roughly fifteen meters to churning Atlantic surf below. The cliff face is rough columnar basalt — sharp edges, deep crevices, slick with spray. The cliff top is bare rock with sparse tough grass in cracks, no railing or structure. Below, white foam crashes against tumbled boulders and exposed reef. The ocean beyond is dark blue-grey with heavy swells. A few stunted wind-bent trees cling to the rock behind the cliff edge. The island is small — scrubby vegetation and low stone ruins visible in the background. No dock or beach on this side — only rock meeting water.",
+      "time_of_day": "varies",
+      "props": [
+        "volcanic basalt cliff",
+        "tumbled boulders",
+        "exposed reef",
+        "burlap sacks of coconuts",
+        "stunted wind-bent trees"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Jagged volcanic basalt cliff reads deep charcoal-black to near-black with slight blue-grey mineral sheen when wet with spray. Rough columnar basalt face reads dark grey-black with sharp-edged geometric fracture patterns. Sparse tough grass in cracks reads wiry dark green. Below: white ocean foam reads brilliant pure white against dark rock. Tumbled boulders read dark grey-black. Exposed reef reads dark brown to black, wet and slick. Ocean beyond reads dark blue-grey with heavy dark swells. Stunted wind-bent trees read dark grey-brown trunks with sparse dark green foliage. Low stone ruins in background read pale grey weathered stone. Burlap sacks read rough tan-brown. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight_overcast_atlantic": "Dominant light is flat grey-white overcast typical of Atlantic weather. Black basalt reads true dark charcoal-black with wet spray adding slight reflective sheen. No warm colour shift — stone stays cold. White foam below reads brilliant white against black rock — the highest contrast in the scene. Ocean reads dark grey-blue, heavy. Wind-bent trees read dark silhouettes. Ruins read pale grey. Grass reads dark muted green. Overall: stark, high-contrast monochrome — black rock, white foam, grey ocean, grey sky. Almost no colour. Cold, windswept, desolate.",
+          "daylight_clear": "Intense tropical sun overhead. Black basalt reads vivid black with hard specular highlights where spray-wet — tiny bright points on dark mass. Ocean reads deep saturated blue with turquoise near rocks. White foam reads dazzling bright white. Grass reads slightly brighter green. Ruins read warmer grey. Overall: more saturated version of the same stark contrast — black rock against blue ocean and white foam. Still dominated by darks.",
+          "dawn_atlantic": "Low warm golden light from east raking across cliff edge. Sun-facing basalt reads dark charcoal with warm amber edge highlights on fractured faces — black stone with gold-lined edges. Ocean reads dark with gold reflection path. Foam reads warm cream-gold. Trees silhouetted against warm sky. Overall: dramatic warm rim-lighting on cold black volcanic geometry.",
+          "storm_dark": "Heavy grey-green storm light. Ocean reads dark grey-green with white-capped violent swells. Basalt reads near-black, wet with rain and spray. Foam reads dirty grey-white. Sky and ocean merge in tone. Overall: dark, monochrome, violent — greens and greys only, no warm tones whatsoever."
+        }
+      }
+    },
+    {
+      "tag": "QUICKSAND_SHORE",
+      "name": "Mainland Shore — quicksand mudflats, French Guiana coast",
+      "description": "Flat expanse of brown tidal mudflat stretching several hundred meters between mangrove tree line and open water. The mud surface appears solid but is saturated silt — deceptively smooth, coffee-brown, with a thin film of standing water reflecting the sky. Scattered mangrove roots break the surface like dark wooden fingers. Small tidal channels cut through the mud at irregular intervals. The tree line behind is dense dark-green mangrove with tangled aerial roots. The water's edge is indistinct — mud and shallow brown water merge without a clear boundary. Debris of driftwood and seaweed scattered along the higher ground.",
+      "time_of_day": "Morning",
+      "props": [
+        "tidal mudflat",
+        "mangrove roots",
+        "tidal channels",
+        "driftwood",
+        "coconut-husk raft"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Tidal mudflat reads smooth coffee-brown to khaki with a thin reflective water film. Mangrove roots above surface read dark brown to near-black twisted wood. Mangrove tree line reads dense dark green massed canopy with tangled grey-brown aerial root structure below. Tidal channels read slightly darker brown water than surrounding mud. Driftwood reads weathered silver-grey to pale tan. Seaweed debris reads dark green-brown to near-black. Standing water film reads reflective — mirrors sky colour. Coconut-husk raft reads dark brown fibrous material. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_overcast_coastal": "Dominant light is diffuse grey-white overcast morning light. The standing water film on the mudflat mirrors the grey-white sky, creating a bright reflective surface that disguises the danger below — the mud reads deceptively smooth and silver-grey from reflection. Where mud is exposed without water film, it reads honest coffee-brown. Mangrove tree line reads dark green-black mass at the background. Dark mangrove roots emerging from mud read near-black against the bright reflective flat. Tidal channels read as slightly darker brown lines in the bright surface. Overall: deceptive brightness — the reflective mudflat reads almost beautiful in grey-silver tones, disguising its lethal nature. Monochrome grey and brown palette with dark green mangrove backdrop.",
+          "morning_clear": "Low warm morning sun. Mudflat water film catches golden-warm sky reflections — reads as a sheet of warm gold and pale blue. Coffee-brown mud reads warmer where exposed. Mangrove tree line reads vivid dark green with yellow-green sun-facing edges. Driftwood reads warm grey-gold. Overall: warm tropical morning that makes the mudflat appear almost inviting — golden reflections on smooth brown surface."
+        }
+      }
+    },
+    {
+      "tag": "COLONY_SHARK_CHANNEL",
+      "name": "Shark Channel — body-dumping waters, Salvation Islands",
+      "description": "Narrow strait of murky green-brown water between two low jungle-covered islands, roughly two hundred meters across. The near shore is a stone quay with a low wall of stacked cut stone, moss-covered, with rusty iron mooring rings set into the top. A wooden wheelbarrow with iron-rimmed wheels sits on the quay. The water is opaque — visibility less than a meter. Dark shapes of reef and rock visible just below the surface near the edges. A small iron bell on a wooden post stands at the quay's edge. The far island is a low green mound of dense tropical canopy. No boats in the channel.",
+      "time_of_day": "varies",
+      "props": [
+        "stone quay",
+        "iron mooring rings",
+        "wooden wheelbarrow",
+        "iron bell on post",
+        "cut-stone wall"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Murky channel water reads opaque green-brown to olive-brown with no transparency. Stone quay reads warm grey-tan cut stone with green moss growth on surfaces. Low cut-stone wall reads same warm grey-tan with darker damp staining at waterline. Rusty iron mooring rings read dark rust-orange to brown. Wooden wheelbarrow reads weathered grey-brown with iron-rimmed wheels reading rust-brown. Small iron bell reads dark oxidized grey-green patina. Wooden bell post reads weathered grey-tan. Near-surface reef and rock shapes read dark brown-black through murky water. Far island reads as a low mound of saturated dark green tropical canopy. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight_tropical": "Dominant light is overhead tropical sun. Murky water reads flat opaque olive-green-brown with no sparkle — the opacity is unsettling compared to typical tropical water. Stone quay reads warm grey-tan with hard shadows on the lee side. Moss reads vivid green where wet and lit. Rust on mooring rings reads vivid orange-brown — warm accent against cool stone. Wheelbarrow reads bright weathered grey. Iron bell reads dull dark green-grey. Far island reads saturated deep green. The dark shapes beneath the water surface are barely visible — suggestion rather than clarity. Overall: bright tropical overhead light making the murky dead water and its dark shapes all the more disturbing. The setting looks mundane — a simple dock — until you register the water.",
+          "overcast": "Flat grey light. Water reads darker, more opaque, greyish-green. Stone reads cool grey. Moss reads muted green. Rust muted. Overall: grim, institutional — the banality of the disposal site under flat grey light.",
+          "dawn": "Low warm golden light raking across quay surface. Stone reads warm honey on lit faces. Water catches a single gold reflection stripe but remains opaque. Long shadows from wheelbarrow and bell post across quay. Overall: warm light failing to penetrate the dead water — beauty above, darkness below.",
+          "night_ambient": "Faint moonlight or starlight. Water reads as flat black void. Stone quay reads dark grey. Iron bell barely visible as a dark shape. The dark water and dark sky merge at the edges. Overall: the channel becomes a black gap between two dark islands."
+        }
+      }
+    },
+    {
+      "tag": "DOMONT_RETIREMENT_HOME",
+      "name": "Domont Retirement Home — common room, outside Paris, 2005",
+      "description": "Modest institutional common room with pale beige painted plaster walls and a grey-speckled linoleum floor. A row of tall double-hung windows along one wall with thin white cotton curtains. Mismatched upholstered armchairs in muted floral patterns arranged in a loose semicircle. A low laminate-topped coffee table with a plastic flower arrangement and stacked magazines. A wall-mounted television with a thick bezel on a metal bracket. A cork notice board near the door with pinned activity schedules. A rolling metal medication cart parked against the far wall. Plain wooden door frames with institutional lever handles.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "upholstered armchairs",
+        "laminate coffee table",
+        "wall-mounted television",
+        "cork notice board",
+        "medication cart",
+        "plastic flower arrangement"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Pale beige plaster walls read flat warm off-white to light tan — institutional, even, no texture. Grey-speckled linoleum floor reads cool medium grey with small darker grey and off-white flecks. Tall double-hung windows read white painted wood frames. Thin white cotton curtains read translucent warm white. Mismatched upholstered armchairs read muted dusty rose, faded sage, and washed-out floral patterns on cream grounds. Low laminate coffee table reads pale fake-wood grain — warm tan with slight orange cast. Plastic flower arrangement reads faded artificial colours — dusty pink, pale yellow, synthetic green. Stacked magazines read colourful but small-scale. Wall-mounted television reads dark grey bezel with black screen. Metal TV bracket reads institutional grey. Cork notice board reads warm brown with coloured paper pins. Rolling metal medication cart reads pale institutional grey. Plain wooden door frames read warm medium brown. Institutional lever handles read brushed silver. Mannequin surfaces read warm ivory, aged — translucent quality to elderly skin.",
+        "light_response": {
+          "afternoon_fluorescent_daylight": "Dominant lighting is overhead fluorescent tubes casting flat cool-white even light with no shadows, supplemented by soft warm afternoon daylight entering through curtained windows. The two sources create a mixed colour temperature — slightly cool overall with warmer patches near windows. Beige walls read flat and even — no texture revealed. Linoleum floor reads its honest cool grey with slight sheen reflecting the fluorescent tubes as long diffuse highlights. Armchair fabrics read muted and slightly washed out under fluorescent — faded roses read more grey-pink, sage reads grey-green. Laminate table reads flat warm tan. Window-side chairs pick up warmer daylight, reading slightly more vivid. White curtains glow warm where sun passes through, creating the warmest zone in the room. Television screen reads as a dark rectangle catching ceiling reflections. Medication cart reads cold institutional grey. Overall: flat, even, institutional — the lighting lacks drama or warmth. The room reads as a place of waiting. Colour palette is muted pastels and institutional greys. The afternoon daylight through curtains provides the only human warmth."
+        }
+      }
+    },
+    {
+      "tag": "ILE_ROYALE_CELL_47",
+      "name": "Cell 47, Île Royale — prison ruin and tourist site, present day",
+      "description": "Small roofless stone cell with thick walls of rough-cut grey granite blocks, partially overgrown with tropical vines and moss. The original iron door frame remains — rusted orange-brown, hinges intact but no door. A stone floor with a name carved deeply into one of the flagstones, worn smooth by tourist footsteps. One wall has partially collapsed, revealing the jungle behind. The cell opens onto a stone-paved corridor of identical ruined cells stretching in a row. Outside the corridor, a cleared path of packed earth leads to a small wooden building serving as a gift shop with a hand-painted sign. Stacked copies of Papillon visible through the shop window.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "carved name in stone floor",
+        "rusted iron door frame",
+        "tropical vine overgrowth",
+        "gift shop building",
+        "stacked copies of Papillon"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Thick rough-cut grey granite block walls read cool medium grey with weathering — pale lichen patches reading pale yellow-green and white. Tropical vines read vivid saturated green with dark woody stems. Moss reads bright emerald green on damp surfaces. Rusted iron door frame reads vivid orange-brown to deep rust-red, textured with flaking corrosion. Remaining hinges read same rust-orange. Stone floor reads pale warm grey with the carved name reading as slightly darker recessed letters worn smooth. Partially collapsed wall reveals green jungle behind — bright saturated greens against grey stone. Stone-paved corridor reads warm grey with moss in joints. Packed-earth path reads warm brown. Small wooden gift shop building reads weathered warm brown with hand-painted sign reading colourful text on pale ground. Stacked Papillon copies through window read white and red. Mannequin surfaces read warm ivory where tourist figures appear.",
+        "light_response": {
+          "afternoon_tropical_ruin": "Dominant light is warm afternoon sun entering directly from above through the missing roof and through the collapsed wall gap — the cell is essentially open-air. Overhead sun creates strong contrast: granite walls lit from above read bright warm grey on top surfaces, deep cool shadow at base. Vines and moss glow vivid saturated green in direct sunlight — life overtaking the stone. Rusted iron door frame reads vivid warm orange-brown, highly visible against grey stone — the most saturated warm element. Stone floor catches direct overhead sun, carved name visible as shadow in recessed letters. Through the collapsed wall: bright saturated jungle green. The corridor beyond reads warm grey with dappled light-and-shadow patterns from overhead vegetation. Gift shop reads warm brown in afternoon light. Overall: bright, green-dominant — nature reclaiming grey stone. The palette is grey granite + vivid green + rust-orange. The ruin reads almost beautiful — a garden growing in a cage. Warm afternoon light transforms the horror into a tourist-friendly aesthetic."
+        }
+      }
+    },
+    {
+      "tag": "MONTMARTRE_MURDER_STREET",
+      "name": "Montmartre Street — Paris murder scene, 1930",
+      "description": "Narrow cobblestone street in the Montmartre district. Zinc-roofed buildings crowd both sides. Iron balcony railings on upper floors. Café awnings. Painted shutters. Worn stone curbs along the gutter.",
+      "time_of_day": "Night",
+      "props": [
+        "revolver",
+        "café chairs on pavement",
+        "street lamp"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Cobblestones read dark grey to grey-brown, worn smooth with rain-wet sheen. Zinc-roofed buildings read dull silver-grey on rooflines. Building facades read pale cream to grey plaster with age-darkened grey-brown at street level. Iron balcony railings read matte black. Café awnings read dark muted colours — deep red, dark green, or dark brown canvas. Painted shutters read muted versions of their colours — grey-blue, dark green, faded red. Worn stone curbs read pale grey. Gutter reads dark with collected water. Café chairs on pavement read dark bentwood brown or painted dark green metal. Street lamp reads dark iron-black pole with warm glass globe. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "night_gaslight_1930": "Dominant light is warm yellow-amber from gas-converted street lamps creating isolated pools on wet cobblestones. Cobblestones in lamplight read warm amber-brown with bright wet reflections — each stone a small mirror of warm light. Beyond lamp pools, cobblestones fall to near-black. Building facades catch warm amber light at ground floor level, upper floors recede into dark grey-blue shadow. Zinc roofs read faint cool silver against dark sky. Iron railings read as dark silhouettes against dimly lit facade plaster. Café awnings read deep dark tones, nearly black, with warm amber edge where lamplight reaches. Shutters read as dark rectangular shapes. Stone curbs catch amber reflections. The gutter reads as a dark wet line. Overall: classic noir — isolated warm amber pools on wet reflective cobblestones, surrounded by blue-black shadow. The wet surfaces double every light source. Colour palette compresses to warm amber and cool blue-black. High contrast, low key."
+        }
+      }
+    },
+    {
+      "tag": "COLONY_WATERFRONT_DOCK",
+      "name": "Colony Waterfront — penal colony dock and swimming area, Salvation Islands",
+      "description": "Timber dock extending from volcanic rock shoreline into murky tropical water. Wooden pilings crusted with barnacles. Iron mooring cleats. Low stone seawall. Open water visible beyond the dock with dark shapes moving beneath the surface.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "wooden dock pilings",
+        "mooring ropes",
+        "stone seawall"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Timber dock planks read weathered warm grey-brown with dark gaps between boards. Wooden pilings read dark brown below, grey-brown above, with off-white barnacle crusting at waterline. Iron mooring cleats read dark oxide-black with rust-brown patches. Low stone seawall reads warm grey-tan natural stone with dark waterline staining and green algae at base. Murky tropical water reads opaque green-brown. Mooring ropes read pale tan hemp darkened to brown where wet. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "afternoon_tropical": "Dominant light is strong warm afternoon sun from west, casting long shadows across the dock. Timber planks read warm golden-brown on sun-facing surfaces with dark sharp-edged shadows between boards and from any vertical structure. Pilings cast long shadows across the water. Stone seawall reads warm honey-tan on lit face, cool grey in shadow. Iron cleats read dark with small warm specular highlights. Murky water reads opaque olive-green-brown with bright warm sky reflections on the surface. Barnacle crust reads bright off-white in direct sun. Mooring ropes read warm golden-tan. Dark shapes moving beneath water surface are suggested by shadow-breaks in the surface reflection. Overall: warm golden afternoon light on weathered nautical surfaces — deceptively pleasant dock scene. Brown-gold palette with murky green-brown water."
+        }
+      }
+    },
+    {
+      "tag": "RIOHACHA_CAPTURE",
+      "name": "Riohacha — Colombian police capture point, 1930s",
+      "description": "Dusty coastal town street. Low whitewashed adobe buildings with terracotta roof tiles. Unpaved road. Wooden fishing boats pulled up on a sand beach visible at the street's end. Colombian police post with a wooden door and barred window.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "police uniforms",
+        "handcuffs",
+        "fishing boats on sand"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Dusty unpaved road reads pale warm tan to khaki with fine dust. Low whitewashed adobe buildings read bright chalky white with grey-brown dirt staining at base. Terracotta roof tiles read warm orange-red to burnt sienna. Wooden fishing boats read weathered grey-brown to pale tan. Sand beach read pale warm cream-tan. Wooden police post door reads dark warm brown. Barred window reads dark iron bars against dark interior. Police uniforms read dark olive-green or dark navy. Handcuffs read bright metallic silver. Mannequin surfaces read warm ivory to warm brown.",
+        "light_response": {
+          "afternoon_coastal_tropical": "Dominant light is strong warm afternoon sun. Whitewashed adobe walls read dazzling bright white in direct sun, casting sharp hard-edged shadows on the ground — the brightest element in the scene. Terracotta roof tiles read vivid warm orange-red. Unpaved road reads bright pale tan with strong contrast shadows. At the street end, the beach reads bright cream-tan and the ocean reads blue. Fishing boats on sand read weathered grey-brown with warm highlights. Police post door reads dark in shadow under the tile overhang. The strong sun creates deep shade under overhangs and awnings. Dark uniforms read near-black in shade, dark olive/navy in light. Metallic handcuffs flash bright silver. Overall: harsh, bright, colonial coastal light — dazzling white walls, vivid terracotta, pale dust. The arrest scene in broad unforgiving daylight."
+        }
+      }
+    },
+    {
+      "tag": "DEVILS_ISLAND_OPEN_WATER",
+      "name": "Open Ocean — coconut-raft drift between Devil's Island and mainland",
+      "description": "Black Atlantic water stretching in every direction. No land visible. Volcanic rocks of Devil's Island receding behind. Swells rising and falling. Burlap sacks stuffed with coconut husks bobbing on the surface. Reef breaks visible as white foam lines.",
+      "time_of_day": "Night",
+      "props": [
+        "burlap sacks of coconuts",
+        "coconut husks",
+        "driftwood"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Atlantic ocean water reads deep dark blue-black to near-black. Volcanic rocks of Devil's Island receding read dark charcoal-black jagged silhouette. Ocean swells read dark blue-black with faint surface texture. Burlap sacks read dark tan-brown, wet and darkened. Coconut husks read dark brown fibrous texture. Driftwood reads dark grey. White foam at reef breaks reads pale grey-white. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "night_moonlit_ocean": "Dominant light is cool blue-white moonlight from above. Ocean surface reads dark blue-black with a bright silver-white moonlight reflection path. Swells catch moonlight on crests, reading silver-grey, with dark troughs between. Devil's Island reads as a dark black mass silhouetted against slightly lighter sky. Burlap sacks read dark shapes on dark water, catching faint moonlight on wet surfaces — small cool highlights. Coconut husks read near-black. Reef break foam reads pale grey-white — the brightest horizontal element. Mannequin skin reads cool blue-grey in moonlight. Overall: dark, vast, monochrome blue-black with silver moonlight accents. The figure on improvised floats is a small warm element in an immense cold dark ocean. Terrifying scale.",
+          "night_starlight_only": "Minimal light — faint starlight only. Ocean reads uniform near-black. No reflection path. Swells detectable only by subtle tonal shifts. Island silhouette barely distinguishable from sky. Burlap sacks invisible. Foam at reef barely visible as faint grey. Overall: near-total darkness. The open water as void.",
+          "pre_dawn": "Faint cool grey light on eastern horizon. Ocean reads dark grey-blue with slightly lighter sky reflection. Island silhouette reads sharp black against grey-pink horizon glow. Water surface gains subtle texture as light increases. Overall: the first differentiation of sea and sky — hope or disorientation."
+        }
+      }
+    },
+    {
+      "tag": "MADRID_DEATHBED",
+      "name": "Madrid Hospital Room — Charrière's death, Spain, 1973",
+      "description": "Private hospital room with tiled floor and plastered walls. Metal-frame bed. Wooden bedside cabinet. Tall window with interior shutters partially closed. Simple wooden chair beside the bed.",
+      "time_of_day": "varies",
+      "props": [
+        "spiral notebooks on bedside cabinet",
+        "hospital bed linens",
+        "water glass"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Tiled floor reads cool off-white to pale grey ceramic tiles with thin grey grout lines. Plastered walls read warm off-white to pale cream. Metal-frame bed reads tubular chrome or nickel — bright metallic silver. Hospital bed linens read clean white cotton. Wooden bedside cabinet reads warm medium brown with simple hardware. Tall window reads dark wood frame with interior shutters in warm brown. Simple wooden chair reads warm medium brown. Spiral notebooks on cabinet read cream-white paper with wire spiral in silver. Water glass reads clear glass. Mannequin surfaces read warm ivory, aged.",
+        "light_response": {
+          "daylight_partial_shutters": "Dominant light is warm daylight entering through partially closed interior shutters, creating alternating bands of warm light and shadow across the bed and floor. Where light enters, the room reads warm and gentle — white linens glow warm cream, plastered walls read warm off-white, wooden surfaces read honest warm brown. The shutter bands create a soft striped pattern — not as harsh as louvres, more muted. Chrome bed frame catches warm bright highlights in the light bands. Tiled floor shows warm light stripes on cool off-white ground. Spiral notebooks read cream-white with warm tint. Overall: quiet, warm, intimate — afternoon Mediterranean light filtered through shutters. Gentle warmth on simple surfaces. A peaceful room for a final scene.",
+          "night_bedside_lamp": "Warm incandescent bedside lamp. Walls near the bed glow warm cream-gold. White linens read warm cream. Chrome bed frame catches amber-warm highlights. Far walls fall to cool shadow. Wooden surfaces deepen to rich warm brown. Window shutters read as dark slats. Overall: intimate warm pool around the bed in a quiet dark room.",
+          "morning_shutters_open": "Bright warm morning light flooding through open shutters. Room reads high-key and airy. White linens read bright clean white. Walls read bright warm cream. Floor tiles read bright pale grey. Chrome sparkles. Overall: bright, clean, Mediterranean morning — the room at its most alive."
+        }
+      }
+    },
+    {
+      "tag": "COLONY_CHURCH",
+      "name": "Penal Colony Church — Salvation Islands chapel interior",
+      "description": "Small stone chapel with rough-hewn walls and a low timber-beam ceiling. Wooden pews worn smooth. Painted mural of the Prodigal Son covering the wall behind a plain wooden altar. Iron candle sconces. Unglazed window openings letting in equatorial air.",
+      "time_of_day": "varies",
+      "props": [
+        "Prodigal Son wall painting",
+        "wooden pews",
+        "iron candle sconces",
+        "plain wooden altar"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Rough-hewn stone walls read warm grey-tan to pale brown natural stone with visible chisel marks and mortar joints. Low timber-beam ceiling reads dark warm brown aged wood. Wooden pews read warm medium brown worn smooth to a slight sheen on seats and armrests. Painted Prodigal Son mural reads muted earth tones — ochre-yellow, warm brown, faded red, muted blue, cream-white — on plaster behind the altar. Plain wooden altar reads simple warm medium brown. Iron candle sconces read dark oxide-black. Unglazed window openings read as bright rectangles of exterior light and green vegetation. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight_equatorial": "Dominant light enters through unglazed window openings — bright warm equatorial daylight creating strong light shafts across the interior. Where shafts fall, stone walls read bright warm tan-gold with vivid texture. Timber ceiling beams read warm brown with golden highlights. Pews in light shafts read warm honey-brown; in shade, deeper brown. The Prodigal Son mural is lit unevenly — parts glow with warm colour (ochre, red), parts fall into shadow. Iron sconces read dark. Window openings themselves read as brilliant bright rectangles — near-white with green vegetation visible. Overall: dramatic natural light shafts in a simple stone space, warm and spiritual. The mural reads as the colour focal point against neutral stone. Equatorial light is direct and strong, creating high contrast between lit areas and deep shadow.",
+          "candlelight_evening": "Warm amber light from candles in iron sconces. Stone walls glow warm golden-amber nearest candles, fall to cool grey shadow between. Timber ceiling catches warm amber from below. Pews read warm brown in candlelight. Mural reads deeper, richer — ochre deepens to gold, reds deepen to crimson, blues disappear into shadow. Window openings read as dark rectangles — cool blue-black of tropical night. Overall: intimate, warm amber interior against dark exterior. The church as warm shelter.",
+          "overcast_day": "Flat grey-white light through windows. Stone reads cool true grey-tan. No dramatic shafts. Ceiling reads dark brown in even light. Mural reads its honest muted earth tones. Overall: subdued, honest, the chapel at its most austere."
+        }
+      }
+    }
+  ]
+}

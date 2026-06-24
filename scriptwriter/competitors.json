@@ -1,0 +1,17 @@
+{
+  "competitors": [
+    {"channel": "Lume", "handle": "@lume-channel", "format": "3D animated documentary"},
+    {"channel": "Roxx", "handle": "@roxx-channel", "format": "3D animated documentary"},
+    {"channel": "Ago", "handle": "@ago-chanell", "format": "3D animated documentary"},
+    {"channel": "Redacte", "handle": "@Redacte-channel", "format": "3D animated documentary"},
+    {"channel": "Schim TV", "handle": "@Schimtv", "format": "3D animated documentary"},
+    {"channel": "Fern TV", "handle": "@fern-tv", "format": "3D animated documentary"},
+    {"channel": "THE SILENT BREAK", "handle": "@THE_SILENT_BREAK", "format": "3D animated documentary"},
+    {"channel": "INSIDE THE HEIST", "handle": "@INSIDETHEHEIST", "format": "3D animated documentary"},
+    {"channel": "Cyber Black Files", "handle": "@cyberblackfiles_org", "format": "3D animated documentary"},
+    {"channel": "Asset TV", "handle": "@Asset-TV", "format": "3D animated documentary"},
+    {"channel": "Breakfiles HD", "handle": "@Breakfiles-HD", "format": "3D animated documentary"}
+  ],
+  "format_keywords": ["documentary", "full story", "true crime documentary", "animated"],
+  "min_documentary_minutes": 15
+}

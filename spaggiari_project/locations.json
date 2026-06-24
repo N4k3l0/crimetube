@@ -1,0 +1,531 @@
+{
+  "locations": [
+    {
+      "tag": "SOCIETE_GENERALE_BANK_LOBBY",
+      "name": "Société Générale Lobby — bank interior, Avenue Jean Médecin, Nice, 1976",
+      "description": "Grand 1970s French bank lobby with polished cream marble floors and pale stone walls. Tall arched windows with brass mullions face the avenue, flanking a central entrance of heavy glass-and-brass double doors. Dark wood service counters run along one side, each station separated by frosted glass partitions with brass trim. Behind the counters, a corridor leads to a massive steel vault door visible at the far end — circular, riveted, painted industrial grey, recessed into a two-meter-thick reinforced concrete frame. Ceiling is high, coffered plaster with ornamental moulding. A brass railing separates the public queuing area from the service desks.",
+      "time_of_day": "Morning",
+      "props": [
+        "brass-trimmed service counters",
+        "frosted glass partitions",
+        "safe deposit box rental paperwork",
+        "brass queuing railing",
+        "twenty-tonne circular vault door"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Polished cream marble floors read warm ivory with subtle veining. Pale stone walls read cool sand to light buff. Brass mullions, door frames, railing, and counter trim read deep warm gold with oxidized amber edges. Heavy glass doors read neutral clear with faint green tint. Dark wood service counters read rich walnut brown, warm and saturated. Frosted glass partitions read soft milky white with warm brass trim accents. Coffered plaster ceiling and ornamental moulding read warm antique white. Steel vault door at corridor end reads flat industrial blue-grey with dark iron rivet heads. Reinforced concrete vault frame reads cold medium grey. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_daylight": "Dominant light is warm morning sun entering through tall arched windows, casting long amber shafts across the cream marble floor which bounces and fills the lobby with a diffused warm glow. Brass elements catch direct sunlight and flare bright gold. Dark wood counters gain warm highlights on their upper edges while their recesses stay in rich brown shadow. Frosted glass partitions glow softly where backlit by window light. The vault door at the far end of the corridor sits in relative shadow, reading as a cool steel-grey accent against the surrounding warmth. Coffered ceiling catches warm reflected light from the marble floor. Overall quality is luminous, grand, warm-toned with the marble acting as a natural fill reflector. Deep shadows under counters and behind partitions provide contrast."
+        }
+      }
+    },
+    {
+      "tag": "SOCIETE_GENERALE_VAULT",
+      "name": "Société Générale Vault — underground strong room, Nice",
+      "description": "Rectangular underground vault chamber approximately fifteen meters long and eight meters wide with a three-meter ceiling. Walls are poured reinforced concrete, two meters thick, unpainted grey with visible form-board texture. Floor is smooth poured concrete, cold to the touch. All four walls are lined floor-to-ceiling with numbered safe deposit boxes — small brushed-steel doors in a uniform grid, each roughly fifteen centimeters tall with a brass number plate and dual keyhole. The twenty-tonne circular steel vault door dominates one short wall, riveted grey steel with a central locking wheel and four heavy bolt housings. Ceiling is flat concrete with recessed fluorescent tube fixtures in metal housings. A freestanding floor safe, waist-high and weighing several tonnes, sits near the center-rear of the room. No windows. Single entry point through the vault door.",
+      "time_of_day": "Night",
+      "props": [
+        "four thousand numbered safe deposit boxes",
+        "twenty-tonne circular vault door",
+        "freestanding floor safe",
+        "fluorescent tube fixtures",
+        "spray-painted message on wall",
+        "folding tables",
+        "portable gas stoves",
+        "wine bottles",
+        "debris and food scraps"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Poured reinforced concrete walls read cold neutral grey with visible form-board texture creating subtle horizontal line patterns. Smooth poured concrete floor reads slightly darker cold grey. Brushed-steel safe deposit box doors read cool silver-grey with a matte metallic sheen. Brass number plates on deposit boxes read muted gold, small punctuation marks across the steel grid. Twenty-tonne circular vault door reads flat industrial blue-grey with dark iron rivet heads and a matte-finish central locking wheel. Freestanding floor safe reads dark gunmetal grey. Metal fluorescent fixture housings read utilitarian off-white to pale grey. Folding tables read pale raw wood. Portable gas stoves read dull dark metal. Wine bottles read deep garnet to near-black glass. Spray paint on wall reads bright contrast against concrete. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "fluorescent": "Dominant light is cool blue-white from recessed fluorescent tube fixtures in the ceiling, casting flat even illumination with minimal shadow variation. Concrete walls and floor take on a slightly greenish-grey cast under the tubes. Brushed-steel deposit box doors reflect the fluorescent strips as elongated bright lines across the grid, giving the walls a cold mechanical shimmer. Brass number plates lose warmth, reading as dull yellow-grey. The vault door absorbs light, reading as a dark featureless mass at the room's end. No windows means zero color variation — the palette is entirely monochromatic cold grey with metallic accents. Shadows are soft and directionless. Overall quality is institutional, claustrophobic, relentlessly even.",
+          "night_ambient_with_bare_bulbs": "When fluorescents are off and the space is lit by jury-rigged bare incandescent bulbs strung from cables, the dominant light shifts to warm amber-orange pooling in uneven circles. Concrete walls gain warm tan highlights where bulbs are near and fall to deep charcoal shadow between pools. Steel deposit boxes catch pinpoint orange reflections from bare filaments. The vault door picks up a faint warm sheen on its rivet heads. Wine bottles glow deep ruby where light passes through. Folding tables cast long sharp shadows on the floor. Stove flames add small blue-orange flickers at low level. Overall quality is intimate, conspiratorial, warm islands in surrounding darkness — a stark contrast to the fluorescent state."
+        }
+      }
+    },
+    {
+      "tag": "SPAGGIARI_PHOTOGRAPHY_STUDIO",
+      "name": "Spaggiari's Photography Studio — storefront, central Nice, 1970s",
+      "description": "Small street-level commercial photography studio with a plate-glass shopfront and a recessed entry door of dark-stained wood. Interior walls are off-white plaster with framed portrait photographs hung in neat rows. A wooden reception counter sits near the entrance with an appointment ledger and telephone. The studio space behind features a plain canvas backdrop on a roller stand, a tripod-mounted medium-format camera, and two umbrella reflectors on adjustable stands. Wood-strip flooring, worn and varnished. A curtained doorway at the rear leads to a darkroom. Ceiling is low, white-painted plaster with a single ceiling-mounted track.",
+      "time_of_day": "varies",
+      "props": [
+        "plate-glass shopfront",
+        "framed portrait photographs",
+        "medium-format camera on tripod",
+        "umbrella reflectors",
+        "canvas backdrop",
+        "wooden reception counter",
+        "darkroom behind curtain"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Off-white plaster walls read soft warm cream. Dark-stained wood entry door and reception counter read deep espresso brown. Plate-glass shopfront reads clear with faint blue-green tint from the street. Wood-strip flooring reads worn honey-amber with dark seam lines. Framed portrait photographs on walls read as dark rectangular accents with pale face tones visible. Canvas backdrop reads off-white to warm cream with a slightly textured matte surface. Chrome and black umbrella reflectors read bright silver interior with black exterior shells. Tripod-mounted camera body reads dark mechanical black with chrome accents. Low white-painted plaster ceiling reads flat warm white. Curtained darkroom doorway reads deep burgundy or dark fabric tone. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight_through_shopfront": "Morning and afternoon daylight enters through the plate-glass shopfront, casting a broad wash of neutral to slightly cool light across the reception area. The honey-amber floor warms the bounced fill. Off-white walls glow softly. The dark wood counter gains a warm highlight strip on its front edge. Framed photographs are readable. Deeper into the studio space, light falls off noticeably — the canvas backdrop and camera area sit in softer, dimmer ambient. Overall quality is a gentle gradient from bright commercial daylight at the front to subdued warmth at the rear.",
+          "studio_flash": "When umbrella reflectors fire, the dominant light is intense neutral-white bounced through silver umbrellas, creating bright even illumination on the canvas backdrop and subject area. The canvas reads clean warm white. Plaster walls catch significant spill and glow. Wood floor reflects broad warm highlights. Everything outside the umbrella spread falls to comparative shadow. Overall quality is controlled, commercial, purpose-lit — flat and clean in the center, dim at the periphery.",
+          "incandescent_evening": "After dark with interior incandescent bulbs only, the space shifts to warm amber throughout. Cream plaster walls turn golden. The dark wood counter reads richer, almost chocolate. Wood floor deepens to warm caramel. The plate-glass shopfront becomes a dark mirror reflecting the interior. Canvas backdrop reads warm cream-gold. Overall quality is intimate, small-scale, warm and self-contained."
+        }
+      }
+    },
+    {
+      "tag": "LES_OIES_SAUVAGES_VILLA",
+      "name": "Les Oies Sauvages — Spaggiari's hilltop villa, hills above Nice",
+      "description": "Provençal country villa with ochre-rendered exterior walls and terracotta roof tiles. A gravel driveway leads to a wooden front door set within a stone archway. Ground floor has tall shuttered windows with faded blue-green wooden shutters. Interior entry hall has terra-cotta tile floors, cream plastered walls, and a wooden staircase with wrought-iron balustrade. The rear yard is enclosed by low stone walls with a wire-fenced chicken coop, a patch of scrubby Mediterranean garden — lavender, rosemary, dry grass — and a view downhill toward the rooftops of Nice and the coast. A detached stone outbuilding with a padlocked wooden door sits at the yard's edge.",
+      "time_of_day": "varies",
+      "props": [
+        "chicken coop with wire fencing",
+        "blue-green wooden shutters",
+        "stone outbuilding with padlock",
+        "camera bag",
+        "gravel driveway",
+        "wrought-iron balustrade staircase"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Ochre-rendered exterior walls read warm golden-tan. Terracotta roof tiles read earthy red-brown to burnt sienna. Faded blue-green wooden shutters read muted teal-grey, chalky with weathering. Wooden front door reads dark warm brown. Stone archway reads cool pale buff to warm sand depending on stone type. Terra-cotta tile interior floors read warm burnt orange-brown. Cream plastered interior walls read soft warm white. Wooden staircase reads mid-brown with a satin finish. Wrought-iron balustrade reads flat matte black. Low stone boundary walls read warm pale grey to buff. Wire fencing reads thin dark grey lines. Gravel driveway reads pale warm grey with beige and white stone chips. Dry grass reads straw gold. Lavender reads muted grey-green foliage with pale violet flowers. Rosemary reads dark grey-green. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_daylight": "Strong Provençal morning sun rakes across the ochre exterior, intensifying it to rich warm gold. Terracotta roof tiles glow a saturated burnt orange. Blue-green shutters read their truest muted teal against the warm wall. Sharp angular shadows from the stone archway and shutters create clean dark contrasts. The gravel driveway scatters bright white-gold highlights. Mediterranean garden plants are backlit or sidelit, lavender and rosemary gaining luminous edges. The view downhill toward Nice shows hazy blue-white atmospheric perspective. Interior spaces visible through windows are relatively dark and cool by contrast. Overall quality is bright, warm, high-contrast Mediterranean clarity.",
+          "afternoon_golden": "Late afternoon sun drops lower, turning the ochre walls deep amber-gold. Shadows lengthen dramatically across the gravel and garden. Terracotta tiles deepen toward rich rust. Blue-green shutters warm slightly but retain their cool contrast. The stone outbuilding catches long sidelight, emphasizing texture. Dry grass reads deep gold. The coastal view below gains a warm atmospheric haze. Overall quality is rich, painterly, deeply warm with elongated shadow geometry.",
+          "evening_twilight": "After sunset, the sky reads deep blue to violet. Ochre walls shift to muted warm tan, losing their golden intensity. Terracotta roof becomes a dark silhouette mass. Blue-green shutters darken toward grey-teal. Interior warm incandescent light glows from windows, creating amber rectangles against the cooling exterior. Gravel reads neutral grey. The garden becomes dark masses with faint silhouette shapes. Overall quality is quiet, dusky, blue-ambient exterior contrasting warm interior glow.",
+          "overcast_daylight": "Under cloud cover, all colors desaturate slightly. Ochre walls read flat warm tan without the sun's golden push. Terracotta roof reads muted earthy brown. The light is soft and directionless, minimizing shadows. Blue-green shutters read their most neutral grey-green. Stone walls read flat cool grey. The diffused light reveals texture evenly without dramatic highlights. Overall quality is soft, muted, documentary-neutral — colours truthful but restrained."
+        }
+      }
+    },
+    {
+      "tag": "NICE_PUBLIC_RECORDS_OFFICE",
+      "name": "Public Records Office — municipal archive, Nice, 1976",
+      "description": "Institutional 1970s French municipal office with beige linoleum floors and pale green painted plaster walls. A long wooden counter divides the public area from the staff area. Behind the counter, floor-to-ceiling metal shelving units hold rolled blueprints in cardboard tubes and oversized bound ledgers. A large wooden reading table occupies the public side, scarred and ink-stained, with bentwood chairs. A wall-mounted cork notice board holds municipal announcements. The ceiling is low with acoustic tile panels and recessed strip fixtures.",
+      "time_of_day": "Morning",
+      "props": [
+        "rolled sewer blueprints in cardboard tubes",
+        "large wooden reading table",
+        "bound municipal ledgers",
+        "metal shelving units",
+        "bentwood chairs"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Beige linoleum floor reads flat warm tan with a slight institutional sheen. Pale green painted plaster walls read muted sage to institutional grey-green. Long wooden counter reads medium warm brown, bureaucratic in character. Metal shelving units read utilitarian medium grey. Cardboard blueprint tubes read warm tan to brown. Bound ledgers read dark brown leather or cloth covers. Large wooden reading table reads dark warm brown with ink stains reading as near-black blotches. Bentwood chairs read honey to amber wood tone. Cork notice board reads warm tan-brown. Acoustic tile ceiling panels read flat off-white to pale grey. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_fluorescent_plus_daylight": "Dominant light is cool-white fluorescent from recessed strip fixtures, supplemented by diffused morning daylight from windows. The fluorescent gives a flat even illumination with a faint greenish cast that reinforces the pale green walls — the room reads distinctly institutional green-grey. Beige linoleum reflects the overhead light as a dull warm highlight strip. The wooden counter and reading table appear warm brown but slightly flattened by the cool overhead. Metal shelving reads cold utilitarian grey. Cardboard tubes glow faintly warm. The overall quality is flat, bureaucratic, evenly lit with minimal drama — a civil-service palette of muted greens, tans, and institutional greys."
+        }
+      }
+    },
+    {
+      "tag": "PAILLON_DRY_RIVERBED",
+      "name": "Paillon Dry Riverbed — underground river channel beneath Nice",
+      "description": "Wide subterranean concrete channel that serves as the covered course of the Paillon River. In summer the riverbed is dry — a flat expanse of cracked grey concrete and accumulated silt, roughly six meters wide and four meters from floor to arched ceiling. The walls are massive poured concrete with visible seams and mineral staining — white calcium deposits streaking downward over grey-green algae patches. A narrow service road runs along one side, wide enough for a small vehicle. Periodically, circular sewer pipe openings — roughly one meter in diameter — puncture the channel walls. The far reaches disappear into darkness. Debris collects along the edges: silt, gravel, rusted metal fragments.",
+      "time_of_day": "Night",
+      "props": [
+        "dry cracked concrete riverbed",
+        "service road",
+        "circular sewer pipe openings",
+        "inflatable rubber rafts",
+        "accumulated silt and debris"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Cracked grey concrete riverbed floor reads cold neutral mid-grey with pale silt deposits in the cracks. Massive poured concrete walls read darker cold grey with visible seam lines. White calcium deposit streaks read chalky bright white against the grey. Grey-green algae patches read dull olive to dark sage. Accumulated silt reads warm tan-brown. Circular sewer pipe openings read dark voids ringed by concrete grey. Inflatable rubber rafts read matte dark grey or black rubber. Rusted metal fragments read dark orange-brown. Gravel reads mixed pale grey. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "night_portable_lights": "No natural light. Dominant illumination comes from headlamps and portable electric lanterns carried by figures, creating harsh directional white beams that sweep across the concrete surfaces. Where beams hit, calcium streaks flare bright white and concrete reads stark cold grey with amplified texture from the low-angle light. Algae patches read sickly grey-green. Silt reads flat tan. Beyond the beam edges, the channel falls rapidly to absolute black — the far reaches disappear completely. Rubber rafts absorb light, reading as dark shapes. Sewer pipe openings are black voids. Wet patches on concrete create bright specular reflections from headlamps. Overall quality is harsh, fragmented visibility — islands of cold light in surrounding subterranean darkness, with extreme contrast between illuminated texture and total black.",
+          "night_ambient_no_lights": "Without portable lights, the channel is near-total darkness. Faint ambient glow from distant sewer grate openings provides barely perceptible cold grey illumination — enough to distinguish the floor from the walls as slightly different tones of black. Calcium streaks are invisible. All color is absent. Overall quality is oppressive, featureless dark."
+        }
+      }
+    },
+    {
+      "tag": "NICE_SEWER_TUNNELS",
+      "name": "Nice Sewer Tunnels — underground drainage system, 1976",
+      "description": "Circular brick-and-stone sewer tunnels approximately one-and-a-half meters in diameter, with a shallow channel of dark standing water running along the curved floor. Walls are aged brick — dark red-brown, slicked with grey-green biological film and mineral deposits. The curved ceiling drips condensation. Knee-deep murky water fills the lower channel, with narrow raised ledges of mortared stone on either side for maintenance access. Electrical cable runs along the upper wall, jury-rigged and taped, spliced from the surface. The tunnels branch at T-junctions and Y-junctions, with iron grate covers at some intersections. The air is thick and close.",
+      "time_of_day": "Night",
+      "props": [
+        "inflatable rubber rafts",
+        "headlamps",
+        "knee-deep sewer water",
+        "jury-rigged electrical cables",
+        "iron grate covers"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Aged brick walls read dark red-brown with a slick wet sheen. Grey-green biological film reads dull olive to sickly sage, coating the brick unevenly. Mineral deposits read chalky pale grey-white over the brick. Curved brick ceiling reads the same dark red-brown, glistening with condensation droplets. Standing water in the lower channel reads opaque dark brown to near-black, murky. Narrow stone maintenance ledges read cold dark grey, mortared. Jury-rigged electrical cable reads black insulation with bright copper at splices. Iron grate covers read dark rusted brown-black. Inflatable rubber rafts read matte dark grey. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "headlamp_only": "Dominant light is harsh focused white from headlamps mounted on figures. The narrow circular tunnel concentrates and curves the light, creating a bright central hotspot with rapid falloff into darkness at the periphery. Wet brick flares with bright specular highlights where headlamp beams strike — the slick biological film acts as a reflector, breaking the beam into scattered bright points of sickly green. Standing water reflects headlamp light as a single bright streak down the centre of the channel. The curved ceiling catches light and bounces warm red-brown tones from the brick back down. Iron grates cast strong geometric shadows. Beyond a few meters in either direction, the tunnel is absolute black. Overall quality is claustrophobic, wet, narrow — a single moving light source revealing slick organic textures in a dark tube.",
+          "bare_bulb_string": "Where jury-rigged bare incandescent bulbs are strung, pools of warm amber light appear at intervals along the tunnel. Between bulbs, deep shadow. The warm light makes the brick read richer dark red, almost like dried blood. Biological film shifts from grey-green to olive-brown under incandescent warmth. Water reflects amber pinpoints. The warm tone softens the harshness compared to headlamps but creates a rhythmic light-dark-light pattern down the tunnel length. Overall quality is subterranean, organic, rhythmic warm pools."
+        }
+      }
+    },
+    {
+      "tag": "HAND_DUG_TUNNEL",
+      "name": "Hand-Dug Tunnel — eight-meter crawl passage to vault, 1976",
+      "description": "Extremely narrow hand-excavated passage roughly eighty centimeters wide and just over one meter high — a man must crawl on hands and knees or belly. Walls are raw excavated earth, stone, and chunks of broken concrete, shored up with rough-cut wooden supports set in poured concrete footings at regular intervals, like a mine shaft. The floor is carpeted — a thin industrial carpet laid over compacted dirt and rubble. Pinned to the wooden supports and exposed earth walls are photographs of nude women, their edges curling from moisture. Hundreds of meters of electrical cable run along the ceiling, powering a string of bare bulbs. At one end, the passage opens into the sewer junction; at the other, it terminates at the vault's reinforced concrete floor slab. Dust coats every surface.",
+      "time_of_day": "Night",
+      "props": [
+        "wooden mine-shaft supports",
+        "thin carpet over dirt floor",
+        "pinned photographs",
+        "electrical cable and bare bulbs",
+        "hand tools",
+        "concrete dust"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Raw excavated earth walls read dark warm brown to clay-tan with embedded stone chunks reading cold grey. Broken concrete chunks read pale cold grey against the brown earth. Rough-cut wooden mine-shaft supports read pale raw timber to dirty blonde wood. Poured concrete footings at support bases read cold medium grey. Thin industrial carpet on floor reads flat dark grey-brown, dusty and muted. Pinned photographs on walls read pale skin tones with bright saturated colour accents, their curling edges reading as small warm rectangles against the dark earth. Electrical cable reads black. Bare bulbs read bright warm white filament points. Concrete dust coating reads pale grey-white over every surface, softening and muting all base colours. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "bare_bulb_string": "Dominant light is warm incandescent from a string of bare bulbs running along the ceiling cable. Each bulb creates a small intense warm pool, the low ceiling and narrow passage concentrating the light. Between bulbs, deep brown shadow. The raw earth walls read rich warm chocolate-brown where lit, with stone chunks catching hard highlights. Wooden supports glow pale warm gold. The carpet reads dusty warm grey-tan. The pervasive concrete dust catches light and creates a soft diffuse haze, slightly reducing contrast. Pinned photographs are visible as small bright warm-toned rectangles. The extreme narrowness means light bounces between close walls, creating a surprisingly warm fill despite the bare-bulb source. At the tunnel extremes, light fails and the passage reads as a dark void. Overall quality is cramped, warm, dusty — a lit crawlspace with intimate miner's-lamp warmth and thick particulate atmosphere."
+        }
+      }
+    },
+    {
+      "tag": "SEWER_JUNCTION_CAMP",
+      "name": "Sewer Junction Camp — staging area in wider sewer node, 1976",
+      "description": "A wider intersection where three or four sewer tunnels converge, creating an irregularly shaped chamber roughly four meters across and two-and-a-half meters high. The floor is raised concrete platforms above the water channel, dry enough to stand on. Brick walls curve upward to a vaulted ceiling where the tunnel arches meet. Folding wooden picnic tables are set up on the platforms. Air mattresses lie against the walls. Electrical cable strung from the tunnel provides power to a few bare bulbs. Food containers, water bottles, and tools are stacked in crates along the edges. The space functions as a rest area and staging point between the riverbed entry and the tunnel face.",
+      "time_of_day": "Night",
+      "props": [
+        "folding picnic tables",
+        "air mattresses",
+        "stacked supply crates",
+        "bare bulb string lights",
+        "food containers and water bottles"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Brick walls curving to vaulted ceiling read dark red-brown, same character as the sewer tunnels but slightly drier. Raised concrete platforms read cold medium grey, relatively clean. Folding wooden picnic tables read pale raw wood to light tan. Air mattresses read muted blue or grey fabric. Stacked supply crates read pale raw wood and dark olive or brown. Food containers read mixed muted colours — tin grey, paper brown. Water bottles read clear with slight blue tint. Bare bulbs read as bright warm white points. Electrical cable reads black against brick. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "bare_bulb_string": "Dominant light is warm incandescent from a few bare bulbs strung from tunnel cables. The vaulted ceiling catches and curves the warm light, creating a natural reflector that returns diffused amber glow downward. The wider chamber allows more ambient fill than the narrow tunnels — the space reads as a dim but functional warm room. Concrete platforms catch broad warm highlights. Picnic tables glow pale warm gold. Brick walls read rich dark red-brown in the upper vaulted area near the bulbs, falling to deep brown-black where tunnel mouths open. The folding tables and crate arrangements cast complex overlapping shadows on the platform. Supply crates read as warm brown masses. Water bottles catch bright point reflections. Overall quality is a warm subterranean camp — surprisingly domestic in tone, amber and brown, the brightest and most inviting of the underground spaces.",
+          "gas_stove_flame": "If gas stoves are lit at table level, a secondary low blue-orange flame light supplements the overhead bulbs. This creates warm uplighting on faces and table surfaces from below, with dual-shadow effects. Food containers and wine bottles gain bright orange-warm specular highlights. The brick vault overhead still catches the bare-bulb amber. Overall quality adds a campfire intimacy to the base bare-bulb warmth."
+        }
+      }
+    },
+    {
+      "tag": "SAFEHOUSE_VILLA_NORTH",
+      "name": "Safehouse Villa — rural property, 15km north of Nice, 1976",
+      "description": "Modest rural Provençal villa with rough-rendered cream-colored exterior walls and a low-pitched clay tile roof. A gravel forecourt holds several parked cars. The front door is heavy dark wood with iron hardware. Ground-floor windows have simple wooden shutters, half-closed. The surrounding property is scrubby Mediterranean hillside — dry grass, scattered olive trees, a low stone boundary wall. A detached garage or barn structure with corrugated metal doors sits to one side. Interior is sparsely furnished — tile floors, whitewashed walls, a few wooden chairs and a table in the main room.",
+      "time_of_day": "Evening",
+      "props": [
+        "parked cars on gravel forecourt",
+        "heavy wooden front door",
+        "low stone boundary wall",
+        "sparse wooden furniture"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Rough-rendered cream exterior walls read warm pale ivory with visible plaster texture. Low-pitched clay tile roof reads earthy warm red-brown. Heavy dark wood front door reads deep espresso brown with dark iron hardware reading as matte near-black. Simple wooden shutters read medium warm brown, half-closed. Dry grass reads straw gold to pale tan. Scattered olive trees read dark grey-green foliage with gnarled grey-brown trunks. Low stone boundary wall reads warm pale grey to buff. Corrugated metal garage doors read industrial silver-grey. Gravel forecourt reads pale warm grey. Interior tile floors read warm terracotta to buff. Whitewashed interior walls read flat warm white. Wooden chairs and table read medium warm brown. 1970s parked cars read muted period colours — dark blue, brown, beige. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "evening_golden_hour": "Low Mediterranean evening sun strikes the cream exterior walls with deep warm amber-gold light, intensifying the plaster to rich warm gold. Clay roof tiles glow saturated red-brown. Long shadows from olive trees and the boundary wall stretch across the gravel forecourt. The dark wood front door reads deep and rich. Half-closed shutters create stripe patterns of light and shadow on the walls. Parked cars catch golden highlights on their roofs and hoods, their shadow sides reading as dark cool masses. The corrugated metal garage doors flare with warm reflections. The surrounding hillside reads golden straw and dark olive-green. Looking east toward Nice, the distant view shows early blue haze. Overall quality is warm, Mediterranean golden hour — saturated, dramatic, shadows lengthening.",
+          "evening_twilight": "After sunset, the sky holds deep blue-violet. Cream walls shift to muted cool pale grey-tan. The roof becomes a dark mass. Interior incandescent light spills from half-shuttered windows as warm amber rectangles. Gravel reads neutral grey. Olive tree canopies are dark silhouettes. Parked cars lose colour definition, reading as dark shapes. The boundary wall reads cool pale grey. Overall quality is quiet, dusky, the warm interior contrasting the cooling blue exterior — a hideout going dark."
+        }
+      }
+    },
+    {
+      "tag": "CREDIT_AGRICOLE_ROQUEFORT",
+      "name": "Crédit Agricole Branch — small village bank, Roquefort-les-Pins, 1976",
+      "description": "Small provincial French bank branch in a village commercial building. Stone-and-plaster exterior with a glass-fronted entrance and the green Crédit Agricole signage above the door. Interior is modest — beige linoleum floor, wood-veneer service counter with a glass security partition, two clerk positions. Walls are off-white painted plaster with framed bank posters. A single waiting bench sits against one wall. The space is compact, roughly five meters deep and four meters wide.",
+      "time_of_day": "Morning",
+      "props": [
+        "wood-veneer service counter",
+        "glass security partition",
+        "green Crédit Agricole signage",
+        "gold ingots on counter"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Stone-and-plaster exterior reads warm pale buff to cream. Glass-fronted entrance reads clear with slight green tint. Green Crédit Agricole signage reads the brand's saturated medium green with white lettering. Beige linoleum floor reads flat warm tan with institutional sheen. Wood-veneer service counter reads warm medium brown with visible grain pattern. Glass security partition reads clear with faint reflections. Off-white painted plaster walls read flat warm cream. Framed bank posters read colourful rectangular accents. Single waiting bench reads dark wood or vinyl brown. Gold ingots on counter read rich deep warm gold with high reflectivity. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_fluorescent_plus_daylight": "Dominant light is cool-white fluorescent from ceiling fixtures supplemented by morning daylight through the glass frontage. The compact interior reads brightly and evenly lit with a slightly cool institutional cast. Beige linoleum reflects overhead light as a broad dull highlight. Wood-veneer counter reads warm brown, slightly flattened by the cool overhead. The glass security partition catches reflections of the fluorescent tubes as bright horizontal lines. Gold ingots on the counter are the visual anchor — they read as intensely warm saturated gold under the mixed lighting, pulling warm against the cool institutional surroundings. Green signage visible through the glass entrance provides a colour accent. Overall quality is small-scale, bright, utilitarian — a provincial bank interior with the gold ingots providing the only visual richness."
+        }
+      }
+    },
+    {
+      "tag": "BAR_OPPOSITE_STUDIO",
+      "name": "Bar Opposite Studio — café-bar, central Nice, 1976",
+      "description": "Typical 1970s French neighbourhood bar-café directly across a narrow street from the photography studio. Exterior has a dark-painted wooden façade with a retractable canvas awning and two small round marble-topped bistro tables on the pavement. Interior is narrow and deep with a zinc-topped bar running along one side, backed by a mirrored shelf displaying bottles. Floor is small black-and-white hexagonal ceramic tiles. Walls are nicotine-yellowed cream paint with a few framed prints. Bentwood bar stools line the zinc counter. A row of small square tables with cane-seated chairs lines the opposite wall.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "zinc-topped bar counter",
+        "mirrored bottle shelf",
+        "marble-topped bistro tables",
+        "canvas awning",
+        "bentwood bar stools"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Dark-painted wooden exterior façade reads deep warm brown to near-black. Retractable canvas awning reads warm tan or faded red-brown stripe. Small round marble-topped bistro tables read cool pale grey-white with dark iron pedestal bases. Zinc-topped bar counter reads cool matte silver-grey with a soft patina sheen. Mirrored bottle shelf reads bright reflective silver-glass with colourful bottle array — amber whisky, clear gin, deep red vermouth. Small black-and-white hexagonal floor tiles read as a graphic pattern of crisp contrast. Nicotine-yellowed cream walls read warm dirty ivory to light amber. Framed prints read as small dark-framed rectangles. Bentwood bar stools read warm honey-amber wood with curved forms. Cane-seated chairs read woven warm tan. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "afternoon_daylight": "Afternoon daylight enters through the open front, flooding the narrow bistro tables on the pavement with bright warm-neutral light. The marble tops glare slightly. The canvas awning filters the light passing beneath it, casting a warm diffused shade over the exterior seating. Inside, the deep narrow space falls off to dimmer ambient — the zinc bar catches a long bright highlight from the door-light along its length. The mirrored bottle shelf doubles the available light in the bar area, creating a glowing backbar effect. Floor tiles read their sharpest black-and-white contrast near the entrance, losing definition deeper in. Nicotine-yellow walls read warmest near the back where incandescent wall fixtures supplement. Overall quality is a classic French bar light gradient — bright pavement exterior to warm dim interior, with the mirror and zinc providing sparkle.",
+          "incandescent_evening": "After dark with interior incandescent lighting only, the space shifts entirely to warm amber. The zinc bar gains a rich warm glow along its surface. Bottles on the mirrored shelf read as jewel-like colour points — amber, ruby, emerald — reflected and doubled. The nicotine-yellow walls deepen to warm golden-brown. Black-and-white floor tiles read as warm grey and cream, their contrast softened. The exterior façade is dark, the canvas awning barely visible. Bistro tables on the pavement catch warm light spilling from the interior. Overall quality is intimate, warm, atmospheric — a neighbourhood bar at night."
+        }
+      }
+    },
+    {
+      "tag": "POLICE_INTERROGATION_ROOM",
+      "name": "Interrogation Room — Nice police station, 1976",
+      "description": "Small rectangular police interrogation room, roughly four meters by three meters. Walls are institutional pale grey painted concrete block. Floor is dark grey linoleum, scuffed and worn. A single heavy wooden table sits in the center, bolted to the floor, with a metal-framed chair on each side — one for the suspect, one or two for investigators. The door is heavy wood with a small wire-glass observation window. A wall-mounted clock with a white face and black numerals hangs on the far wall. An ashtray sits on the table. The ceiling is low acoustic tile with a recessed fixture housing.",
+      "time_of_day": "varies",
+      "props": [
+        "bolted wooden table",
+        "metal-framed chairs",
+        "wall-mounted clock",
+        "ashtray",
+        "wire-glass observation window in door"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Pale grey painted concrete block walls read cool flat institutional grey with visible block seam grid. Dark grey linoleum floor reads darker cool grey, scuffed to reveal slightly lighter grey underlayer. Heavy wooden table reads warm medium-dark brown, worn and scratched. Metal-framed chairs read utilitarian dark grey steel with minimal padding. Heavy wood door reads dark warm brown. Wire-glass observation window reads as a small rectangle of textured milky glass with embedded wire grid. Wall-mounted clock reads white face with black numerals — a stark contrast point. Ashtray reads dark glass or dark metal. Acoustic tile ceiling reads flat off-white to pale grey. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "fluorescent_overhead": "Dominant light is cool-white fluorescent from the single recessed ceiling fixture, casting flat even downward light. The pale grey walls read uniformly cold and institutional. The dark grey linoleum absorbs light, reading as a flat dark plane. The wooden table catches a broad even highlight on its surface, the warm brown providing the only colour warmth in the room. Metal chair frames reflect small bright points. The clock's white face is the brightest element on the wall. Shadows are minimal and soft — the room is deliberately featureless and psychologically flat. Overall quality is cold, institutional, deliberately oppressive in its evenness — nowhere for the eye to rest except the suspect's face.",
+          "incandescent_desk_lamp": "If a desk lamp is added on the table, a secondary warm directional source creates dramatic cross-lighting on figures at the table. The warm pool on the table surface intensifies the wood tone. Faces gain strong modelling with warm highlights and cool-grey fill from the overhead fluorescent. The walls remain cold grey. This creates a classic interrogation dual-light scenario — warm intimate light at the table against cold institutional ambient. Overall quality is dramatic, confrontational, theatrical.",
+          "night_fluorescent": "Same as fluorescent_overhead but the wire-glass observation window reads as a dark void instead of translucent — the corridor beyond is dark. The room becomes more sealed and claustrophobic. The fluorescent fixture is the sole light source with no daylight supplement. Overall quality is even more enclosed, harsher, the room entirely self-contained in its cold even illumination."
+        }
+      }
+    },
+    {
+      "tag": "PALAIS_DE_JUSTICE_HEARING_ROOM",
+      "name": "Palais de Justice Hearing Room — courthouse, Nice, 1977",
+      "description": "Formal neoclassical hearing room inside the Palais de Justice in Nice. Tall double-height windows with arched tops line one wall, each fitted with multi-pane glass and wrought-iron security bars on the lower half. The windows overlook the street below. Walls are pale limestone blocks, smooth-dressed, with classical pilaster detailing and a carved stone cornice. Floor is polished pale stone — likely limestone or marble — in large rectangular slabs. The judge's raised wooden bench sits at the front, dark-stained oak with carved panelling, elevated on a stone platform. A wooden dock with a brass railing stands before the bench. Wooden gallery seating with upholstered pads lines the rear. Ceiling is high, barrel-vaulted plaster with moulded ribs.",
+      "time_of_day": "Morning",
+      "props": [
+        "judge's raised oak bench",
+        "wooden prisoner's dock",
+        "brass gallery railing",
+        "tall arched windows",
+        "coded document"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Pale limestone block walls read cool warm buff to light sand, smooth-dressed with subtle natural variation. Classical pilaster detailing and carved stone cornice read the same pale limestone with shadow-defined edges. Polished pale stone floor reads cool light grey-buff with a soft reflective sheen. Dark-stained oak judge's bench reads rich deep warm brown with carved panel shadows. Wooden dock reads medium warm brown with brass railing reading deep gold. Wooden gallery seating reads medium brown with upholstered pads reading muted dark red or dark green fabric. Tall arched windows with multi-pane glass read as bright luminous rectangles. Wrought-iron security bars on lower windows read dark matte black grid. High barrel-vaulted plaster ceiling with moulded ribs reads warm antique white. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_daylight": "Strong morning daylight floods through the tall arched windows, creating dramatic shafts of warm-neutral light that rake across the limestone walls and polished floor. The stone floor bounces and distributes the light upward, illuminating the barrel-vaulted ceiling with a soft warm reflected glow. Limestone walls read their warmest buff in direct light, cool pale grey in shadow. The dark oak bench reads rich and authoritative, warm brown highlights on its upper surfaces. Brass railing elements catch direct sun and flare bright gold. The wrought-iron window bars cast strong geometric shadow patterns on the floor and walls — parallel dark lines crossing the light shafts. Gallery seating in the rear is in relative shadow, reading as warm dark masses. The elevated judge's position catches the most light. Overall quality is grand, formal, classical — warm limestone luminosity with strong architectural shadow patterns, befitting a formal judicial space."
+        }
+      }
+    },
+    {
+      "tag": "PALAIS_DE_JUSTICE_STREET",
+      "name": "Street Below Palais de Justice — Nice, 1977",
+      "description": "Narrow cobblestone street directly below the courthouse windows. The Palais de Justice façade rises on one side — pale limestone neoclassical architecture with tall arched windows on the upper floors and rusticated stone on the ground level. On the opposite side, a row of four-to-five-storey residential buildings with shuttered windows and wrought-iron balconies typical of old Nice. Parked cars line the kerb — 1970s European sedans, boxy, muted colours. The street is one lane wide with narrow stone pavements on each side. A motorcycle with engine idling is positioned near one of the parked cars.",
+      "time_of_day": "Morning",
+      "props": [
+        "parked 1970s sedans",
+        "motorcycle with rider",
+        "cobblestone surface",
+        "narrow stone pavements"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Pale limestone Palais de Justice façade reads cool warm buff with rusticated ground-level stones reading deeper textured buff. Tall arched upper-floor windows read as dark recessed rectangles. Residential buildings opposite read mixed warm tones — ochre, cream, faded salmon-pink, pale buff. Wrought-iron balconies on residential buildings read dark matte black. Wooden shutters read faded warm brown to grey-green. Cobblestone surface reads warm grey with individual stone variation — pale grey to warm tan. Narrow stone pavements read flat pale grey. 1970s parked sedans read muted period colours — dark blue, chocolate brown, beige, olive green. Motorcycle reads dark chrome-and-metal. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_daylight": "Morning sun illuminates one side of the narrow street while the opposite side remains in building shadow, creating a strong sunlit/shadow split. The Palais de Justice limestone façade glows warm buff-gold in direct sun, its rusticated texture emphasized by raking light. The residential side, if in shadow, reads cooler and more muted — ochre walls lose saturation, reading as flat tan. Cobblestones on the sunlit side read warm with individual stone highlights; in shadow, cool grey. Parked cars catch bright roof highlights on the sunlit side. The narrow street geometry creates a canyon of light with the sky visible as a bright strip above. Chrome on the motorcycle flares bright in direct sun. Overall quality is Mediterranean street light — high contrast between sun and shadow sides, warm stone tones, the judicial building imposing in its lit scale."
+        }
+      }
+    },
+    {
+      "tag": "OLD_NICE_NARROW_STREETS",
+      "name": "Old Nice Streets — narrow lanes, Vieux Nice, 1977",
+      "description": "Labyrinthine narrow streets of the Vieux Nice quarter. Buildings rise four to six storeys on each side — ochre, terracotta, faded salmon, and pale yellow rendered façades, many with peeling paint and exposed stone patches. Wooden shutters in green, brown, and faded blue frame small rectangular windows. Wrought-iron balconies at upper floors hold potted plants and drying laundry. The streets are barely three meters wide, paved with worn grey stone setts. Occasional archways span between buildings overhead. Ground-floor shopfronts have wooden doors and small awnings. The lanes curve and branch unpredictably, creating blind corners.",
+      "time_of_day": "Morning",
+      "props": [
+        "wrought-iron balconies",
+        "wooden shutters",
+        "stone sett paving",
+        "overhead archways",
+        "ground-floor shopfronts"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Ochre rendered façades read warm golden-tan. Terracotta rendered façades read earthy warm red-brown. Faded salmon façades read muted warm pink-tan. Pale yellow façades read soft warm cream-gold. Peeling paint areas read as texture exposing cooler grey stone beneath warm render. Wooden shutters read varied — faded green as muted grey-green, brown as dark warm brown, faded blue as pale grey-blue. Wrought-iron balconies read dark matte black with occasional rust-brown. Worn grey stone sett paving reads cool neutral medium grey with warm tan mortar joints. Overhead archways read as dark cool shadow masses. Ground-floor wooden doors and shopfronts read dark warm brown. Small canvas awnings read faded warm tan or muted red. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_daylight": "In the narrow lanes, direct morning sun only reaches the upper storeys — the top floors glow warm gold while the street level sits in deep cool shade created by the tight building geometry. This creates a dramatic vertical light gradient: bright warm ochre and salmon at roofline, transitioning through increasingly cool muted tones to shadowed grey-tan at pavement level. Stone sett paving reads cool grey in the persistent ground-level shade. Wrought-iron balconies at upper sunlit floors cast intricate shadow patterns on the warm-lit walls below them. Where streets open at intersections, shafts of direct sunlight punch through to ground level, creating isolated bright warm patches on the paving and lower walls — these bright spots contrast dramatically with the surrounding shade. Laundry on upper balconies glows bright white and colour in direct sun. Overall quality is dramatic layered light — warm upper levels, cool shadowed streets, with punctuation shafts of direct sun at openings."
+        }
+      }
+    },
+    {
+      "tag": "AVENUE_JEAN_MEDECIN_STREET",
+      "name": "Avenue Jean Médecin — street outside Société Générale, Nice, 1976",
+      "description": "Wide Haussmann-style commercial boulevard in central Nice. The Société Générale bank occupies a prominent corner building — pale limestone façade with classical detailing, large plate-glass ground-floor windows, and the bank's signage above the entrance. Mature plane trees line both sides of the avenue, their dappled canopies overhanging the wide pavement. The road is four lanes with a central median. Other ground-floor frontages include shops and cafés with canvas awnings. The pavement is broad grey stone flags. 1970s cars and delivery vehicles line the kerb.",
+      "time_of_day": "varies",
+      "props": [
+        "Société Générale bank façade and signage",
+        "plane trees",
+        "canvas shop awnings",
+        "1970s parked vehicles",
+        "ATM deposit slot in bank wall"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Pale limestone Société Générale bank façade reads cool warm buff with classical detailing casting fine shadow lines. Large plate-glass ground-floor windows read dark reflective when exterior is bright, transparent when interior is lit. Bank signage reads the corporate Société Générale colours — red and black. Mature plane tree trunks read mottled pale green-grey to cream bark. Dappled canopy foliage reads medium warm green. Wide grey stone flag pavement reads flat cool pale grey. Canvas shop awnings read varied warm tones — tan, faded red, striped. 1970s cars and delivery vehicles read muted period colours. Central median reads grey stone or dark asphalt. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_daylight": "Morning sun on the wide boulevard creates bright even illumination on the bank's limestone façade, reading warm golden-buff. Plane tree canopies cast dappled shadow patterns on the pavement — irregular warm-lit and cool-shaded patches that shift and dance. The wide boulevard allows generous light reach to both sides. Canvas awnings create defined shade rectangles beneath them. Plate-glass bank windows reflect the bright sky and trees. Cars catch bright roof highlights. The overall quality is bright, open, Mediterranean boulevard light — generous, dappled under the plane trees, warm stone and green canopy.",
+          "afternoon_daylight": "Afternoon sun shifts angle, potentially putting one side of the boulevard in building shadow. The bank façade may gain raking sidelight emphasizing its classical relief. Plane tree shadows lengthen across the road. Canvas awnings glow warm where backlit by lowering sun. Overall quality remains bright and Mediterranean but with more directional modelling.",
+          "overcast": "Under clouds, the boulevard reads flat and even. Limestone façade reads neutral cool buff without golden warmth. Plane trees read darker grey-green. Pavement reads uniform cool grey. All contrast is reduced. Shop awnings provide the most colour saturation. Overall quality is muted, neutral, documentary-factual.",
+          "night_sodium": "Under 1970s sodium street lighting, the boulevard shifts to a dominant warm amber-orange monochrome. Limestone façade reads amber-gold. Plane tree trunks read warm grey-brown. Pavement reads warm amber-grey. Car bodies glow orange on their roofs. The bank's plate-glass windows are lit from within by interior lighting, reading as cool-white or warm-white rectangles contrasting the sodium exterior. Shadows are warm and relatively soft. Overall quality is nocturnal amber — the characteristic sodium-vapour wash of 1970s urban France."
+        }
+      }
+    },
+    {
+      "tag": "BELLUNO_COUNTRY_HOUSE",
+      "name": "Country House — Spaggiari's final residence, Belluno, Veneto, Italy, 1989",
+      "description": "Rural Italian country house in the Veneto foothills. Two-storey stone-and-plaster structure with a hipped clay tile roof and thick walls. Exterior rendered in faded pale ochre with exposed stone quoins at the corners. Green wooden shutters flank small rectangular windows. A covered porch with stone columns and a tiled floor shelters the front entrance. Interior bedroom is modest — plastered white walls, dark wooden ceiling beams, terra-cotta tile floor. A single iron-frame bed with white linens sits against one wall. A wooden bedside table holds a water glass and medicines. A wooden wardrobe stands against the opposite wall.",
+      "time_of_day": "Morning",
+      "props": [
+        "iron-frame bed with white linens",
+        "wooden bedside table",
+        "medicines and water glass",
+        "wooden wardrobe",
+        "green wooden shutters"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Faded pale ochre exterior render reads muted warm tan-gold, softer and more weathered than Provençal ochre. Exposed stone quoins at corners read cool pale grey to warm buff. Hipped clay tile roof reads earthy warm red-brown. Green wooden shutters read medium muted olive-green. Covered porch stone columns read cool pale grey-buff. Porch tiled floor reads warm terracotta. Interior plastered white walls read flat warm white. Dark wooden ceiling beams read deep warm brown to near-black. Terra-cotta tile floor reads warm burnt orange-brown. Iron-frame bed reads matte dark grey-black. White bed linens read clean bright warm white. Wooden bedside table reads medium warm brown. Medicines and water glass read small colour accents — white pill containers, clear glass. Wooden wardrobe reads dark warm brown with a matte finish. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_daylight": "Soft morning light enters through the small shuttered windows, filtered to narrow warm shafts by the half-closed green shutters. The bedroom receives gentle directional light that illuminates the white bed linens brightly while leaving the dark beams and wardrobe in relative shadow. White plastered walls catch bounced light and glow softly warm. Terra-cotta floor reflects warm tones upward. The iron bed frame reads as a dark structural element against the bright linens. The bedside table and its contents — glass, medicines — catch small intimate highlights. Dark ceiling beams overhead create a strong warm-dark ceiling plane contrasting the bright walls. Overall quality is quiet, intimate, domestic — soft warm morning light in a modest bedroom, peaceful and final. Exterior view through shutters shows bright green Veneto hillside."
+        }
+      }
+    },
+    {
+      "tag": "HYERES_MOTHERS_HOME",
+      "name": "Mother's Home — residential house, Hyères, southern France, 1989",
+      "description": "Modest Provençal residential house on a quiet street in Hyères. Two-storey rendered exterior in faded cream with a low clay tile roof. A small front garden enclosed by a low iron railing and gate, with a short tiled path leading to a wooden front door with a glass transom above. The street is a narrow residential lane with similar houses on both sides, mature trees casting shade over the pavement. Stone kerbs and cracked asphalt road surface. The front step is worn stone.",
+      "time_of_day": "Morning",
+      "props": [
+        "low iron railing and gate",
+        "tiled garden path",
+        "wooden front door with transom",
+        "worn stone front step"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Faded cream exterior render reads soft muted warm white to pale ivory. Low clay tile roof reads warm earthy red-brown. Low iron railing and gate read matte dark grey-black, slightly rusted to dark orange-brown at joints. Tiled garden path reads warm terracotta-brown. Wooden front door reads medium warm brown. Glass transom above door reads clear with slight warm reflection. Worn stone front step reads cool pale grey, smooth and rounded at edges. Narrow residential lane reads warm pale grey asphalt with cracked patches. Similar neighbouring houses read matching faded cream and pale buff tones. Mature tree canopies read dark warm green casting shade. Stone kerbs read cool medium grey. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "morning_daylight": "Soft Provençal morning sun lights the cream exterior evenly, the residential street orientation allowing broad gentle illumination. The faded cream walls glow warm ivory. Clay roof tiles read warm in direct light. The iron gate and railing catch small highlights on their upper rails. The tiled garden path reads warm terracotta in full light. Mature trees cast dappled shadows on the pavement and neighbouring houses. The stone front step reads its palest cool grey. The overall quality is gentle, domestic, sunlit but not dramatic — a quiet residential morning in a southern French town. The modesty and scale of the location read clearly in the even, unpretentious light."
+        }
+      }
+    },
+    {
+      "tag": "NICE_BEACH_PROMENADE",
+      "name": "Promenade des Anglais — beachfront, Nice, 1976",
+      "description": "The iconic Promenade des Anglais stretching along the Baie des Anges. A wide paved promenade of pale stone flags runs between the road and the beach, bordered by a low stone balustrade on the sea side and a row of palm trees and ornate Belle Époque lamp posts on the road side. The beach below is grey pebbles — not sand — sloping steeply to the waterline. Blue-and-white striped canvas beach chairs and parasols dot the pebble beach in informal clusters. Across the road, grand Belle Époque and Art Deco hotel façades — white and cream with ornamental balconies — line the boulevard. The wide road carries 1970s traffic.",
+      "time_of_day": "Afternoon",
+      "props": [
+        "palm trees",
+        "Belle Époque lamp posts",
+        "stone balustrade",
+        "grey pebble beach",
+        "blue-and-white striped beach chairs and parasols",
+        "1970s vehicles on boulevard"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Pale stone flag promenade reads cool warm pale grey to light buff. Low stone balustrade reads matching pale grey-buff. Palm tree trunks read textured warm brown with dark fibrous patterns. Palm fronds read dark warm green. Ornate Belle Époque lamp posts read dark patinated bronze-green or painted dark grey-black. Grey pebble beach reads cool neutral medium grey — thousands of smooth rounded stones with individual variation from pale grey to dark. Blue-and-white striped canvas beach chairs and parasols read clean bright blue alternating with bright white. Mediterranean sea reads deep blue to turquoise. Grand hotel façades across the boulevard read white to cream with ornamental balcony details reading as shadow-defined relief. 1970s vehicles on boulevard read muted period colours. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "afternoon_daylight": "Full Mediterranean afternoon sun creates brilliant high-key illumination. The pale stone promenade and balustrade read bright warm pale grey, almost glaring. The pebble beach below reflects intense scattered light from thousands of stone surfaces — the grey pebbles collectively read as a bright warm-grey field. The sea reads saturated deep blue with bright white specular highlights. Blue-and-white canvas beach chairs pop as the most saturated colour accent — clean cobalt blue against bright white. Palm fronds create defined dark shadow patterns on the promenade. Hotel façades across the road read bright warm white-cream. The sky reads deep clear blue. Bronze lamp posts read as dark silhouettes against the bright surroundings. Overall quality is high-key Mediterranean brilliance — bright, saturated blue and white, warm stone, strong shadows, postcard-vivid. The light is abundant and celebratory.",
+          "evening_golden_hour": "Late afternoon sun drops toward the western horizon over the sea, turning the entire scene warm amber-gold. The promenade stone reads deep warm gold. Pebble beach gains amber warmth. The sea shifts from blue to deep indigo with a bright golden reflection path toward the setting sun. Hotel façades glow rich warm cream-gold. Palm trees become dramatic warm silhouettes. Canvas beach chairs retain their blue-white but gain warm amber highlights. The sky grades from gold at the horizon through orange to deep blue overhead. Overall quality is cinematic Mediterranean sunset — the Riviera at its most romantic and warm."
+        }
+      }
+    },
+    {
+      "tag": "FICHET_BAUCHE_FACTORY",
+      "name": "Fichet-Bauche Workshop — vault manufacturer, southern France, 1960s",
+      "description": "Industrial vault-manufacturing facility. Heavy steel fabrication floor with overhead gantry cranes. Partially assembled vault doors on wheeled jigs, reinforced concrete test walls, blueprint tables with rolled steel-specification drawings. Riveted steel beams, corrugated metal roof panels, tool racks along cinderblock walls.",
+      "time_of_day": "varies",
+      "props": [
+        "vault door on fabrication jig",
+        "rolled blueprints",
+        "steel-cutting tools",
+        "reinforced concrete test slab",
+        "safety goggles"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Heavy steel fabrication floor reads cold dark grey with oil-stained patches reading darker near-black. Overhead gantry cranes read industrial dark grey-green painted steel. Partially assembled vault doors on jigs read flat industrial grey steel — same grey as the finished vault door in the bank. Reinforced concrete test walls read cold medium grey. Blueprint tables read worn pale wood. Rolled steel-specification drawings read off-white paper with blue-line prints. Riveted steel beams overhead read dark industrial grey to grey-brown. Corrugated metal roof panels read pale silvery grey with natural light filtering through translucent sections. Tool racks read dark metal with individual tools in chrome, steel, and dark rubber handles. Cinderblock walls read pale institutional grey with flat matte texture. Safety goggles read clear lenses with elastic straps. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight_industrial": "Natural daylight enters through corrugated roof panels — some translucent, some with clerestory windows — creating broad overhead illumination mixed with industrial fluorescent strip fixtures. The combined light reads as cool neutral-white with slight warmth from the daylight. The steel floor catches broad dull reflections. Vault door assemblies on jigs are evenly lit, their flat grey surfaces reading as the dominant tone. Concrete test walls read flat cold grey. The gantry crane overhead creates large geometric shadows. Blueprint papers glow faintly warm on their tables. Overall quality is industrial, functional, evenly lit — a working factory floor with utilitarian light and grey-dominant palette.",
+          "incandescent_work_lamps": "Under tungsten work lamps positioned for specific fabrication tasks, pools of warm amber light fall on vault door surfaces and tool areas. The steel gains warm orange highlights, appearing almost bronze in the warm light. Surrounding areas fall to cool dim ambient. Overall quality shifts to dramatic task-lighting — warm pools on steel against a dim industrial backdrop.",
+          "fluorescent_only": "Under fluorescent strips alone, the space reads cold and flat. All steel surfaces take on a slightly greenish-grey cast. Cinderblock walls read their most institutional. No warmth anywhere in the palette. Overall quality is pure industrial utility — cold, efficient, colourless."
+        }
+      }
+    },
+    {
+      "tag": "HANOI_BAR",
+      "name": "Bar in Hanoi — colonial-era drinking establishment, Indochina, early 1950s",
+      "description": "Small French-colonial bar in Hanoi. Wooden counter with zinc top, rattan stools, ceiling fan with broad wooden blades. Louvered shutters open to a humid street. Tile floor, peeling plaster walls with faded liquor advertisements in French. Bottles on open wooden shelving behind the counter.",
+      "time_of_day": "Night",
+      "props": [
+        "zinc-topped bar counter",
+        "rattan stools",
+        "liquor bottles",
+        "ceiling fan",
+        "French-language posters"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Wooden counter with zinc top reads warm dark brown base with cool matte silver-grey zinc surface. Rattan stools read warm straw-tan to honey-brown with woven texture. Ceiling fan wooden blades read dark warm brown. Louvered shutters read dark-stained warm brown wood, partially open to a humid exterior. Tile floor reads warm terracotta-brown or cream-and-brown pattern. Peeling plaster walls read warm dirty cream to pale tan with exposed grey-brown plaster patches beneath. Faded French liquor advertisements read as muted colour rectangles — reds, yellows, greens — all desaturated by age. Bottles on shelves read varied — amber, clear, dark brown, green glass. Open wooden shelving reads dark warm brown. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "night_incandescent": "Dominant light is warm incandescent from a few bare or shade-covered bulbs inside the bar. The zinc counter top catches a long bright warm highlight. Rattan stools glow warm honey. Bottle glass catches warm amber and golden reflections. The ceiling fan blades create slow-moving shadow patterns as they rotate through the light. Louvered shutters frame a dark humid exterior — possibly faint exterior light from street lanterns reading as warm distant points. Peeling plaster walls read warm golden-cream where lit, falling to deep brown shadow in corners. The liquor advertisements gain slightly more warmth and saturation under incandescent. Tile floor reflects pools of warm light. Through the open shutters, humid air is visible as a soft atmospheric haze in the light shafts. Overall quality is colonial tropical noir — warm, humid, intimate, the close air almost visible. Deep warm amber dominates with dark brown shadows. The fan's shadow rhythm animates the static warm palette."
+        }
+      }
+    },
+    {
+      "tag": "MILITARY_PRISON_CELL",
+      "name": "Military Prison Cell — French military detention, 1950s–1960s",
+      "description": "Spartan military prison cell. Bare concrete walls, iron-frame cot with a thin wool blanket, wall-mounted steel shelf doubling as a desk. Heavy riveted steel door with a small observation slot at eye level. High narrow window with iron bars. Concrete floor with a central drain.",
+      "time_of_day": "varies",
+      "props": [
+        "iron-frame cot",
+        "thin wool blanket",
+        "steel observation slot in door",
+        "writing paper and pen",
+        "iron window bars"
+      ],
+      "recurring": true,
+      "color_lock": {
+        "material_palette": "Bare concrete walls read cold flat neutral grey. Iron-frame cot reads matte dark grey-black metal. Thin wool blanket reads dark olive-grey or dark brown, coarse texture visible. Wall-mounted steel shelf reads utilitarian cold medium grey. Heavy riveted steel door reads dark industrial grey with dark rivet heads. Small observation slot reads as a narrow dark rectangle at eye level. High narrow window reads as a small bright rectangle — the only connection to exterior light. Iron window bars read dark matte black against the window light. Concrete floor reads flat cold grey with slightly darker tone at the central drain. Writing paper reads bright white, the only clean surface. Pen reads dark. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "daylight_through_narrow_window": "The only natural light enters through the high narrow barred window, casting a small defined shaft of cool-warm daylight across the upper wall and partially onto the floor. The concrete walls read cold grey overall with a single warm-lit patch where the window light falls. Iron bars cast sharp parallel shadow lines within the light shaft — the classic prison-bar shadow. The cot, blanket, and steel shelf sit in relatively dim ambient light, reading as dark neutral masses. The steel door is in deep shadow. The concrete floor reads its coldest grey. Writing paper on the shelf catches some of the diffused window light and reads as the brightest surface. Overall quality is stark, austere, the single window shaft providing the only warmth or visual event in an otherwise flat cold grey box.",
+          "fluorescent_overhead": "Under overhead fluorescent — likely a ceiling fixture behind a wire cage — the cell reads flat, cold, and evenly lit. Concrete walls read uniform cold grey with slight green cast. The wool blanket's dark olive is enhanced by the fluorescent's green tendency. The iron cot reads cold dark grey. No shadows, no drama, no warmth. The cell is deliberately visually dead. Overall quality is institutional, deliberately monotonous, soul-flattening.",
+          "night_corridor_light": "At night with the cell light off, faint warm light seeps through the observation slot from the corridor beyond — a narrow horizontal strip of amber light falling across the concrete floor. The cell is otherwise very dark. The wool blanket and cot are dark shapes. The window shows black sky or faint blue moonlight. Overall quality is near-darkness with a single narrow warm light strip from the slot — isolating, nocturnal, minimal."
+        }
+      }
+    },
+    {
+      "tag": "MARSEILLES_RECRUITMENT_MEETING",
+      "name": "Marseilles Meeting Place — underworld rendezvous, Marseilles, 1976",
+      "description": "Back room of a working-class Marseilles establishment. Low plastered ceiling, round wooden table with mismatched chairs, heavy curtain separating the room from the main space. Stone tile floor, single bare bulb overhead, ashtray-scarred tabletop. A door opens to a narrow alley with laundry lines overhead.",
+      "time_of_day": "Evening",
+      "props": [
+        "round wooden table",
+        "mismatched chairs",
+        "ashtrays",
+        "sewer blueprints spread on table",
+        "wine carafe"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Low plastered ceiling reads warm dirty cream to pale tan. Round wooden table reads warm medium-dark brown, scarred and ashtray-burned. Mismatched chairs read varied warm wood tones — different browns, some darker, some lighter. Heavy curtain separating from main space reads deep burgundy or dark brown fabric. Stone tile floor reads cool medium grey with warm tan variation. Single bare bulb reads bright warm white point overhead. Ashtray reads dark glass or ceramic with grey ash. Sewer blueprints on table read off-white paper with blue-line prints — large format, spread flat. Wine carafe reads clear glass with deep garnet-red wine visible. Through the door to the alley, laundry lines overhead read as bright white and colour fabric strips against a narrow blue sky slice. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "evening_bare_bulb": "Dominant light is a single bare incandescent bulb overhead, hanging close to the low ceiling. This creates an intense warm pool centered on the table, with rapid falloff to deep shadow at the room's edges. The round table and its contents — blueprints, ashtray, wine carafe — are brightly lit from above, creating strong downward shadows from objects and hands. The blueprints read warm-tinted off-white with their blue lines clearly visible. Wine in the carafe reads deep luminous ruby-garnet. Cigarette smoke catches the light as warm grey wisps. Faces around the table are lit from above — strong modelling with warm highlights and dark eye-socket shadows. The heavy curtain reads as a dark mass at the periphery. Stone floor reflects a dim warm pool beneath the table. The chair backs and wall areas are in warm semi-darkness. Through the partially open alley door, exterior light is dim blue-grey evening. Overall quality is conspiratorial — a single warm overhead pool in a dark back room, all attention focused on the table and the figures huddled around it."
+        }
+      }
+    },
+    {
+      "tag": "TV_STUDIO_FUGITIVE_INTERVIEW",
+      "name": "Television Studio — broadcast interview set, late 1970s",
+      "description": "Small European television studio of the late 1970s. Two upholstered armchairs angled toward each other on a low carpeted platform. Wood-veneer backdrop panel. Boom microphone overhead, floor-standing studio cameras on wheeled dollies, coiled cable runs across the concrete studio floor. Monitor bank visible in the background.",
+      "time_of_day": "varies",
+      "props": [
+        "upholstered armchairs",
+        "studio cameras on dollies",
+        "boom microphone",
+        "broadcast monitors",
+        "book on side table"
+      ],
+      "recurring": false,
+      "color_lock": {
+        "material_palette": "Upholstered armchairs read muted dark warm tones — likely brown, dark tan, or muted olive fabric. Low carpeted platform reads dark neutral grey or dark brown. Wood-veneer backdrop panel reads warm medium brown with visible artificial grain. Boom microphone reads dark grey metal with a dark foam windscreen. Floor-standing studio cameras on wheeled dollies read dark mechanical grey-black with chrome and glass lens elements. Coiled cables on concrete studio floor read black rubber on pale cold grey concrete. Monitor bank in background reads dark housings with glowing pale blue-white screens. Book on side table reads as a small rectangular colour accent. Mannequin surfaces read warm ivory.",
+        "light_response": {
+          "studio_three_point": "Professional three-point television lighting of the late 1970s: strong key light from a fresnel at roughly 45 degrees, fill from a softer source opposite, and a back/hair light creating edge separation. The dominant light on the interview subjects is warm-neutral tungsten — the armchair fabric reads rich and warm, skin tones are well-rendered with good modelling. The wood-veneer backdrop is separately lit to read as an even warm brown field. The carpeted platform absorbs light, reading as a dark neutral base. Beyond the lit interview area, the wider studio falls to relative darkness — cameras, cables, and crew are dim dark silhouettes. Monitor screens glow as small cool blue-white rectangles in the dark background, providing an electronic accent. The book on the side table is visible within the lit zone. Overall quality is classic 1970s television studio — warm tungsten key light, controlled and artificial, the interview zone brightly defined against the surrounding studio darkness. Slightly soft and warm compared to modern television — the era's lower-contrast lighting style.",
+          "monitor_glow_only": "If main studio lights are off and only monitor screens illuminate the scene, the space reads in cool blue-white wash. Armchairs and backdrop lose their warm tones, reading as dim grey-blue shapes. Camera lenses catch cold reflections. The concrete floor reads cold. This is a between-takes or surveillance aesthetic — cool, electronic, unnatural. Overall quality is cold, modern, voyeuristic."
+        }
+      }
+    }
+  ]
+}

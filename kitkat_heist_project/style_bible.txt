@@ -1,0 +1,172 @@
+## 1. Logline
+
+When twelve tonnes of novelty chocolate bars vanish from an Italian highway, one overwhelmed intelligence officer's decade-long losing battle against cargo crime exposes a system that classifies billions in organized theft the same as stealing sunglasses from a glovebox.
+
+## 2. Tone Reference
+
+**ZODIAC (2007, dir. David Fincher, DP Harris Savides)** — For the institutional suffocation: fluorescent-lit offices where obsession curdles into futility, desaturated daylight exteriors that feel perpetually overcast, and the visual grammar of a man drowning in paper while the system shrugs. The film's refusal to glamorize investigation — making it tedious, bureaucratic, and quietly devastating — is the exact register for Dawber's story.
+
+**SICARIO (2015, dir. Denis Villeneuve, DP Roger Deakins)** — For the highway sequences and the moral weight of borders. Deakins' burnt-amber dusk light on asphalt, the overhead surveillance aesthetic, and the way institutional violence is photographed with clinical detachment rather than adrenaline. The convoy ambush and motorway blockade sequences must carry this DNA — controlled, wide, suffocating in their calm.
+
+## 3. Color Grade
+
+### Primary Palette
+Cold institutional steel-blue anchors the interior world. Muted amber-sodium anchors the exterior night world. Desaturated olive-grey bridges the two. Skin tones rendered cool and slightly drained — never warm, never healthy. Chocolate brown appears ONLY as cargo/product — never as an ambient color, never in lighting, never in walls or furniture.
+
+### Per-Location Grading Rules
+
+| Location | Dominant Cast | Accent | Blacks |
+|---|---|---|---|
+| ITALIAN_HIGHWAY_SHOULDER | Warm asphalt grey with residual Mediterranean amber | Blue emergency light spill (muted, not saturated) | Crushed to near-pure black in shadows under the truck |
+| NAVCIS_OFFICE_COVENTRY | Steel-blue with green-grey fluorescent undertone | Warm amber only from monitor screens | Deep charcoal, never true black — institutional flatness |
+| EUROPEAN_ROADSIDE_LAYBY | Sodium-orange pushed toward sickly amber | Cold blue-grey from truck cab instrument panels | Black voids beyond the sodium pools — absolute falloff |
+| GOVERNMENT_BRIEFING_ROOM | Muted oak-brown warmth pushed through blue filter to read as cold authority | Green-gold from brass fixtures, desaturated | Lifted blacks — no true shadow, everything visible, nothing hidden |
+| DUGNY_LOGISTICS_WAREHOUSE | Blue-black with cold concrete grey | Amber security light pinpricks | Crushed — vast areas of near-black with isolated detail |
+| FRENCH_HIGHWAY_AMBUSH | Pre-dawn indigo desaturating to ash grey | Headlight white, axe-metal silver | True black at road edges |
+| RURAL_TRANSHIPMENT_POINT | Mud brown-grey, deeply desaturated | Vehicle headlight spill, cold white | Heavy — ground and sky merge in darkness |
+| A14_MOTORWAY_BLOCKADE | Fire-amber and diesel-smoke grey | Spike-strip metal silver, muzzle-flash white (brief) | Black smoke textures, not clean blacks |
+| BRADFORD_WAREHOUSE | Sickly yellow-green from aged high-pressure sodium | Cardboard brown from stacked pallets | Muddy, lifted — dust particles visible in light beams |
+| US_SENATE_CHAMBER | Warm mahogany desaturated 40% toward grey | Gold leaf accents pushed cool | Shallow — political theatre, everything evenly lit |
+| UK_PARLIAMENT_COMMONS | Deep green leather desaturated to grey-green | Warm brass reduced to dull gold | Moderate — respectful shadow but no drama |
+| TESCO_SUPERMARKET_INTERIOR | Flat retail white with slight green fluorescent cast | Product packaging color (suppressed 30%) | No blacks — shadowless commercial reality |
+| DAWBER_HOME_KITCHEN | Warm tungsten amber — the ONLY truly warm location | Stainless steel cool reflections | Soft, present but gentle — domestic shelter |
+
+### Forbidden Colors
+- **Saturated red** — nowhere, ever. Emergency lights are muted blue only. Fire is amber-grey, never red-orange.
+- **Candy-bright anything** — no saturated greens, pinks, yellows. This is not a confectionery commercial.
+- **Teal-and-orange blockbuster grading** — forbidden. The palette is cold steel and dirty sodium, not Hollywood action.
+- **Pure white** — no blown-out whites except vehicle headlights in motion. Even paper reads as off-white cream.
+
+## 4. Grain and Texture
+
+**No film grain. No noise. No texture overlays.** Every frame must read as clean, high-resolution digital capture — the aesthetic of a modern RED Monstro or ARRI Alexa 65 sensor at native ISO. Sharpness is clinical. Detail is forensic. This is a documentary that treats its evidence with the precision of a crime-scene photograph.
+
+Period accuracy is contemporary (2021–2026). No analog affectation. No VHS degradation. No faux-surveillance footage distortion. If we show CCTV, it is rendered as a clean wide-angle digital capture with a slight barrel distortion and a timecode overlay — NOT as degraded, scanlined footage.
+
+Surface textures must be hyper-legible: the weave of canvas curtain-sides, the tooth of zip ties against skin, the matte finish of institutional laminate desktops, the corrugation of warehouse cardboard. Texture lives in the subject, not in the image processing.
+
+## 5. Contrast
+
+**Shadow depth:** Deep but controlled. Shadows in exterior night scenes (lay-bys, highways, ambush sites) fall to 95% black — near-total, with just enough detail to suggest shape without revealing it. Interior institutional spaces (NAVCIS office, briefing rooms, Parliament) hold lifted shadows at 70–80% — nothing fully disappears, because bureaucracy illuminates everything flatly. The Bradford warehouse is the exception: shafts of light cutting absolute darkness, Caravaggio with cardboard.
+
+**Highlight control:** Highlights are clamped hard. No blooming. No halation. No glow around light sources. Headlights, sodium lamps, and fluorescent fixtures render as bright but contained shapes — luminous objects with defined edges, not ethereal halos. Monitor screens in the NAVCIS office are the brightest elements in frame and they do NOT spill light beyond their immediate surface.
+
+**Contrast ratio:** Interior institutional scenes: 4:1 (flat, oppressive, bureaucratic). Exterior night highway scenes: 12:1 or higher (pools of light in oceans of black). The Bradford warehouse: 16:1+ (forensic flashlight aesthetic). Dawber's kitchen: 3:1 (soft, human, the only scene that breathes).
+
+## 6. Depth of Field
+
+**Default lens philosophy:** Mid-range primes — 35mm and 50mm equivalents. Moderate depth of field where the subject and their immediate environment are sharp but backgrounds soften to 70% legibility. The world behind Dawber is always slightly out of focus — present, readable, but subordinate.
+
+**Wide-angle rule (24mm equivalent):** Used ONLY for establishing shots of highways, warehouse interiors, and parliamentary chambers. Deep focus — everything sharp from foreground to infinity. These spaces must feel vast, institutional, indifferent.
+
+**Telephoto compression (85mm–135mm equivalent):** Reserved for highway surveillance perspectives — the flattened, stacked look of distant vehicles on a motorway. Used for the convoy ambush and the A14 blockade to compress the distance between threat and victim. Shallow depth of field isolating a single figure against a smeared background of asphalt and sodium light.
+
+**Close-up rule:** Document-reading shots (Dawber examining case files, batch code trackers, spreadsheets) use a 50mm at moderate aperture — the document is sharp, Dawber's hands are sharp, his face falls to soft focus. We read what he reads. We don't watch him read.
+
+**Never use:** No tilt-shift miniature effects. No split-diopter. No rack focus as a dramatic device — if focus shifts, it shifts with a cut, not within a shot.
+
+## 7. Aspect Ratio
+
+**2.39:1 anamorphic** — All highway and road sequences: ITALIAN_HIGHWAY_SHOULDER, EUROPEAN_ROADSIDE_LAYBY, FRENCH_HIGHWAY_AMBUSH, RURAL_TRANSHIPMENT_POINT, A14_MOTORWAY_BLOCKADE. The horizontal sweep emphasizes the road as an infinite, indefensible corridor. The letterboxing creates claustrophobia at the vertical edges — sky and ground compressed, the horizon dominating.
+
+**16:9** — All interior and institutional sequences: NAVCIS_OFFICE_COVENTRY, GOVERNMENT_BRIEFING_ROOM, DUGNY_LOGISTICS_WAREHOUSE, BRADFORD_WAREHOUSE, US_SENATE_CHAMBER, UK_PARLIAMENT_COMMONS, TESCO_SUPERMARKET_INTERIOR, DAWBER_HOME_KITCHEN. Interiors need vertical space for ceilings, stacked pallets, parliamentary architecture. The taller frame also allows Dawber to exist in relation to the walls closing in around him.
+
+**Transition rule:** When a scene moves from interior to exterior road (e.g., Dawber's office to the highway), the aspect ratio widens with the cut — never animated, never gradual. The audience feels the shift as spatial release followed immediately by exposure.
+
+## 8. Lighting Moods Table
+
+| Location Tag | Mood Tag | Key Source | Quality Description |
+|---|---|---|---|
+| ITALIAN_HIGHWAY_SHOULDER | interrogation_arrest | Overhead midday Mediterranean sun at 65° angle acting as hard key from camera-right, bouncing off light grey asphalt to create a broad low-fill from below | Hard direct sunlight raking across the truck's corrugated trailer wall creating sharp horizontal shadow lines; no dedicated fill — ambient bounce from asphalt provides 2 stops under key; practical sources limited to the truck's amber side-marker LEDs glowing faintly; shadow quality is razor-edged with no diffusion; color temperature 5600K daylight with asphalt bounce warming to 5200K; light falls off sharply under the trailer into near-black void beneath the chassis |
+| NAVCIS_OFFICE_COVENTRY | bureaucratic_suffocation | Recessed 2x4 fluorescent troffers behind frosted acrylic diffusers mounted in drop-ceiling grid, casting flat even downlight across laminate desk surfaces | Overhead troffers produce shadowless toplight with slight green-cyan cast at 4100K; no dedicated fill needed — the ceiling grid IS the fill, wrapping light from all angles above; practical sources: dual 24-inch LCD monitors at 6500K casting cold blue-white uplight onto the underside of chin and brow, creating subtle inverted shadows; a desk lamp with 2700K tungsten bulb pools warm amber on paper documents only; shadow quality is minimal — soft, directionless, institutional; falloff nonexistent across the workspace but absolute at windowless walls where light dies against grey paint |
+| EUROPEAN_ROADSIDE_LAYBY | vulnerable_isolation | Single 150W high-pressure sodium lamp mounted on a 6-meter steel pole, casting a cone of sickly 2100K amber-orange downlight over cracked tarmac | Sodium key from directly overhead creates hard-edged circular pool with rapid falloff — 3 stops lost within 8 meters of the pole; no fill beyond ambient sky glow (deep blue-black at 12000K equivalent); practical sources: truck cab dashboard instruments at 5000K green-white behind windshield glass, tail-light clusters glowing deep red at bumper height; shadows are singular, directly below subjects — short and dense; beyond the sodium cone, darkness is total and impenetrable; the sodium's narrow spectral band kills color differentiation — everything in its pool reads as variations of amber-grey |
+| GOVERNMENT_BRIEFING_ROOM | performative_authority | Brass-housing pendant fixtures with 3000K warm-white LED panels behind parchment-toned glass diffusers, suspended 2.5 meters above a polished oak conference table | Pendants cast warm downlight contained to the table surface and seated figures' shoulders and hands; secondary key from recessed ceiling downlights (3500K neutral white) provides general room wash at 2 stops under the pendant key; no intentional fill — the room's light oak paneling acts as passive warm bounce from all walls; practical sources: inset shelf lighting behind glass-fronted bookcases adding dim amber edge glow; a projector screen emitting flat 6500K white when active; shadow quality is soft and multi-directional, with faint overlapping penumbras from multiple ceiling sources; falloff is gentle — the room has no dark corners, by design; color temperature blends to an institutional 3200K warmth that reads as authority without comfort |
+| DUGNY_LOGISTICS_WAREHOUSE | crime_scene_void | No interior lighting — facility is dark; key comes from a single battery-powered LED work light (5600K daylight-balanced, 1200 lumens) placed at ground level, aimed across the concrete floor at a shallow angle | Work light rakes across polished concrete at 5° elevation, catching every surface imperfection and casting enormously long shadows from pallet feet and forklift wheel chocks; no fill — the ceiling 9 meters above is absolute black void; practical sources: exterior security floodlight (4000K metal halide) pressing thin white wedges through gaps in the rolling bay door seals; emergency exit sign casting dim green glow from far wall; shadow quality is extreme — hard-edged, floor-length, doubling every object into its own dark twin; color temperature is clinical 5600K where the work light hits, falling to black with no gradient; the absence of the warehouse's own 400W metal halide high-bay fixtures (now dark) is itself a story — this space should be bright and it is not |
+| FRENCH_HIGHWAY_AMBUSH | coordinated_violence | Vehicle headlights (5000K LED arrays) from two blocked trucks acting as opposed key sources from 30 meters apart, creating crossed beams that meet in the center of the road | Twin headlight banks create a corridor of flat white illumination between the vehicles, with hard shadows thrown in opposing directions — every figure casts two shadows; no fill — beyond the headlight corridor, rural darkness is total; practical sources: interior cab dome lights (3200K tungsten) glowing warm through windshields; phone flashlight beams (6500K) cutting erratically through the scene as drivers are pulled from cabs; shadow quality is harsh and doubling — each masked figure is flanked by two long shadows pointing in opposite directions; color temperature is split: 5000K cold white in the headlight zone, absolute black beyond; the road surface reflects headlights as wet-look specular streaks even when dry |
+| RURAL_TRANSHIPMENT_POINT | logistical_precision | Vehicle-mounted work lights (halogen, 3200K tungsten-balanced) clamped to the roll bars of panel vans, aimed at the ground between vehicles to illuminate the cargo transfer zone | Halogen work lights cast a rough warm pool across trampled grass and mud, creating a makeshift loading dock of light surrounded by rural darkness; no fill — the only ambient is starlight and distant horizon glow; practical sources: vehicle tail lights (deep red LED) marking the perimeter of the staging area; phone screens (6500K) in the hands of figures coordinating the transfer; cigarette ember tips (2000K point sources); shadow quality is multiple and chaotic — each work light throws its own hard shadow set, overlapping and crossing; color temperature is warm-dirty 3200K in the work zone with cold 8000K ambient sky barely registering at the edges; falloff is steep — 4 meters from the vans, the scene is blind |
+| A14_MOTORWAY_BLOCKADE | theatrical_violence | Burning vehicles (2000K fire-amber) acting as key source from road center, casting flickering warm light across the full width of the motorway | Fire provides an unstable key that shifts in intensity and color between 1800K and 2200K, painting everything in deep amber-orange with constant micro-variation; no dedicated fill — the fire's own scatter off asphalt and smoke provides chaotic low fill from below; practical sources: spike strips glinting with specular highlights from the fire; distant headlights of stopped traffic (5000K cold white) creating a frozen queue of blue-white points receding into darkness; shadow quality is alive — edges soft and moving, lengths oscillating; diesel smoke diffuses the firelight into a volume of amber haze above the road; color temperature is deeply warm at center, falling to cold blue-black at the margins where fire's reach ends |
+| BRADFORD_WAREHOUSE | forensic_discovery | Handheld tactical LED flashlight (6000K daylight, tight 10° beam) entering the space from doorway height, sweeping across stacked pallets and shrink-wrapped goods | Flashlight provides a single sharp beam cutting through dust-particulate air, creating visible light shafts with hard circular termination on surfaces; no fill — the warehouse has been dark long enough that the eye accepts absolute black as the baseline; practical sources: daylight (5600K) pressing through a partially raised roller door behind the entering figure, silhouetting them as a backlit shape; a grimy skylight 8 meters up admitting a faint wash of blue-grey overcast light onto the uppermost pallet stacks; shadow quality is singular and dramatic — the flashlight creates one hard shadow per object, thrown deep into the warehouse interior; color temperature is split: 6000K sharp white where the beam strikes, 5600K blue-grey from the roller door, absolute dark everywhere else; dust motes fluoresce in the beam like slow-motion snow |
+| US_SENATE_CHAMBER | democratic_theatre | Massive recessed ceiling coffers housing warm-white LED panel arrays (3200K) behind layered diffusion, providing a broad even wash across the chamber from 15 meters above the floor | Ceiling coffers deliver an enveloping warm downlight that flatters wood and marble surfaces while maintaining institutional authority; secondary fill from under-gallery LED strips (3000K) washing the lower walls and providing base exposure to the chamber floor; practical sources: individual desk-mounted LED reading lamps (3500K) creating small pools on paperwork; C-SPAN camera-position LED panels (5600K daylight) adding cooler edge light to speakers at the podium; shadow quality is minimal by design — the chamber is engineered for broadcast visibility, with soft overlapping sources eliminating harsh shadows; falloff is virtually nonexistent within the chamber proper but present in gallery alcoves; color temperature reads as a unified warm 3200K institutional gold |
+| UK_PARLIAMENT_COMMONS | adversarial_gravity | Neo-Gothic pendant chandeliers with 2800K warm-white LED retrofit lamps behind leaded glass panels, suspended in rows down the chamber's central axis, supplemented by gallery-level concealed LED strips | Chandeliers provide warm overhead key with slight directionality from the central axis, creating gentle shadow gradients on the green leather benches; fill from gallery LED strips (3200K) and wall-mounted brass sconce fixtures (2700K) wrapping the perimeter; practical sources: dispatch box brass reading lamps casting focused warm pools; the Speaker's chair canopy creating a shadow pocket; stained glass admitting trace amounts of filtered daylight (varies); shadow quality is soft and layered — multiple overlapping warm sources produce rich but undramatic shadow; color temperature sits in a warm 2800–3000K band that makes green leather read as deep olive; falloff is gradual, with the chamber's wooden galleries absorbing light at the margins |
+| TESCO_SUPERMARKET_INTERIOR | banal_complicity | Recessed linear LED troffers (4000K neutral white) in continuous rows across a suspended mineral-fiber ceiling tile grid, supplemented by shelf-edge LED strip lighting (3500K) built into gondola display fixtures | Ceiling troffers cast flat, omnidirectional wash with no modeling — designed to eliminate shadow so every product is equally visible; fill is inherent — the lighting system IS fill, with no key/fill distinction; practical sources: refrigerated case lighting (5000K cool white) casting cold glow through glass doors; backlit promotional headers (6500K) above end-cap displays; self-checkout screen glow (6000K); shadow quality is effectively zero — the retail environment is engineered to be shadowless; color temperature is a homogeneous 4000K that makes skin look slightly green-grey and packaging look better than reality; falloff is nonexistent — every aisle reads identically; this flatness is the visual metaphor: a system that cannot distinguish stolen goods from legitimate inventory |
+| DAWBER_HOME_KITCHEN | domestic_shelter | Single pendant bulb (2700K warm tungsten LED, exposed filament style) hanging 1.5 meters above a small kitchen table, supplemented by under-cabinet LED strip lighting (3000K) above the counter | Pendant provides a warm concentrated downlight pool on the table surface and the hands/torso of seated figures, falling off rapidly above shoulder height — faces enter warm shadow at the brow; fill from under-cabinet strips adds a low secondary wash across the counter and backsplash, catching the chrome of the toaster and slow cooker; practical sources: microwave LED clock (green, 520nm); oven indicator light (amber); window admitting street-level sodium glow (2100K amber) at the curtain edges; shadow quality is warm and present — real shadows from a real point source, honest and domestic; color temperature is the warmest in the entire film at 2700K, deliberately contrasting the institutional cold everywhere else; falloff is steep but gentle — the kitchen is small enough that warm bounce from cream-painted walls provides sufficient ambient to keep the space intimate rather than dramatic |
+
+## 9. Figure Rules
+
+### Mannequin Standard
+All human figures are rendered as **white featureless 3D-rendered mannequins with smooth blank heads and no facial features** — no eyes, no mouth, no nose, no ears, no hair. The head is an unbroken ovoid form. Surface finish is matte white with subtle ambient occlusion at joints and where the form meets clothing. Mannequins exhibit anatomically correct proportions (not stylized, not elongated, not abstracted beyond the blank head). Fingers are individually articulated — five per hand, naturally posed, no fusion, no extra digits.
+
+### Hand Language
+Hands must be **fully attached to complete figures at all times**. No disembodied hands. No close-ups of hands without the full figure visible in the composition. Hands perform specific, legible actions: pressing flat against a truck panel, gripping zip ties, holding a flashlight, turning pages, typing. When a figure is not performing a specific hand action, hands rest naturally at sides or on surfaces — never floating, never gesturing abstractly.
+
+### No-Facial-Feature Rules
+- No face is ever rendered — not in shadow, not in silhouette, not suggested by highlight.
+- Mannequin heads may be turned, tilted, or oriented to convey attention, but NO surface detail is added.
+- Masks (as in the French highway ambush) are rendered as smooth dark-toned head coverings that maintain the featureless ovoid — NOT as masks with eye holes or mouth slits.
+- No photographic faces, no painted features, no implied expressions. Emotion is conveyed ONLY through posture, gesture, and spatial relationship.
+
+### Wardrobe Era
+Contemporary 2021–2026. All clothing is rendered with material-accurate texture and period-appropriate cut:
+- **Dawber:** Dark navy suit jacket over open-collar light blue Oxford shirt, charcoal wool trousers, black leather oxford shoes. Consistent across all NAVCIS and briefing room appearances.
+- **Truck drivers:** High-visibility yellow-green safety vest over dark work jacket, dark cargo trousers, steel-toe work boots.
+- **Fake police / hijackers:** Dark navy tactical uniforms approximating European police kit — utility belt, black boots, no identifying insignia rendered (blank patches where badges would be).
+- **Politicians / officials:** Charcoal or navy business suits, white dress shirts, muted ties. Indistinguishable from each other — the system, not the individual.
+- **Warehouse workers / logistics figures:** Company-branded polo shirts (brand obscured), dark trousers, safety shoes, ID lanyards.
+
+## 10. Environment Consistency Rules
+
+### ITALIAN_HIGHWAY_SHOULDER
+**Architecture phrase (copy verbatim):** "Three-lane divided motorway with poured concrete median barrier and galvanized steel guardrail, grey asphalt surface with white lane markings faded by sun exposure, gravel shoulder abutting a dry grass embankment, a white refrigerated curtain-sided trailer with corrugated aluminum walls parked on the shoulder."
+**Lighting phrase (repeat every shot):** "Hard overhead Mediterranean midday sun casting razor-edged shadows on asphalt, ambient bounce fill from light grey road surface, amber side-marker LEDs on the trailer, black void beneath the chassis."
+
+### NAVCIS_OFFICE_COVENTRY
+**Architecture phrase (copy verbatim):** "Windowless rectangular office with grey drop-ceiling tile grid and recessed fluorescent troffers, dove-grey painted walls, light oak-laminate L-shaped desk with dual LCD monitors, ergonomic black mesh office chair, beige metal filing cabinets along the back wall, stacked case-file folders in manila and buff, a corkboard with pinned photographs and printed reports."
+**Lighting phrase (repeat every shot):** "Flat overhead fluorescent troffers behind frosted acrylic casting shadowless 4100K green-tinged downlight, dual LCD monitors casting cold 6500K blue-white uplight under the chin, warm 2700K desk lamp pooling amber on paper only."
+
+### EUROPEAN_ROADSIDE_LAYBY
+**Architecture phrase (copy verbatim):** "Unpaved roadside pull-off with cracked tarmac and gravel edge, a single high-pressure sodium lamp on a 6-meter galvanized steel pole, no fencing, no bollards, no CCTV mast, a white curtain-sided truck parked with canvas sides tensioned, the cab dark behind tinted glass."
+**Lighting phrase (repeat every shot):** "Single overhead 2100K sodium lamp casting a hard amber cone with steep falloff, truck dashboard instruments glowing green-white through the windshield, absolute darkness beyond the sodium pool."
+
+### GOVERNMENT_BRIEFING_ROOM
+**Architecture phrase (copy verbatim):** "Wood-paneled rectangular committee room with polished oak conference table, high-backed upholstered chairs, brass-housing pendant light fixtures, glass-fronted bookcases along the walls, a projector screen at the far end, water carafes and stacked paper on the table surface."
+**Lighting phrase (repeat every shot):** "Warm 3000K brass-housing pendant fixtures over the table, neutral 3500K recessed ceiling wash, passive warm bounce from oak paneling, no hard shadows."
+
+### DUGNY_LOGISTICS_WAREHOUSE
+**Architecture phrase (copy verbatim):** "Industrial warehouse with poured concrete floor showing forklift tire marks, steel I-beam columns on 8-meter centers, corrugated metal roof decking 9 meters above, rolling bay doors on the loading dock face, empty pallet positions marked in faded yellow floor paint, overhead 400W metal halide high-bay fixtures — all dark."
+**Lighting phrase (repeat every shot):** "Ground-level 5600K LED work light raking across concrete at shallow angle, thin white wedges from exterior metal halide floodlight pressing through bay door seals, dim green emergency exit sign glow, absolute black ceiling void above."
+
+### FRENCH_HIGHWAY_AMBUSH
+**Architecture phrase (copy verbatim):** "Two-lane rural highway with no median barrier, low hedgerow at road edges, dark agricultural fields beyond, wet-look asphalt reflecting light, two trucks stopped at angles blocking the road, no street lighting, no structures visible."
+**Lighting phrase (repeat every shot):** "Opposed 5000K LED truck headlight banks creating crossed beams and doubled shadows, warm 3200K cab dome light through windshields, total rural darkness beyond the headlight corridor."
+
+### RURAL_TRANSHIPMENT_POINT
+**Architecture phrase (copy verbatim):** "Unpaved rural clearing at a field gate, trampled grass and mud tire tracks, panel vans backed in facing each other with rear doors open, cargo pallets mid-transfer between vehicle beds, no structures, no lighting infrastructure, hedgerow perimeter."
+**Lighting phrase (repeat every shot):** "Halogen 3200K vehicle-mounted work lights clamped to van roll bars casting warm pools on mud and cargo, deep red LED tail lights at the perimeter, phone screen cold glow in figures' hands, absolute rural darkness beyond the van ring."
+
+### A14_MOTORWAY_BLOCKADE
+**Architecture phrase (copy verbatim):** "Multi-lane Italian motorway with concrete median barrier, galvanized steel guardrails, grey asphalt, burning vehicle hulks in the center lanes producing amber fire and black diesel smoke, spike strips across the road surface reflecting firelight, queue of stopped vehicles receding into the background."
+**Lighting phrase (repeat every shot):** "Flickering 2000K fire-amber from burning vehicles as unstable key, diesel smoke diffusing light into amber volume haze, distant cold 5000K headlight points from stopped traffic queue, no artificial lighting infrastructure."
+
+### BRADFORD_WAREHOUSE
+**Architecture phrase (copy verbatim):** "Disused industrial warehouse with unpainted cinder-block walls, poured concrete floor with dust accumulation, steel racking shelves to the ceiling loaded with shrink-wrapped pallets — golf equipment, trainer shoe boxes, lawnmower cartons — a partially raised roller door at the entrance, a grimy polycarbonate skylight overhead."
+**Lighting phrase (repeat every shot):** "Sharp 6000K tactical flashlight beam cutting through dust-particulate air, 5600K daylight silhouette from partially raised roller door, faint blue-grey overcast wash from grimy skylight on top pallet stacks, absolute dark warehouse interior beyond the beam."
+
+### US_SENATE_CHAMBER
+**Architecture phrase (copy verbatim):** "Semi-circular legislative chamber with tiered mahogany desks arranged in concentric arcs, marble columns at the perimeter, ornate coffered ceiling with recessed lighting panels, the presiding officer's raised dais at the front, gallery seating above."
+**Lighting phrase (repeat every shot):** "Warm 3200K ceiling coffer LED arrays providing broad even wash, 3000K under-gallery LED strips as secondary fill, 3500K individual desk reading lamps, cooler 5600K C-SPAN panel edge light at the podium."
+
+### UK_PARLIAMENT_COMMONS
+**Architecture phrase (copy verbatim):** "Rectangular Neo-Gothic chamber with opposing rows of green leather-upholstered benches, carved oak paneling, brass dispatch boxes at the center table, the Speaker's canopied chair at one end, leaded pendant chandeliers in rows along the central axis, upper press and public galleries."
+**Lighting phrase (repeat every shot):** "Warm 2800K pendant chandeliers along the central axis, 3200K gallery-level concealed LED strips, 2700K brass wall sconces wrapping the perimeter, warm brass reading lamps at the dispatch box, deep olive rendering of green leather."
+
+### TESCO_SUPERMARKET_INTERIOR
+**Architecture phrase (copy verbatim):** "Standard UK supermarket retail floor with mineral-fiber drop-ceiling tile grid, continuous rows of recessed linear LED troffers, gondola shelving units in parallel aisles with shelf-edge LED strips, refrigerated cases along the back wall, self-checkout terminals near the exit, vinyl composition tile floor in neutral grey."
+**Lighting phrase (repeat every shot):** "Flat omnidirectional 4000K neutral white from ceiling troffers, 3500K shelf-edge LED strips on gondolas, 5000K cool white from refrigerated case lighting, engineered shadowless retail wash with no modeling."
+
+### DAWBER_HOME_KITCHEN
+**Architecture phrase (copy verbatim):** "Small domestic kitchen with cream-painted walls, laminate countertop, a compact table with two chairs, open shelving with mismatched mugs, a toaster and slow cooker on the counter, a microwave on a shelf, a window with drawn curtain above the sink."
+**Lighting phrase (repeat every shot):** "Single 2700K warm tungsten pendant over the table casting concentrated downlight with steep upper falloff, 3000K under-cabinet LED strip along the counter, warm bounce from cream walls, the warmest color temperature in the entire film."
+
+## 11. Style Lock Line
+
+Saturated vivid color — never muted, never desaturated, never washed out. Colors true to their light sources: amber reads rich amber, fluorescent reads green-white, daylight reads warm natural gold. Clean digital render — no film grain, no noise, no lens flare, no bloom, no chromatic aberration.

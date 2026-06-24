@@ -1,0 +1,214 @@
+{
+  "cast": [
+    {
+      "tag": "SPAGGIARI",
+      "name": "Albert Spaggiari",
+      "description": "Medium-tall build, lean and wiry, mid-forties during the heist. Ex-paratrooper turned photographer turned heist mastermind — the central figure of the entire story, from the alarm clock test to his death as a fugitive.",
+      "silhouette_anchor": "Lean military bearing in civilian clothes; burgundy leather camera bag strap across the chest",
+      "posture_signature": "Upright, confident, almost leisurely — a man performing calm. In the vault he moves with authority; in interrogation he is still and composed; at the window he coils and explodes into motion. Even fleeing, his posture is theatrical.",
+      "wardrobe": "Pressed cornflower-blue dress shirt with sleeves rolled to forearm, dark charcoal trousers, saddle-tan leather shoes. Burgundy leather camera bag strap across the chest — his signature color accent. Warm-tan leather wristwatch. For sewer scenes: dark charcoal work coveralls with a burnt-orange rolled bandana at the neck, black rubber boots, yellow-lensed headlamp. For arrest/interrogation: open-collar white shirt, deep charcoal blazer with a rust-orange silk pocket square.",
+      "props": [
+        "camera bag",
+        "alarm clock",
+        "sewer blueprints",
+        "architectural plans",
+        "spray paint can",
+        "coded document"
+      ],
+      "appears_in_acts": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI"
+      ],
+      "recurring": true
+    },
+    {
+      "tag": "AUDI",
+      "name": "Audi Spaggiari",
+      "description": "Slight build, composed posture, a nurse by profession. Spaggiari's wife — the unknowing domestic anchor whose name breaks his thirty-six hours of silence during interrogation.",
+      "silhouette_anchor": "Slender frame in the doorway of Les Oies Sauvages, noticeably smaller than Spaggiari",
+      "posture_signature": "Still and watchful early on — a wife seeing her husband off. After the arrest, her stillness becomes weighted, enduring. At his deathbed, she is present but motionless.",
+      "wardrobe": "Simple sage-and-terracotta floral-print day dress over cream linen, white cardigan, low-heeled caramel-brown shoes. A single deep-garnet glass bead on a thin gold chain at her throat — the one saturated detail that anchors her through every scene.",
+      "props": [
+        "doorframe (recurring visual motif)"
+      ],
+      "appears_in_acts": [
+        "II",
+        "V",
+        "VI"
+      ],
+      "recurring": true
+    },
+    {
+      "tag": "CASSANDRI",
+      "name": "Jacques Cassandri",
+      "description": "Stocky, broad-shouldered Marseilles gangster, seventy-four years old when he publishes his counter-claim. Supplied the Marseilles crew for the heist and later insisted he was the true mastermind.",
+      "silhouette_anchor": "Broad, barrel-chested frame; heavyset even in old age",
+      "posture_signature": "In 1976 he is solid and commanding — a man used to being obeyed. At seventy-four, he leans forward when speaking, chin out, still asserting dominance.",
+      "wardrobe": "1976: oxblood leather jacket (signature accent), deep-navy open-collar shirt, dark charcoal trousers, heavy black thick-soled boots, gold-tone pinkie ring on the right hand. 2010: charcoal wool overcoat, deep-maroon turtleneck (signature accent), tortoiseshell reading glasses pushed onto forehead, brushed-gold wristwatch.",
+      "props": [
+        "gold ingots (by association)",
+        "his published book"
+      ],
+      "appears_in_acts": [
+        "III",
+        "VI"
+      ],
+      "recurring": true
+    },
+    {
+      "tag": "LECOQ",
+      "name": "Detective Pierre Lecoq",
+      "description": "The smallest man on the Nice police force — notably short and narrow-framed. Ordered to crawl through the drilled hole into the vault, forced to remove his trousers to fit.",
+      "silhouette_anchor": "Distinctly short and slight compared to every other figure in the scene",
+      "posture_signature": "Professional and rigid above ground; inside the vault, standing in his underwear among the debris, his posture shrinks — shoulders rounded, arms crossed, dignity compromised.",
+      "wardrobe": "Caramel-brown herringbone tweed jacket, cream dress shirt, rust-orange knit tie (signature accent), dark brown trousers (removed for the crawl), warm brown leather shoes, gold wedding band. Seen briefly in white underwear and cream dress shirt with the rust-orange tie still around his neck inside the vault.",
+      "props": [
+        "flashlight",
+        "his own removed trousers"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "BOUAZIZ",
+      "name": "Judge Richard Bouaziz",
+      "description": "Tall, formal build befitting a magistrate. The pretrial judge at the Palais de Justice who is handed the decoy document moments before Spaggiari's window escape.",
+      "silhouette_anchor": "Tall figure in black judicial robes with deep-crimson collar trim, seated behind an elevated bench",
+      "posture_signature": "Authoritative and forward-leaning as he studies the document — then frozen in shock as Spaggiari bolts.",
+      "wardrobe": "Black judicial robe with deep-crimson collar trim and matching crimson sash at the shoulder (the French magistrate's formal insignia — signature saturated accent), crisp white shirt, dark trousers, polished black leather shoes.",
+      "props": [
+        "coded/fictitious document",
+        "judicial bench"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "THOLANCE",
+      "name": "Commissaire Tholance",
+      "description": "Solid, authoritative build — a veteran investigator. The senior police commissaire who pressures two suspects into cracking and naming Spaggiari.",
+      "silhouette_anchor": "Broad-shouldered, thick through the torso, stands with feet planted wide",
+      "posture_signature": "Immovable and patient — the posture of a man who has broken confessions before and knows how to wait.",
+      "wardrobe": "Deep-navy wool suit with subtle pinstripe, crisp white shirt, burgundy silk narrow tie (signature accent), heavy black leather shoes, silver-tone tie pin.",
+      "props": [
+        "interrogation table",
+        "case files"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "LOCKSMITH",
+      "name": "The Locksmith",
+      "description": "Average build, working-class posture. The tradesman called to the vault on Monday morning who drills the hole and delivers the iconic line.",
+      "silhouette_anchor": "Tool belt around waist, hunched forward toward the wall with a heavy drill",
+      "posture_signature": "Workmanlike crouch while drilling; then pulls back from the hole with visible alarm, turning to address the bank manager.",
+      "wardrobe": "Dusty-blue work coveralls with a faded-red name patch reading 'PIERRE' at the chest (signature accent), dark tan leather tool belt, heavy brown leather work boots, yellow utility rag tucked into the belt.",
+      "props": [
+        "power drill",
+        "tool belt"
+      ],
+      "appears_in_acts": [
+        "I",
+        "V"
+      ],
+      "recurring": true
+    },
+    {
+      "tag": "MOTORCYCLE_RIDER",
+      "name": "The Motorcycle Rider",
+      "description": "Lean, compact build — an accomplice waiting on a running motorcycle outside the Palais de Justice for Spaggiari's escape.",
+      "silhouette_anchor": "Straddling a motorcycle, helmet on, engine vibrating beneath him",
+      "posture_signature": "Coiled and ready — weight forward over handlebars, head turned toward the courthouse window. Launches instantly when Spaggiari lands.",
+      "wardrobe": "Black leather motorcycle jacket with a red zipper and red racing stripe down each arm (signature accent), dark jeans, full-face matte-black helmet with chrome visor edging, black leather gloves, heavy black boots.",
+      "props": [
+        "motorcycle (engine running)"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "SEWER_CREW",
+      "name": "The Sewer Crew",
+      "description": "Twenty men of varied builds — ex-OAS soldiers and Marseilles gangsters. Known only by nicknames: The Corsican, Fat, Baby Donkey, Crazy, Comb-Over, Small. The labour force that dug, hauled, and cracked boxes over two months.",
+      "silhouette_anchor": "Group of figures in dirty work gear, headlamps glowing, varying heights and builds — one notably heavy (Fat), one notably short (Small)",
+      "posture_signature": "Hunched and crawling in the tunnel; upright and relaxed at the sewer-junction picnic tables; methodical and bent over drills inside the vault; celebratory and loose during the dinner party.",
+      "wardrobe": "Varied faded work coveralls — some navy, some olive, some dusty burnt-orange, some charcoal. Old plaid flannel shirts visible at the collars in red check, navy check, or green check. Black rubber wading boots, yellow-plastic headlamps with chrome bezels strapped to foreheads, heavy canvas gloves. Each man distinctly different; no uniformity — the saturated variety IS their signature. Dust-caked inside the vault.",
+      "props": [
+        "inflatable rubber rafts",
+        "hand drills",
+        "hydraulic rams",
+        "wooden tunnel supports",
+        "electrical cable",
+        "folding tables",
+        "portable gas stoves",
+        "wine bottles",
+        "spray paint can"
+      ],
+      "appears_in_acts": [
+        "III",
+        "IV"
+      ],
+      "recurring": true
+    },
+    {
+      "tag": "POLICE_OFFICERS",
+      "name": "The Two Police Officers",
+      "description": "Standard builds in uniform. The pair who visit a villa fifteen kilometres north of Nice following a suspicious wife's tip — and leave without discovering the operation.",
+      "silhouette_anchor": "Two uniformed figures standing shoulder-to-shoulder at a villa doorway",
+      "posture_signature": "Casually inquisitive — not on high alert. They check, find nothing, and depart with relaxed posture.",
+      "wardrobe": "Authentic 1970s French police uniform: navy-blue short-sleeve shirts with silver badges on the chest, dark blue trousers with a red piping stripe down the outer seam (period-accurate signature accent), black leather belts, peaked navy caps with silver cap badges, polished black shoes.",
+      "props": [
+        "police vehicle (parked at villa)"
+      ],
+      "appears_in_acts": [
+        "III"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "GOLD_SELLERS",
+      "name": "The Two Gold Sellers",
+      "description": "Two average-build men, nondescript, attempting to sell stolen gold ingots at a Crédit Agricole branch in Roquefort-les-Pins — the mistake that unravels the heist.",
+      "silhouette_anchor": "Two figures at a bank counter, one carrying a heavy bag held close to the body",
+      "posture_signature": "Attempting casual but physically stiff — the weight of the gold and the tension of the act visible in their rigid shoulders.",
+      "wardrobe": "Two distinct figures. Figure A: olive-drab canvas field jacket (signature accent), cream collared shirt, dark brown trousers, brown leather shoes, gold wedding band. Figure B: mustard-tan wool car coat (signature accent), pale-blue collared shirt, grey trousers, black leather shoes, brown leather wristwatch with tan strap.",
+      "props": [
+        "gold ingots",
+        "heavy bag"
+      ],
+      "appears_in_acts": [
+        "V"
+      ],
+      "recurring": false
+    },
+    {
+      "tag": "BANK_CLERK",
+      "name": "The Bank Clerk",
+      "description": "Slight, formal build. The Société Générale employee who processes Spaggiari's safe deposit box rental in the opening scene.",
+      "silhouette_anchor": "Seated behind a counter, upright and neat",
+      "posture_signature": "Stiff, professional, attentive — a functionary performing routine duty.",
+      "wardrobe": "Crisp white dress shirt, claret-red narrow tie (signature accent), dark-olive wool waistcoat with pearl buttons, dark charcoal trousers, black leather shoes, gold-tone tie clip.",
+      "props": [
+        "paperwork",
+        "pen"
+      ],
+      "appears_in_acts": [
+        "I"
+      ],
+      "recurring": false
+    }
+  ]
+}

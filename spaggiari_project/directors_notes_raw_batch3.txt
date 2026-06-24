@@ -1,0 +1,248 @@
+{
+  "C15": {
+    "cluster_mood": "The final descent — twenty men crossing the point of no return, the weight of two months of preparation funneling into one irreversible act, the audience feeling the tunnel narrow around them.",
+    "location_overrides": {
+      "PAILLON_DRY_RIVERBED": {
+        "visual_state": "The dry riverbed is a staging ground for the last entry. Inflatable rubber rafts are stacked against the concrete wall near a circular sewer pipe opening. Coiled rope, duffel bags packed tight, and a crate of tools sit on the cracked silt floor. Tire tracks from previous vehicle runs score the service road surface. The far end of the channel dissolves into absolute black. A single bare bulb on a jury-rigged cable marks the entry point to the sewer pipe — a warm amber dot in an ocean of grey concrete.",
+        "camera_philosophy": "Shoot long and low — camera at knee height on the riverbed floor, 35mm wide lens, figures approaching FROM the darkness toward camera. The massive scale of the concrete channel should dwarf the figures. No handheld. Dolly or locked tripod only — this is a procession, not chaos. Let the headlamps do the lighting work: each figure is a moving light source painting the walls as they pass. The 2.39:1 ratio emphasizes the horizontal crush of the tunnel architecture.",
+        "ambient_population": {
+          "description": "Crew members in dark coveralls moving equipment from the service road toward the sewer pipe opening — two carrying a deflated raft between them, one hauling cable coils over his shoulder, two more loading duffel bags",
+          "count_range": [4, 6],
+          "wardrobe": "Dark work coveralls, rubber wading boots, headlamps strapped to foreheads, heavy gloves — all dust-caked from previous runs",
+          "placement": "Distributed along the service road and clustered near the sewer pipe opening in the mid-ground and background, their headlamp beams cutting through the dark at varied angles"
+        }
+      }
+    },
+    "figure_coverage": {
+      "total_group": 6,
+      "establish_shot": "Wide 24mm from the far end of the riverbed channel — the full column of figures stretches from the service road entry point toward the sewer pipe opening, headlamps creating a chain of light dots receding into the dark concrete cathedral. Spaggiari leads at the front, identifiable by his upright military bearing among the hunched workers.",
+      "action_shots": "1-2 figures per action shot — Spaggiari alone at the sewer pipe mouth, or Spaggiari with one crew member loading the raft",
+      "group_presence": "Remaining crew implied by additional headlamp beams bouncing off the curved concrete ceiling behind the primary figures, the sound of boots on silt suggested by multiple shadow movements on the channel walls, duffel bags and equipment stacked in quantities that imply many more hands than visible"
+    },
+    "key_shots": [
+      {
+        "description": "Low-angle 35mm from the cracked riverbed floor looking up at Spaggiari standing at the mouth of the circular sewer pipe opening — his silhouette framed perfectly inside the dark void of the pipe, headlamp creating a halo around his head, one hand gripping the concrete rim above. Behind him, the chain of headlamp beams from the approaching crew dots the receding channel like runway lights. The pipe opening is a black mouth swallowing him.",
+        "role": "character_medium",
+        "narrative_function": "The threshold moment — Spaggiari about to cross from preparation into execution. The pipe opening framing him like a portal establishes the visual metaphor: he's entering the crime itself. This is the last frame where he can turn back."
+      },
+      {
+        "description": "Wide 24mm locked shot from directly ahead — the full width of the dry riverbed channel fills the 2.39:1 frame, massive concrete walls converging to a vanishing point in absolute black. The column of figures moves away from camera into that darkness, headlamps bobbing, inflatable raft being carried overhead by two men. The concrete architecture is monumental. The figures are small. The scale ratio tells the story: men swallowed by infrastructure.",
+        "role": "establish_wide",
+        "narrative_function": "Scale establishes stakes — the enormity of the underground infrastructure against the smallness of the human figures creates the visual tension of the heist. The audience feels the weight of the city above them."
+      }
+    ],
+    "visual_callbacks": [
+      "C15 sewer pipe entry must visually rhyme with C17 sewer exit — same circular pipe opening, same framing angle, but in C17 the figures emerge toward camera rather than receding away. The comparison between entering and exiting the same portal brackets the entire vault sequence."
+    ],
+    "scale_arc": "Open on the widest possible shot of the riverbed channel — the full architectural scale, figures as ants. Hold wide as the crew moves equipment. Move to medium as Spaggiari reaches the sewer pipe opening and organizes the entry. Tighten to the key character_medium of Spaggiari framed in the pipe mouth. Do NOT release wide again — let the tightening carry directly into the next cluster's vault entry. The audience should feel the space compressing."
+  },
+  "C16": {
+    "cluster_mood": "Controlled euphoria escalating to reckless theater — the discipline of the breach giving way to the intoxication of invincibility, the audience watching professionalism dissolve into spectacle and understanding that the celebration IS the mistake.",
+    "location_overrides": {
+      "SOCIETE_GENERALE_VAULT": {
+        "visual_state": "The vault transforms across this cluster in three visual states. STATE ONE (breach): The freestanding floor safe blocks the tunnel exit, hydraulic rams wedged beneath it, concrete dust thick in the air, the gap barely wide enough for a body. Fluorescents are OFF — only headlamps and jury-rigged bare bulbs. STATE TWO (work): Three hundred safe deposit boxes systematically cracked, steel doors hanging open across entire wall sections, the floor accumulating debris — drill bits, cash bundles, gold ingots stacked on the floor, jewel cases scattered. STATE THREE (feast): Folding tables set up center-vault, gas stove flames flickering blue, wine bottles open, pâté and bread on plates, antique silver tureens repurposed as chamber pots, amateur photographs taped to the vault walls between the deposit boxes, spray paint can on the table. The seven-word message freshly painted on the wall in large white letters.",
+        "camera_philosophy": "Three-phase camera strategy matching the vault's transformation. BREACH: Tight, claustrophobic, 85mm, figures filling the frame, concrete dust in the air diffusing the headlamp beams. WORK: Medium focal lengths (50mm), systematic tracking across the deposit box wall, the repetition of cracking box after box. FEAST: Pull back to 35mm and wider — suddenly reveal the SCALE of the vault for the first time, the dinner party dwarfed by the architecture. The widening is the visual equivalent of the crew's hubris. Throughout: bare-bulb warm amber lighting creates conspiratorial intimacy. The fluorescent-lit institutional vault is NEVER shown under its normal lighting — the crew has colonized it with their own light.",
+        "ambient_population": {
+          "description": "Crew members distributed throughout the vault in various states of work — two drilling at deposit boxes on the far wall, one hauling a bag of gold ingots, one sitting on an upturned crate eating, two examining contents of cracked boxes, one welding at the vault door with a bright arc visible",
+          "count_range": [6, 8],
+          "wardrobe": "Dark work coveralls dust-caked to pale grey, rubber boots, headlamps — some pushed up onto foreheads as the work relaxes into celebration, heavy gloves discarded on surfaces",
+          "placement": "Distributed across the depth of the vault — foreground figures at work tables, mid-ground figures at the deposit box walls, background figures as silhouettes near the vault door"
+        }
+      }
+    },
+    "figure_coverage": {
+      "total_group": 8,
+      "establish_shot": "Wide 24mm from the tunnel breach point looking into the full vault — the rectangular chamber stretches away, lined floor-to-ceiling with the deposit box grid, figures distributed at various depths working under bare-bulb amber light. The scale of the room versus the smallness of the figures is the reveal: this is what they built the tunnel for.",
+      "action_shots": "1-3 figures per action shot — Spaggiari alone surveying the vault, two crew members operating hydraulic rams on the floor safe, one crew member drilling a deposit box, Spaggiari at the feast table with 1-2 crew members",
+      "group_presence": "Remaining crew implied by: multiple headlamp beams visible in the deep background, the sound of drilling suggested by sparks and dust clouds beyond the focal plane, bags and equipment in quantities that indicate many workers, shadows of moving figures cast on the deposit box grid by the bare bulbs"
+    },
+    "key_shots": [
+      {
+        "description": "Extreme tight 85mm on the gap beneath the tilted freestanding floor safe — a man's body squeezing through, shoulders scraping concrete on both sides, headlamp beam shooting forward into the vault chamber beyond. The hydraulic ram is visible at frame edge, the safe's massive dark mass fills the top of frame like a guillotine blade. Concrete dust hangs in the headlamp beam. The man's eyes are wide, focused forward.",
+        "role": "character_medium",
+        "narrative_function": "The physical birth of the heist — a man being squeezed through an impossibly tight gap into the vault. The claustrophobia and danger make the later feast all the more audacious by contrast. The safe above him could crush him — the audience holds their breath."
+      },
+      {
+        "description": "Wide 28mm from the vault door end looking back across the full chamber — the twenty-tonne vault door fills the immediate foreground, welded shut with visible bead lines. Beyond it, the vault stretches away: deposit box walls with dozens of doors hanging open, debris on the floor, bare bulbs strung from cables casting warm amber pools, and at the far end the folding tables of the feast, figures seated around them, gas stove flame flickering blue. Wine bottles on the table catch the light. The vault door — the impenetrable barrier — is now a backdrop to a dinner party.",
+        "role": "action_wide",
+        "narrative_function": "The reversal shot — the vault door that was supposed to protect everything is now welded shut to protect the thieves. The dinner party visible in the distance behind the sealed door is the visual thesis of the entire heist: these men have made the bank's fortress their own private dining room."
+      },
+      {
+        "description": "Tight 85mm on a single gold ingot being placed on a stack of others on the concrete floor — the ingot catches the warm bare-bulb light on its upper surface, reading deep rich gold against the cold grey floor. A gloved hand is releasing it. In the soft background, more ingots and scattered jewels are out of focus. The gold is the warmest, most saturated element in the entire underground palette — it glows.",
+        "role": "character_medium",
+        "narrative_function": "The tangible weight of the crime — gold is the physical evidence that will later undo them (C21). Establishing the ingots visually here makes their reappearance at the Crédit Agricole devastating."
+      },
+      {
+        "description": "Medium 50mm straight-on of the vault wall — the spray-painted message 'SANS ARMES, NI HAINE, NI VIOLENCE' in large white letters across the grey concrete, still wet, drip lines running from the letter bases. A spray paint can sits on the debris-strewn floor beneath. The bare-bulb light rakes across the letters, casting small shadows from the paint's thickness. No figures in frame. Just the words and the wall.",
+        "role": "action_wide",
+        "narrative_function": "The signature — the moment the heist becomes a statement. These seven words transform the crime from theft to theater. Shot without figures because the words ARE the figure — they represent Spaggiari's ego made permanent. This image will be referenced in the final cluster when the vault is repainted."
+      }
+    ],
+    "visual_callbacks": [
+      "C16 vault feast wide shot must contrast directly with C18 Monday discovery — same vault, same camera angle from the door end, but in C18 the fluorescents are on (cold institutional blue-white), the feast is debris, and the deposit boxes hang open like wounds. The warm amber of the feast versus the cold fluorescent of the discovery IS the story.",
+      "C16 gold ingot close-up must visually rhyme with C21 gold on the Crédit Agricole counter — same warm saturated gold color, same tight framing, but the context shifts from triumphant accumulation to fatal exposure.",
+      "C16 spray-painted message on vault wall must be the visual ancestor of C01 opening if applicable — the same words, the same wall, establishing the crime's signature as the story's signature."
+    ],
+    "scale_arc": "Open TIGHT — 85mm on the gap beneath the floor safe, claustrophobic entry. Hold tight through the first moments inside the vault, headlamps sweeping across deposit boxes. Move to medium 50mm as the crew begins systematic work — drilling, cracking, stacking. The FIRST wide shot is deliberately withheld until the feast sequence: pull back to 28mm to reveal the full scale of the vault only when the tables are set and the men are eating. This delayed wide is the cluster's structural revelation — the audience doesn't see how big the vault is until the crew has made it their dining room. Tighten back to 50mm for the spray paint message. The rhythm is: tight entry → medium work → wide feast → medium signature."
+  },
+  "C17": {
+    "cluster_mood": "Clean escape vibrating with adrenaline — the weight of fifty million francs on their backs and the tunnel behind them, the audience feeling the ticking clock of dawn approaching, the thieves threading back through the same sewers now knowing they've pulled it off.",
+    "location_overrides": {
+      "NICE_SEWER_TUNNELS": {
+        "visual_state": "The same sewer tunnels from the entry sequences, but now the crew is moving in the opposite direction — away from the vault, toward the surface. Inflatable rafts sit heavy in the knee-deep water, weighted down with duffel bags bulging with loot. The electrical cable still runs along the upper wall. Water reflections from headlamps dance on the curved brick ceiling. The jury-rigged bare-bulb string lights are still burning — warm amber pools marking the route home.",
+        "camera_philosophy": "Reverse the entry camera direction — figures now move TOWARD camera, emerging from darkness into the headlamp light. Shoot 50mm at water level, camera barely above the surface of the sewer water, the rafts and boots creating wake lines toward the lens. The curved tunnel ceiling compresses the 2.39:1 frame even further. Movement is the key — everything pushes forward, toward exit, toward the surface.",
+        "ambient_population": {
+          "description": "Crew members wading through knee-deep water in a line, some hauling loaded duffel bags on their shoulders, two guiding an inflatable raft heavy with bags between them, headlamps bobbing in sequence",
+          "count_range": [4, 6],
+          "wardrobe": "Dark work coveralls soaked to the thigh, rubber wading boots submerged, headlamps on foreheads — the gear is now filthy, dust-caked from the vault layered with sewer wet",
+          "placement": "Strung out in a line through the tunnel depth, the lead figures in mid-ground approaching camera, the trailing figures receding into darkness behind, creating a chain of headlamp dots"
+        }
+      }
+    },
+    "figure_coverage": {
+      "total_group": 6,
+      "establish_shot": "Wide 35mm from a junction point — the curved sewer tunnel stretches away into darkness, the line of figures wading through water toward camera, headlamps creating a constellation of light points, loaded rafts floating between them. The bare-bulb string lights mark the route behind them like a runway they're leaving.",
+      "action_shots": "1-2 figures per shot — Spaggiari leading from the front, or two crew members guiding a loaded raft",
+      "group_presence": "Remaining crew implied by additional headlamp beams in the deep background, the wake patterns in the water suggesting many more bodies moving through, loaded duffel bags stacked on rafts in quantities no two men could carry"
+    },
+    "key_shots": [
+      {
+        "description": "Low 50mm at water level — Spaggiari wading toward camera through knee-deep sewer water, a loaded duffel bag on each shoulder, headlamp beam cutting straight into the lens. Behind him, the curved brick tunnel recedes to a vanishing point of bare-bulb amber light. The water surface fills the bottom third of the 2.39:1 frame, reflecting his headlamp as a bright streak. His coveralls are soaked and dust-caked. His posture is upright — military bearing even now, even here.",
+        "role": "character_medium",
+        "narrative_function": "The exit portrait — Spaggiari carrying the evidence of his triumph through the same sewers he entered. His upright posture amid the filth is the character in one frame: a man who treats a sewer like a parade ground."
+      },
+      {
+        "description": "Wide 24mm from inside the circular sewer pipe opening looking outward toward the dry riverbed — the pipe frames the shot as a circle within the 2.39:1 rectangle. Figures emerge from the pipe into the wider channel, the first grey light of dawn barely visible from a distant grate above. The transition from tight pipe to wide channel is the visual exhale.",
+        "role": "establish_wide",
+        "narrative_function": "The emergence — the mirror image of C15's entry into the pipe. The crew exits the same portal they entered, completing the visual bracket. The faint dawn light introduces time pressure the audience hasn't felt since they entered the vault."
+      }
+    ],
+    "visual_callbacks": [
+      "C17 sewer pipe emergence MUST mirror C15 sewer pipe entry — same circular pipe opening, same framing angle from inside the pipe looking out, but now figures move toward camera and faint dawn light is visible. The symmetry brackets the entire vault sequence.",
+      "C17 Spaggiari wading with loaded bags rhymes with the earlier tunnel construction sequences — same tunnels, same water, same gear, but now the bags are full and the direction is reversed. The purpose has been achieved."
+    ],
+    "scale_arc": "Open medium 50mm in the tunnel — immediately in motion, no wide establishment needed since the audience knows these tunnels. Hold medium through the wading sequence, keeping the urgency of movement. Widen to 24mm for the pipe emergence shot — the release of tension as the space opens up. The cluster is short and should feel like exhale: medium-to-wide, tight-to-open, the inverse of C15's wide-to-tight compression."
+  },
+  "C18": {
+    "cluster_mood": "Institutional horror unfolding in stages — the mundane becoming surreal as the professional locksmith drills into what should be routine and discovers devastation, the audience experiencing the violation through the eyes of the people who trusted the vault.",
+    "location_overrides": {
+      "SOCIETE_GENERALE_VAULT": {
+        "visual_state": "The vault in its aftermath state. Fluorescent tubes are ON — cold blue-white institutional light. The feast debris covers the floor: wine bottles, food scraps, shredded documents, bent metal, broken glass. Three hundred deposit box doors hang open at various angles across the walls, some ripped entirely off their hinges and lying on the floor. The spray-painted message dominates the far wall. The freestanding floor safe is tilted at its impossible angle. The vault door remains welded shut — the locksmith has drilled a fist-sized hole through the adjacent wall section instead. A cone of light from the drill hole cuts through the dust-thick air. Everything the crew left behind is still exactly where they left it.",
+        "camera_philosophy": "Fluorescent institutional flat — the OPPOSITE of C16's warm amber conspiracy lighting. Shoot with clinical even exposure, no shadow play, no atmosphere. The horror is in the flatness: everything is visible, everything is exposed, the debris reads as evidence under autopsy lighting. Wide symmetric framing from the drill hole end, the deposit box walls converging in cold symmetry. The camera is STILL — locked tripod, no movement. The audience becomes the locksmith peering through the hole. 50mm standard lens — no distortion, no drama, just facts.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Tight 85mm on the locksmith pressing his eye to the freshly drilled hole in the vault wall — the hole is a bright circle of fluorescent light against the dark grey concrete. His face is in profile, one eye closed, the other pressed to the opening. Concrete dust coats his coveralls and the drill he's just set down. His expression shifts from concentration to shock. Through the hole, a sliver of the devastated vault interior is visible — a bright slash of open deposit boxes and debris.",
+        "role": "character_reaction",
+        "narrative_function": "The discovery moment — the most iconic beat in the entire investigation sequence. The locksmith's eye at the hole is the audience's first look at the aftermath. His reaction delivers the line before we hear it: 'You've been robbed.'"
+      },
+      {
+        "description": "Wide 28mm from the drill hole end looking into the full vault under fluorescent light — the devastation stretches wall to wall. Three hundred open deposit box doors create a chaotic broken grid on both side walls. The floor is ankle-deep in debris: wine bottles, food scraps, shredded paper, bent metal. The spray-painted message is visible on the far wall. The freestanding safe tilts at its impossible angle. The fluorescent tubes hum from above, casting flat cold light on everything — no shadows, no mercy, every detail exposed.",
+        "role": "establish_wide",
+        "narrative_function": "The aftermath reveal — the same vault the audience saw as a warm candlelit feast in C16, now exposed under cold institutional light as a crime scene. The visual contrast between the two states of the same room IS the narrative: what felt like a celebration was actually a violation."
+      },
+      {
+        "description": "Medium 50mm tracking across the deposit box wall — open doors, some hanging by one hinge, brass number plates still visible on the intact ones, the empty black voids of the cracked boxes forming a pattern of absence. The camera moves slowly along the wall at eye height, the repetition of open-closed-open-open-closed creating a visual rhythm of loss. Cold fluorescent light reflects off the remaining steel surfaces.",
+        "role": "action_wide",
+        "narrative_function": "The scale of the crime made personal — each open box was someone's private vault, their most guarded possessions. The slow tracking shot forces the audience to count, to feel the accumulation. Three hundred boxes is a number; seeing them open one after another is a gut punch."
+      }
+    ],
+    "visual_callbacks": [
+      "C18 wide vault shot under fluorescents MUST use the same camera angle as C16's feast wide shot from the vault door end — same room, same position, but warm amber bare-bulb replaced by cold blue-white fluorescent. The deposit boxes that were backdrop to a dinner party are now a wall of violations. The comparison is the entire point.",
+      "C18 spray-painted message visible on the far wall must match C16's tight message shot — same words, same wall, but now seen from a distance as part of the crime scene rather than as an intimate close-up. The message has shifted from poetry to evidence."
+    ],
+    "scale_arc": "Open TIGHT on the locksmith's eye at the drill hole — the audience sees only what he sees, a sliver. Cut to the wide reveal of the full vault interior — the sudden scale expansion is the shock. Hold wide to let the devastation register. Move to the medium tracking shot along the deposit box wall — a controlled tightening that forces intimacy with the damage. The rhythm is: peephole tight → shock wide → controlled medium tracking. No release back to wide — the cluster ends on the relentless medium tracking, keeping the audience inside the violation."
+  },
+  "C19": {
+    "cluster_mood": "Public rage boiling over in summer heat — the private crime becoming collective fury on the street, respectable citizens reduced to a mob, the bank's institutional authority dissolving in real time.",
+    "location_overrides": {
+      "AVENUE_JEAN_MEDECIN_STREET": {
+        "visual_state": "The wide boulevard outside the Société Générale is in chaos. A crowd of customers presses against the bank's plate-glass windows and entrance. Police officers in summer-weight uniforms form a thin line between the crowd and the bank staff visible through the glass doors. Some customers gesticulate wildly. One woman sits on the kerb weeping, her handbag clutched to her chest. A man in a business suit spits toward the bank entrance. The plane trees cast dappled shade on the scene. 1970s cars are double-parked. The bank's signage is prominent above — the institutional logo presiding over its own humiliation.",
+        "camera_philosophy": "Shoot from across the boulevard — 85mm telephoto compression, flattening the crowd against the bank façade, bodies stacked in layers. The telephoto compression makes the crowd look denser, more threatening. The bank façade fills the background like a wall the crowd is pressing against. Alternate with a high-angle wide 24mm looking down the boulevard — the scale of the crowd relative to the bank, the police line as a thin membrane. The dappled plane tree shadows create visual noise across the crowd — agitation in the light itself.",
+        "ambient_population": {
+          "description": "Furious bank customers in a crowd — some pressing forward toward the entrance, some arguing with police, some standing in shocked clusters, one woman sitting on the kerb weeping, shop owners watching from doorways, a few journalists with notebooks",
+          "count_range": [15, 20],
+          "wardrobe": "Mixed 1970s summer clothing — lightweight suits, cotton dresses, open-collar shirts, sunglasses pushed up on heads. Police officers in light-blue summer uniform shirts with dark trousers and kepis",
+          "placement": "Dense crowd concentrated at the bank entrance filling the lower two-thirds of frame, with the police line creating a visible boundary, scattered figures on the periphery, shop owners in doorways at frame edges"
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Telephoto 85mm from across the boulevard — the Société Générale façade fills the background, its signage crisp at the top of frame. The crowd of customers presses against the glass entrance, compressed into a mass of gesturing arms and angry faces by the telephoto lens. Police officers in summer blues form a thin line, arms outstretched. The plane tree canopy creates dappled light and shadow across the entire scene. One figure in the foreground has turned away from the bank, face in hands.",
+        "role": "action_wide",
+        "narrative_function": "The public face of the crime — the private vault violation made collective. The bank's institutional signage presiding over its own failure while citizens rage below captures the power inversion: the fortress has been humiliated, and the people who trusted it want blood."
+      },
+      {
+        "description": "Medium 50mm low angle from the kerb — a woman sits on the stone pavement, weeping, her handbag clutched to her chest. Behind her, the legs and lower bodies of the standing crowd blur out of focus. A police officer's boots are visible at frame edge. The dappled plane tree shadow falls across her. The Société Générale sign is visible in the far background above the crowd, small but legible.",
+        "role": "character_reaction",
+        "narrative_function": "The human cost — amid the anger and spectacle, one figure embodies the personal devastation. Her private grief on a public street mirrors the vault's private contents now exposed. The bank sign above her is the institution that failed her."
+      }
+    ],
+    "visual_callbacks": [
+      "C19 bank façade under siege must contrast with any earlier establishing shot of the Société Générale exterior as a calm, authoritative institution — the same building, the same signage, but now surrounded by fury instead of routine. The building hasn't changed; everything around it has."
+    ],
+    "scale_arc": "Open on the telephoto wide — the compressed crowd against the bank façade, the full scale of public fury. Move to medium on the weeping woman at the kerb — the personal within the collective. The cluster is brief: wide fury → medium grief. Two scales, two emotional registers, both products of the same crime."
+  },
+  "C20": {
+    "cluster_mood": "Institutional paralysis — the investigation grinding against dead ends and noise, the frustration of detectives who can feel the answer nearby but can't reach it, the audience understanding that the heist's real protection was never the tunnel but the silence around it.",
+    "location_overrides": {
+      "POLICE_INTERROGATION_ROOM": {
+        "visual_state": "The interrogation room repurposed as an investigation workspace. The bolted wooden table is covered with documents — stacks of tip sheets, handwritten notes, a telephone receiver off the hook, the ashtray overflowing with cigarette butts. A cardboard evidence box sits on one chair. A cork bulletin board has been mounted on the wall with photographs pinned to it — surveillance shots, bank floor plans, the spray-paint message. The wall clock reads late evening. Coffee cups stained brown inside. The room has been lived in for weeks — the institutional austerity now layered with the detritus of frustration.",
+        "camera_philosophy": "Overhead and flat — the fluorescent ceiling fixture is the only light, casting the same relentless even illumination that makes interrogation rooms psychologically oppressive. Shoot 50mm, locked, symmetric framing centered on the table. The camera never moves — the stillness IS the stalling investigation. The evidence on the table fills the frame like a map with no destination marked. When shooting the bulletin board, use a slow push from 35mm to 50mm — the only camera movement in the cluster, and it reveals nothing, which is the point.",
+        "ambient_population": null
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Overhead 35mm looking straight down at the interrogation table — the surface is covered with tip sheets, handwritten notes, a scattered pile of anonymous letters, the overflowing ashtray at center, two coffee cups with dark rings, a pen lying across an open notebook with nothing written on the latest page. The fluorescent light falls flat and even across every document. No figures in frame. The table is the investigation's portrait — busy, exhausted, empty-handed.",
+        "role": "establish_wide",
+        "narrative_function": "The investigation as still life — the absence of figures makes the table itself the detective. Every object on it represents effort without result. The blank notebook page is the visual punchline: weeks of work, nothing to write."
+      },
+      {
+        "description": "Medium 50mm on the cork bulletin board — pinned photographs of suspects, a printed copy of the spray-paint message, sewer blueprints, a city map of Nice with red pins, and at the center, a handwritten note card reading 'A.S.' with a question mark. The board is crowded but the connections between items are unclear — red string or lines are absent. The fluorescent light gives everything the same flat importance.",
+        "role": "character_medium",
+        "narrative_function": "The answer is on the wall — 'A.S.' is there, the initials the informant provided, but it's buried among noise. The audience can see Spaggiari's initials before the detectives understand what they have. Dramatic irony made visual."
+      }
+    ],
+    "visual_callbacks": [
+      "C20 overhead table shot must echo C16's overhead view of the feast table inside the vault — both are tables covered with the evidence of activity, but C16's table has wine and food (celebration) while C20's has documents and cold coffee (frustration). Same overhead angle, opposite emotional registers.",
+      "C20 bulletin board 'A.S.' note must visually connect forward to Spaggiari's arrest — the initials that were ignored here become the name that breaks the case."
+    ],
+    "scale_arc": "Open overhead on the table — wide enough to see the full surface and its futile coverage. Move to medium on the bulletin board — a slow controlled push that mimics the investigation's attempt to find focus. Hold medium. The cluster never goes tight — there is no breakthrough, no close-up revelation. The refusal to tighten IS the stall. The audience feels the camera wanting to push in and finding nothing worthy of the close-up."
+  },
+  "C21": {
+    "cluster_mood": "Careless doom — the stupidity of men who cracked the most secure vault on the Riviera and then walked into a village bank with traceable gold, the audience watching the inevitable with a mix of disbelief and satisfaction.",
+    "location_overrides": {
+      "CREDIT_AGRICOLE_ROQUEFORT": {
+        "visual_state": "A modest provincial bank branch — small, bright, utterly ordinary. Morning light through the glass frontage mixes with overhead fluorescent. The wood-veneer counter with its glass partition separates the two clerk positions from the small customer area. A single waiting bench sits against one wall. The green Crédit Agricole signage is visible through the glass entrance. On the counter, in front of the glass partition: two gold ingots, glowing deep warm gold under the mixed lighting, absurdly out of place on the cheap veneer surface — like finding a Fabergé egg at a yard sale.",
+        "camera_philosophy": "Shoot clean, bright, almost comedic in its ordinariness — 50mm standard lens, eye-level, the banality of the provincial bank played completely straight. The gold ingots are the ONLY visual anchor: everything else is flat institutional beige. Use the contrast between the ingots' saturated warmth and the bank's fluorescent-washed neutrality to create visual absurdity. The camera treats the scene with documentary plainness — the comedy writes itself.",
+        "ambient_population": {
+          "description": "One bank clerk behind the glass partition examining the gold ingots with visible uncertainty, one additional clerk at the second position watching, one elderly customer on the waiting bench clutching a deposit envelope",
+          "count_range": [2, 3],
+          "wardrobe": "Bank clerks in conservative blouses or shirts with the modest formality of a village branch. Elderly customer in a summer cardigan and slacks",
+          "placement": "Clerks behind the counter partition, the watching clerk slightly back from the primary clerk's position, the elderly customer on the bench at frame edge — peripheral witness"
+        }
+      }
+    },
+    "key_shots": [
+      {
+        "description": "Medium 50mm from the customer side of the counter — two gold ingots sit on the wood-veneer surface in front of the glass partition, catching the morning light through the entrance and glowing deep saturated gold. Behind the glass, a bank clerk leans forward examining them, pen in hand, a ledger open. The green Crédit Agricole signage is visible through the glass entrance door behind the customer position. The ingots are the most valuable objects this branch has ever seen — and the most dangerous. The contrast between the gold's richness and the bank's provincial modesty is the shot.",
+        "role": "character_medium",
+        "narrative_function": "The fatal mistake made tangible — the same gold from C16's vault floor is now sitting on a village bank counter where serial numbers can be checked. The visual callback to the ingot close-up in C16 is immediate: that gold was triumph, this gold is doom."
+      },
+      {
+        "description": "Wide 35mm from inside the branch looking toward the glass entrance — the small, modest interior of the Crédit Agricole is fully visible: cheap veneer counter, glass partition, bank posters on cream walls, fluorescent ceiling. The green signage glows above the entrance. Through the glass door, the quiet village street of Roquefort-les-Pins is visible — small shops, a single parked car. The gold ingots are a small bright spot on the counter in the mid-ground. The scale is deliberately underwhelming: this is where the greatest heist in French history begins to unravel — in a room the size of a living room, in a village nobody's heard of.",
+        "role": "establish_wide",
+        "narrative_function": "Scale irony — the Société Générale vault was a fortress. This bank is a cottage. The journey from C16's monumental underground chamber to C21's provincial counter is the visual arc of the heist's collapse: from the sublime to the mundane."
+      }
+    ],
+    "visual_callbacks": [
+      "C21 gold ingots on the Crédit Agricole counter MUST visually rhyme with C16 gold ingots on the vault floor — same warm saturated gold tone, same tight framing emphasis, but the surface beneath has changed from cold grey vault concrete to cheap wood-veneer bank counter. The gold is the constant; the context is the catastrophe.",
+      "C21 small provincial bank interior contrasts with every Société Générale vault shot — the scale reduction from the heist's monumental underground architecture to this modest village branch room is the visual expression of the crew's hubris collapsing into stupidity."
+    ],
+    "scale_arc": "Open wide on the small bank interior — let the audience register how modest, how ordinary, how profoundly un-fortress-like this place is. Move to medium on the counter and the gold ingots — the visual anchor tightens as the narrative stakes sharpen. The gold fills the frame. Hold at medium. Do not go tight — the ingots don't need a macro shot, they need to be seen IN CONTEXT, on this particular counter, in this particular bank. The wide-to-medium arc is the only movement: establishment of banality, then focus on the object that destroys everything."
+  }
+}
